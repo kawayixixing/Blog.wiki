@@ -1,14 +1,27 @@
 # 201 PC time08:00 09:00AM
 ## 1、Filp blog - [DPS](https://digital-photography-school.com)
 ### 1.1 [Introduce some books for beginners](https://digital-photography-school.com/learn-digital-photography-resources/)
-List of the books：
+**List of the books：**
 * [Understanding Exposure: How to Shoot Great Photographs with a Film or Digital Camera](https://www.amazon.com/o/ASIN/0817463003/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Mastering Digital SLR Photography](https://www.amazon.com/o/ASIN/1592006051/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Complete Digital Photography, Third Edition](https://www.amazon.com/o/ASIN/1584503564/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 *[Learning to See Creatively: Design, Color & Composition in Photography](https://www.amazon.com/o/ASIN/0817441816/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
+### 1.2 [About fresh angles to shoot](https://digital-photography-school.com/finding-fresh-angles-to-shoot-from-digital-photography-composition-tip/)
+Summary: compare two pictures that shoot with fresh anlges!
 
+改变拍摄角度不仅会影响拍摄对象的大小感，还会对光影和图案产生真实的影响。
+
+建筑的一角构图，有时候比全景要好。
+
+![composition-perspective](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective.jpg?resize=200%2C300&ssl=1)
+![composition-perspective-1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective-1.jpg?resize=200%2C300&ssl=1)
+
+**Ideas for New Angles**
+* lying or crouching in front of it
+* climbing above it
+* putting the camera on the ground and chancing it
 ## 2、Read news - [RT news](https://www.rt.com/news/)
-### 2.2 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
+### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
 “被拘禁原因：进行未经授权的公开抗议游行，违反了Covid-19 directions”
 
@@ -27,4 +40,26 @@ Summary:
 评论：向当局提出抗议-反对这这种独权？？It‘s stupid。
 
 观点：了解到澳大利亚的疫情情况，以及外国的天赋人权。so fun。
+
+### 2.2 [France news](https://www.rt.com/news/535554-france-us-ambassador-biden-macron-call/)
+美国拜登与法国马克龙会谈表示，美法没有签订重要的军事合同。
+
+最近因美国大学争端召回的法驻美大使将于下周返回Washington。
+
+美法澳，三国同盟，向澳大利亚提供核动力潜艇。
+法国外交部长让-伊夫·勒德里安表示这个举动违反了核武器条约以及失信与盟国。
+
+法国国防部长弗洛伦斯·帕利6日在法国参议院表示:“这是为了提醒美国，北约的目的是保卫大西洋两岸的安全，不是为了与大陆对抗。
+
+评论：希望法国早日离开北约;此举意在破坏法国与亚太地区的关系，还有可能会马克龙输掉选举。
+
+观点：Elysee Place-爱丽舍宫，法国政务中心-类似美国白宫。
+
+“Being allies does not mean being hostage to the interests of another,” Parly told the senators.
+-成为盟友并不意味着成为另一个国家利益的人质。
+
+法国来回反复横跳，美国一定给法国开出了很诱人的条件。
+
+
+
 
