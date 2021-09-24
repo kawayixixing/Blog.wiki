@@ -20,6 +20,28 @@ Summary: compare two pictures that shoot with fresh anlges!
 * lying or crouching in front of it
 * climbing above it
 * putting the camera on the ground and chancing it
+### 1.3 [Shooting Action Shots in Low Light Conditions](https://digital-photography-school.com/shooting-action-shots-in-low-light-conditions/)
+summary: 
+在低光条件下拍摄运动对象。
+
+![SanchezLorenjpgtm](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/SanchezLorenjpgtm.jpg?resize=200%2C300&ssl=1)
+
+Do you want the good news or the bad news first?(先听坏消息还是好消息？)
+
+secret: the reason fast action shots look blurry is normally because they are taken in level of low light.
+
+当在拍摄室内动作时，如果打开相机的自动开关，相机会自动调整到低亮度，which means 较慢的快门速度。当快门速度变慢时，相机需要时间来获得尽可能多的光线，因为光线水平低。从镜头角度来看很棒，但实际照片很糟糕。
+
+So what can be done about it?
+Well firstly, increase that shutter speed, but may increase digitla noise.
+第一步增加快门速度。但是会增加噪点。
+由于离拍摄对象很远，所以想要通过闪光灯增加亮度不太可行。
+
+so 先将快门速度设置为一定值，然后一秒一秒增加，并观察拍摄后的照片。对比那种场景适合那种快门速度。
+
+finally: 要么增加快门速度，要么增加光。
+
+
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
@@ -60,6 +82,15 @@ Summary:
 
 法国来回反复横跳，美国一定给法国开出了很诱人的条件。
 
+### 2.3 [Italy news](https://www.rt.com/news/535682-carles-puigdemont-arrest-italy/)
+
+独立运动人普伊格德蒙特因被指控和支持其他独立政客煽动叛乱而通缉，但他将在2019年当选欧洲议会成员。今年3月，该机构剥夺了他和其他领导人的起诉豁免权，他们很容易被捕。
+
+西班牙最高法院于2017年发布逮捕令，但一家德国法院认为他不能因为叛乱被引渡回西班牙而撤回逮捕令。
+
+这并不是第一次被捕，18年在德国被拘留，但不能因为叛乱罪名引渡，而被保释。随后19年一名西班牙法官以叛乱和滥用公共资金修改发布了一份修订的逮捕令，周四他被捕。
+
+观点：不能因为叛乱罪名而引渡; 身背逮捕令还能当议会议员？法院之间是根据法律条文进行的。
 
 
 
