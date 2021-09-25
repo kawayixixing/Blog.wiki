@@ -44,7 +44,7 @@ Well firstly, increase that shutter speed, but may increase digitla noise.
 so 先将快门速度设置为一定值，然后一秒一秒增加，并观察拍摄后的照片。对比那种场景适合那种快门速度。
 
 finally: 要么增加快门速度，要么增加光。
-### 1.3 [Planning your Photographic Composition-摄影构图](https://digital-photography-school.com/planning-your-photographic-composition/)
+### 1.4 [Planning your Photographic Composition-摄影构图](https://digital-photography-school.com/planning-your-photographic-composition/)
 
 ![tennis](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/composition.jpg?resize=200%2C300&ssl=1)
 
