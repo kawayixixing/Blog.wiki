@@ -6,25 +6,29 @@
 * [Mastering Digital SLR Photography](https://www.amazon.com/o/ASIN/1592006051/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Complete Digital Photography, Third Edition](https://www.amazon.com/o/ASIN/1584503564/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 *[Learning to See Creatively: Design, Color & Composition in Photography](https://www.amazon.com/o/ASIN/0817441816/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
+
 ### 1.2 [About fresh angles to shoot](https://digital-photography-school.com/finding-fresh-angles-to-shoot-from-digital-photography-composition-tip/)
+
+![composition-perspective](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective.jpg?resize=200%2C300&ssl=1)
+![composition-perspective-1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective-1.jpg?resize=200%2C300&ssl=1)
+
 Summary: compare two pictures that shoot with fresh anlges!
 
 改变拍摄角度不仅会影响拍摄对象的大小感，还会对光影和图案产生真实的影响。
 
 建筑的一角构图，有时候比全景要好。
 
-![composition-perspective](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective.jpg?resize=200%2C300&ssl=1)
-![composition-perspective-1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective-1.jpg?resize=200%2C300&ssl=1)
-
 **Ideas for New Angles**
 * lying or crouching in front of it
 * climbing above it
 * putting the camera on the ground and chancing it
+
 ### 1.3 [Shooting Action Shots in Low Light Conditions](https://digital-photography-school.com/shooting-action-shots-in-low-light-conditions/)
-summary: 
-在低光条件下拍摄运动对象。
 
 ![SanchezLorenjpgtm](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/SanchezLorenjpgtm.jpg?resize=200%2C300&ssl=1)
+
+summary: 
+在低光条件下拍摄运动对象。
 
 Do you want the good news or the bad news first?(先听坏消息还是好消息？)
 
@@ -40,7 +44,39 @@ Well firstly, increase that shutter speed, but may increase digitla noise.
 so 先将快门速度设置为一定值，然后一秒一秒增加，并观察拍摄后的照片。对比那种场景适合那种快门速度。
 
 finally: 要么增加快门速度，要么增加光。
+### 1.3 [Planning your Photographic Composition-摄影构图](https://digital-photography-school.com/planning-your-photographic-composition/)
 
+![tennis](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/composition.jpg?resize=200%2C300&ssl=1)
+
+summary:
+
+数码相机用户大多处于两个极端：
+1）The Snap Happy Photographer 喜欢拍照的摄影师-就是拿着相机拍拍拍，不考虑构图，看着拍了很多极具创意的照片，但是，实际上很糟糕。
+
+2）有计划的摄影师 - 摆拍，灯光，取景等等，甚至多次拍照。
+
+But the best photographers that I know take the best of both scenarios.最好的摄影师，取二者合一。
+
+他们是一种具有创造力与自发力的抓拍者，但他们也会在拍照前进行构思。保证照片数量有限。
+
+对于新手来说，享受拍摄乐趣，拍摄大量的照片，但在拍摄之前请考虑构图。
+
+在拍照前，ask yourself some of the following questions (问自己以下几个问题)，因为照片质量比数量重要。
+
+- What is the subject of this photo? 这张照片的主题是什么？
+-  Is there more than one subject? if so would it be better to capture them with multiple shots? 有不止一个主题的话，建议多拍几张。
+- what it is the mood of moment? 现在心情如何？
+- what is going on in the background of this shot? 这张照片的背是什么？
+- Do I have time to pose my subject (and is it appropriate to do so) or do I need to shoot fast? 我是否有时间调整拍摄对象（这样做是否合适），或者说，我是否需要快速拍照。
+-  Is the place I’m shooting in light or dark? 拍照地的明暗程度。
+-  Who else is taking photos of this subject? What angles are they taking shots from (sometimes they can give you ideas of what shots to take and sometimes they can give you hints as to what images EVERYONE is taking and inspire you to do something different)? 有其他人给这个主题拍过照吗？（有时，他们的照片可以给你提示）- 也就是借鉴别人对同主题的拍摄。
+- Is my subject moving or still? 我的拍摄对象是静止还是运动的。
+-Are these any patterns in the photo that I cloud work with? 在这张照片中有任何我可利用的图案吗？
+
+By no means are these the only questions to ask. 这绝不是唯一要问的问题。但绝对可以是对新手的很好的开始。
+
+通过问这些问题，会不会使得自己变成一个过度计划的人？
+It's up to you，花太多时间提前规划确实会影响创造力，但，即使在快速抓拍前，提前考虑一下所处的情况也是很方便的。
 
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
@@ -91,6 +127,40 @@ Summary:
 这并不是第一次被捕，18年在德国被拘留，但不能因为叛乱罪名引渡，而被保释。随后19年一名西班牙法官以叛乱和滥用公共资金修改发布了一份修订的逮捕令，周四他被捕。
 
 观点：不能因为叛乱罪名而引渡; 身背逮捕令还能当议会议员？法院之间是根据法律条文进行的。
+
+### 2.4 [Spain news](https://www.rt.com/news/535760-la-palma-towns-evacuated-volcano/)
+西班牙的拉帕尔马岛火山eruption
+
+three more towns they must flee紧急撤离三个或更多的城镇。
+
+authorities ordered a mandatory evacuation官方要求强制撤离。
+
+intensifying volcanic activity 不断加剧的火山活动
+
+high presence of ash 高浓度火山灰，emanating from the volcano
+
+started erupting five days ago after decades of inactivity.经过十年的沉寂，五天前开始喷发。
+
+lava 火山岩浆
+可能持续数周或数月
+
+Spanish President Pedro Sanchez has previously pledged government support to rebuild damaged areas of the island, with the council of ministers meeting next Tuesday to discuss the impact of the volcano.
+西班牙总统佩德罗 桑切斯此前承诺，政府支持重建该岛受损地区，部长议会于下周二召开，讨论火山的影响。
+
+评论:对全球升温的影响因素是二氧化碳引起持有怀疑态度。
+ Man just keeps learning what is not godlike every time he thinks he is god.（人们总认为自己是神的时候，都在不断学习什么不是神）
+为什么强制疏散，有人想留下来？
+这是关于火山爆发的，有人却在讨论温室气体。
+好像全球的火山有个别在同一时期爆发，火山学中的”地震风暴“
+
+Very true. Low solar activity since 2018 has weakened the earths magnetic field. When solar wind is not hitting Earth this allows radioactive cosmic rays to penetrate the Earths crust leading to Volcanoes, Earthquakes, and bizarre weather. The Gulf Stream has actually slowed and the North Pole has been shifting. The Sun may be slowly waking from its slumber this year. If it doesn't we could be heading towards a polar shift and full pole reversal. Its debatable if this is a fast or gradual process but either way I think nature will kick our ass in the next decade.
+非常真实的。自2018年以来，太阳活动低迷，削弱了地球磁场。当太阳风没有撞击地球时，放射性宇宙射线就会穿透地壳，导致火山、地震和奇异的天气。墨西哥湾流实际上已经减缓，北极也在移动。今年，太阳可能会慢慢从沉睡中醒来。如果没有，我们可能正走向极移和完全的极倒转。这是一个快速的或渐进的过程，这是有争议的，但无论如何，我认为大自然将在未来十年踢我们的屁股
+
+It was reported in the past that if La Palma split apart at a specific point in its land mass, their would be a tsunami that would wipe out the eastern shoreline of the US. ...Does anyone have more information?
+如果拉帕尔马岛在其陆地上的某个特定点分裂，将引发海啸
+
+观点：国外的评论还是很客观，并且有很多知识大佬，分析客观现象，客观多余主观，火山爆发的原因，以及一些传闻，有人想看到传闻发生，但是有人从全球人类的角度考虑，还是不要发生的好。火山学家其实也不能准确预测火山地震。
+
 
 
 
