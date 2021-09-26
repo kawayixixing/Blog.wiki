@@ -78,6 +78,33 @@ By no means are these the only questions to ask. 这绝不是唯一要问的问�
 通过问这些问题，会不会使得自己变成一个过度计划的人？
 It's up to you，花太多时间提前规划确实会影响创造力，但，即使在快速抓拍前，提前考虑一下所处的情况也是很方便的。
 
+### 1.5 [Photographing People From Different Angles](https://digital-photography-school.com/photographing-people-from-different-angles/)
+
+summary:  
+getting down as low as you can or find a way to climb above them - 从各个角度试着去拍照，往下到地面，或者往上爬。
+
+lacke of post production on them - 无后期制作
+
+new angles：
+- From above
+get on a bridge and shoot down onto a car park.
+
+![wedding1](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective-3.jpg?resize=200%2C300&ssl=1)
+
+- From down low
+using wide angle lens that got plenty of sky(some a little too much of it).
+
+![wedding2](https://i1.wp.com/digital-photography-school.com/wp-content/images/composition-perspective-2-1.jpg?resize=200%2C300&ssl=1)
+
+- Up close
+shove camera right in their faces, but don't freaked them out. you will get a unique perspective to portraits - particularly facial features.  用相机靠近拍摄对象的的面部，但不要让其惊吓，保持自然，会得到一张独特的肖像视角，尤其是面部特征。
+
+![wedding3](https://i2.wp.com/digital-photography-school.com/wp-content/images/composition-perspective-4-1.jpg?resize=300%2C200&ssl=1)
+
+Keep in mind that not every angle works for every person. 并不是每个角度都适合每个人，有人侧面好看，有人正面更讨人喜欢。flattering。
+
+The key is to mix it up, try new things.不断尝试。
+
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
@@ -160,6 +187,44 @@ It was reported in the past that if La Palma split apart at a specific point in 
 如果拉帕尔马岛在其陆地上的某个特定点分裂，将引发海啸
 
 观点：国外的评论还是很客观，并且有很多知识大佬，分析客观现象，客观多余主观，火山爆发的原因，以及一些传闻，有人想看到传闻发生，但是有人从全球人类的角度考虑，还是不要发生的好。火山学家其实也不能准确预测火山地震。
+
+### 2.5 [US news](https://www.rt.com/news/535841-lavrov-biden-democracy-summit/)
+Cold War-style crusade against dissenters
+持不同政见者对冷战的新形式进行讨论。
+
+democracy summit - 民主峰会，将世界分为我们和他们。
+
+Russia’s Foreign Minister has criticized the US' idea to convene a “Leader’s Summit for Democracy”, 俄罗斯外交部长批评美国召开民主领袖峰会的想法。
+
+Speaking during the fifth day of the 76th session of the UN General Assembly on Saturday，Lavrov ripped into current US foreign policy,accsusing Washington of trying to split the international community into Cold War-style blocks.
+周六的联合国大会第76届会议的第五天会议，拉夫罗夫对美当前的政策进行毁约,指责美国试图将国际社会分裂成冷战式的街区。
+
+In August， 美国总统提出召开峰会，在Lavrov 看来这是一个典型分裂政策的例子。is a glaring example of this divisive policy.
+
+参与者由Washington决定，称有权决定一个国家对民主标准的遵守程度。The participants, will be determined by Washington, that claims the right to determine a country's degree of compliane with democratic standards.
+
+quite in the spirit of the cold war and launches a new ideological crusade against all dissent. Lavrov 认为这一举措很符合冷战精神，并发起了一场所有异议的新意识形态运动。
+
+the US stated does not want to split the world, but such events prove it is indeed its goal. Lacrov suggested.
+
+take place on December 9 and 10 ， for the virtual conference.采取虚拟会议。
+The stated goals of the event have been extremely vague, 会议目的模糊。
+
+评论：
+Biden lost before 和 even started. us = good guys，them = bad guys。Hollywood mentality。好莱坞心理。
+
+西方世界以外的国家都很团结，然而西方世界却比以前更分裂。
+
+notice the singular "leader," not the plural "leaders
+
+Pointing at an invented foreign enemy and riling up so called nationalism is as old as time.
+
+ as Plato put, does not listen to the wisest, who are the ones who ought to rule but are often ignored or even despised.
+
+The only reason for an embassy is to use "diplomatic immunity" to bring spys, money, drugs and guns in to your country without it being checked.
+
+观点：大使馆的观点，是各国间谍的汇聚地。认为实体大使馆是历史遗迹，应该通过网络安排。这样可以保证国家安全。
+有人引用柏拉图的话。美国所谓的民主政治是虚假的。etc。
 
 
 
