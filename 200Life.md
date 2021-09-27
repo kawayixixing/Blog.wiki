@@ -105,6 +105,36 @@ Keep in mind that not every angle works for every person. 并不是每个角度�
 
 The key is to mix it up, try new things.不断尝试。
 
+### 1.6 [Photographing Children – Composition](https://digital-photography-school.com/photographing-children-composition/) 
+
+给孩子拍照-构图
+
+![baby1](https://i0.wp.com/digital-photography-school.com/wp-content/images/composition-kids.jpg?resize=300%2C200&ssl=1)
+
+ the most important tip I’ve learned in photographing them is to get on their level.与他们同一视角。
+
+dwarf them and make them look almost toy-like. 采用高视角给孩子拍照会让他们看起来很低矮。
+
+they are so immobile. 婴儿们因为安静不动，所以很难拍照，so 把baby放在小毯子上是一个不错的法子。put them on a baby rug.
+然后自己躺在他旁边，相机放在地板上进行拍照。lie down next to them with your camera right on the floor. 通过种方式，你可以让观众看到婴儿的美丽大眼睛，如果婴儿可以抬起头来，amazing，你可以在他们的眼睛中发现自己。
+
+![baby2](https://i1.wp.com/digital-photography-school.com/wp-content/images/composition-kids-2.jpg?resize=300%2C200&ssl=1)
+
+这个方法同样适合大孩子。给大孩子拍照的最好的时间是当他们做自己享受的事情的时候。
+当他们做活动时，采用大量镜头，可以包括他们的父母，留意他们摔倒或滑稽的时候，给他们拍照。
+
+有时可以使用连续拍照模式。Shooting just one frame at a time can mean you miss these golden opportunities.一次拍一张可能错过最佳时刻。连续拍照的另一个好处是，几张照片结合起来后，可能会讲述一个故事。
+
+![baby3](https://i1.wp.com/digital-photography-school.com/wp-content/images/IMG_815.jpg?resize=200%2C300&ssl=1)
+![baby4](https://i0.wp.com/digital-photography-school.com/wp-content/images/composition-kids-3.jpg?resize=200%2C300&ssl=1)
+![baby4](https://i1.wp.com/digital-photography-school.com/wp-content/images/IMG_817.jpg?resize=200%2C300&ssl=1)
+
+另一个改变拍摄角度的好方法是使用不同的焦距 use different focal lengths, 多买几个镜头吧。哈哈哈。
+
+接近孩子的时候，使用广角焦距拍照，很有效。 with a wide angle focal length can be particularly effective .
+
+A zoom lens 变焦镜头，DSLR 单反相机。
+
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
@@ -226,6 +256,20 @@ The only reason for an embassy is to use "diplomatic immunity" to bring spys, mo
 观点：大使馆的观点，是各国间谍的汇聚地。认为实体大使馆是历史遗迹，应该通过网络安排。这样可以保证国家安全。
 有人引用柏拉图的话。美国所谓的民主政治是虚假的。etc。
 
+### 1.6 [Greman news](https://www.rt.com/news/535812-germany-general-election-projections/)
 
+德国大选 - 保守派(CDU)拉舍尔和社会民主党(SPD)肖尔茨，in polls 民调中，。
+
+a neck-and-neck race，势均力敌
+
+Die Linke 左翼党，the right-wing Alternative 右翼党
+
+Despite varying poll results, 尽管民调结果各不相同。
+
+SPD  Lars Klingbeil has predicted a victory for his party.
+
+评论：并不是所有人都参加了投票; 德国没军队，谁当选都一样。
+
+观点：德国有很多奇奇怪怪的政党。不同党派之间既有合作也有竞争。不同党派可以选择联盟。新任总统需要引领德国经济复苏。
 
 
