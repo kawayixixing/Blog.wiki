@@ -135,6 +135,26 @@ they are so immobile. 婴儿们因为安静不动，所以很难拍照，so 把b
 
 A zoom lens 变焦镜头，DSLR 单反相机。
 
+### 1.7[Photographing Babies – Zoom in](https://digital-photography-school.com/photographing-babies-zoom-in/)
+
+如何放大婴儿照片。
+
+太小的婴儿很难去拍照，因为他们躺在那里几乎没有表情，除非你足够幸运可以捕捉到他们呼吸的的时候，那看起来像smile。unless you’re lucky enough to capture the moment when they get gas which can look like a smile of course。
+
+大多数父母对单独拍摄婴儿的身体一部分的照片也很感兴趣。
+I found most parents responded well to were those shots where I isolated just one part of the baby.
+
+![baby1](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-babies.jpg?resize=250%2C375&ssl=1)
+
+eye catching 引人注目
+
+放大整体的一部分，突出身体的尺寸和细节，对新生儿来特别有效。
+Zooming in on part of the whole accentuates the smallness and detail of their little body parts and is especially effective for very newborn babies.
+
+使用不同的clors调色，可以突出小手和小脚唤起的情绪和情感。
+ play with the colors in these shots (black and white or sepia shots can accentuate the mood and emotion that little hands and feet evoke).
+
+
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
@@ -271,5 +291,26 @@ SPD  Lars Klingbeil has predicted a victory for his party.
 评论：并不是所有人都参加了投票; 德国没军队，谁当选都一样。
 
 观点：德国有很多奇奇怪怪的政党。不同党派之间既有合作也有竞争。不同党派可以选择联盟。新任总统需要引领德国经济复苏。
+
+### 1.7 [Canada news](https://www.rt.com/news/535979-canada-propaganda-military-rogue/)
+
+Canadian military saw Covid-19 pandemic as ‘unique opportunity’ to deploy propaganda on own population – report
+加拿大认为Covid-19大流行是一次在本国进行宣传的好机会
+
+加军方承认在政府未经授权的情况下给本国居民宣传，坚称Covid-19大流行既是前所未有的机遇，也是需要避免的危机。
+acknowledged, propaganda, pandemic, insisting unprecedented, a crisis to be averted.
+
+information operations and targeting policies and doctrines are aimed at adversaries and have a limited application in a domestic concept。信息行动和目标政策理论是针对对手的，在国内应用有限。
+
+检测和收集公共信息的机会，以提高对更好的指挥决策的认识。an opportunity to monitor and collect public information in order to enhance awareness for better command decision-making.”
+
+glean information from "public social media accounts“ 军方也从社交媒体上获取信息。Senior military officers claimed the data was required. 军方称获取这些数据是必要的。
+
+personal data might affect Canada’s vaccine distribution, 个人数据影响疫苗分发。
+
+评论：加军司令部制定的宣传技巧与美军在阿富汗战争期间使用的宣传技巧类似。加政府很难为自己的行为负责。
+
+观点：军方的行动没有获得政府批准，但军方认为这不需要政府批准。军方通过借此机会了解国内心理行动细节。军方采用信息和心理战控制国内疫情，包括但不限于获取公民的个人信息。但未经政府批准，这让群众感觉不对劲。居然有人引用圣经词，然后对个别用词不对进行分析，比如应该使用Crime来代替transgression。犯罪不是错误，错误，无辜的错误，是可以被原谅的，但从来没有被免费原谅。犯错导致某人财产受损，应该对其进行赔偿。采用圣经故事来解释词语。啊这。
+
 
 
