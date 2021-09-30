@@ -135,7 +135,7 @@ they are so immobile. 婴儿们因为安静不动，所以很难拍照，so 把b
 
 A zoom lens 变焦镜头，DSLR 单反相机。
 
-### 1.7[Photographing Babies – Zoom in](https://digital-photography-school.com/photographing-babies-zoom-in/)
+### 1.7 [Photographing Babies – Zoom in](https://digital-photography-school.com/photographing-babies-zoom-in/)
 
 如何放大婴儿照片。
 
@@ -154,6 +154,41 @@ Zooming in on part of the whole accentuates the smallness and detail of their li
 使用不同的clors调色，可以突出小手和小脚唤起的情绪和情感。
  play with the colors in these shots (black and white or sepia shots can accentuate the mood and emotion that little hands and feet evoke).
 
+### 1.8 [Photographing Birth Scenes](https://digital-photography-school.com/photographing-birth-scenes/)
+
+![baby1](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/birth-2jpg.jpg?resize=240%2C180&ssl=1)
+
+刚出生的婴儿所拍照的彩色照片，会带有 the vividness of the blood 生动的血管，所以，对一些人来说很horror，对一些人来说很ok，但还有一种方法将图片转为黑白照片，那会很stunning， 令人震惊。
+
+like this
+
+![baby2](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/birth.jpg?resize=300%2C225&ssl=1)
+![baby3](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/birth2.jpg?resize=300%2C225&ssl=1)
+
+使用黑白照可以将人们的一些注意力。
+### 1.9 [Getting Horizons Horizontal](https://digital-photography-school.com/getting-horizons-horizontal/)
+
+让视野水平
+
+构图的时候，记得参考地平线。
+
+Darren Rowse 以前拍的照片：
+
+![screen1](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/crooked-2.jpg?resize=449%2C293&ssl=1)
+
+There have a mistake: The roof of the building is crooked (sloping down to the left). 建筑倾斜可能怪建筑老旧，而，水天衔接的地方，是倾斜的。Oceans don’t slope upwards. 海不会向上倾斜。拍照时只关注了颜色而忽略了地平线。When I took this photo I was so concerned with getting the colors right that I completely forgot to look at the horizon and make sure that it was level.
+
+这是新手常见的问题，会破坏原本精彩的镜头。 It has the ability to spoil otherwise brilliant shots.
+
+要么参考地平线，要么远离地平线。
+
+稍微偏离水平方向除了让看你照片的人感到头晕目旋，其他没有任何作用。‘Slightly’ off horizontal does nothing except make your photos viewers feel dizzy or lean their heads when they view your shots.
+
+方法: 将地平线与取景器的顶部与底部对齐。
+
+use some tools to fix the bad photo
+
+![screen2](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/straight.jpg?resize=449%2C298&ssl=1)
 
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
@@ -311,6 +346,65 @@ personal data might affect Canada’s vaccine distribution, 个人数据影响�
 评论：加军司令部制定的宣传技巧与美军在阿富汗战争期间使用的宣传技巧类似。加政府很难为自己的行为负责。
 
 观点：军方的行动没有获得政府批准，但军方认为这不需要政府批准。军方通过借此机会了解国内心理行动细节。军方采用信息和心理战控制国内疫情，包括但不限于获取公民的个人信息。但未经政府批准，这让群众感觉不对劲。居然有人引用圣经词，然后对个别用词不对进行分析，比如应该使用Crime来代替transgression。犯罪不是错误，错误，无辜的错误，是可以被原谅的，但从来没有被免费原谅。犯错导致某人财产受损，应该对其进行赔偿。采用圣经故事来解释词语。啊这。
+
+### 1.8 [YouTube news](https://www.rt.com/news/536174-youtube-bans-anti-vax/)
+
+YouTube bans ALL anti-vax videos, ramping up Covid-era censorship campaign
+YouTube 屏蔽了所有反疫苗的视频，加强有关新冠的审查。
+
+屏蔽所有有关疫苗无效或有害的视频。 ban all “harmful vaccine content” from its platform, including claims that vaccines are ineffective at reducing disease transmission.
+
+有关新冠疫苗的错误信息传播不断增长。
+
+The new rules prohibit content alleging that vaccines “cause chronic side effects,” that they “do not reduce transmission or contraction of disease,” and that they contain unlisted ingredients like fetal cells. The rules apply to all currently approved and administered vaccines, and not just Covid-19 shots.
+新规定禁止声称疫苗会引起慢性副作用，疫苗不会减少疾病传播或感染，等等。即屏蔽所有有关疫苗的负面消息。
+
+
+At first glance, the rules are open to interpretation. 乍一看，这些规则是可以理解的。
+
+Hepatitis A 甲型肝炎 Rubella 风疹 Chickenpox 水痘
+
+违反三次规定会被封号violating these new rules will receive a series of “strikes” from YouTube, with three strikes resulting in the termination of the offending channel.
+
+？？？ YouTube policy adds some videos claims masks do not play a role in preventing the contraction or transmission of Covid-19.
+YouTube的官方视频说，口罩没有在科学上达成共识，认为其可以防止病毒传播。建议使用伊维菌素和羟氯喹预防新冠。recommends use of Ivermectin or Hydroxychloroquine for the prevention of Covid-19.”
+
+人们对这两个话题有 contrversial, 争议。
+自去年以来 YouTube 已经删除了13万条视频，因为违反政策。Nevertheless, YouTube stated on Wednesday that over 130,000 videos have been removed since last year for violating this policy.
+ 
+RT’s German-language channels 被封，因为有四条视频是 alleged “medical misinformation” 未经证实的错误医学信息。
+
+在这些 misinformation 中有一个关于德国流行病学家的采访，其对德国政府应对疫情的措施持批评态度，但实际上 他赞成接种疫苗。
+
+阻碍信息传播，也会受到相关将监管部门的调查。
+
+Russian president Vladimir Putin 俄罗斯总统普京。
+
+评论：欣欣向荣的反乌托邦。Vaccines are magic. You can't question magic. 疫苗是魔法，你不能质疑魔法。pharmacy indusrty is part of the empire. 
+
+If you think a politician, who makes millions on insider trading, is easy to buy off, just imagine how easy it is to buy off a scientist that makes only six figures a year. 几百万收买一个政客，何况收买一个一年收入只有六位数的科学家。认为封号会导致用户流失。The vaccines are so amazing and work so well, YouTube has to ban anything negative posted about them. 反讽，哈哈哈，疫苗如此有效，导致YouTube禁止其所有的负面消息。with a coin stuck to his vaxxed arm, 因为拍 了一部片子，在打过疫苗的胳膊上粘了一枚硬币被封号。That's true. The more censorship, the more suspicious I become.等等。
+
+观点：YouTube 有关哪些不该传播，那些受到禁封都会进行声明，但有时候也会乱杀。国外居然还有阻碍信息传播也会受到调查。哈利波特乱入？？？？，有人说，如果平台禁止我做什么事情，那就停止使用那个平台，但是还有人说，我们需要和平台好好玩玩。全球还是有一部分人对疫苗抱有抵抗态度。有趣，哈哈哈。
+
+### 1.9 [Iran news](https://www.rt.com/news/536186-iran-saudi-relations-talks/)
+
+Saudi Arabia & Iran may re-establish relations after series of discrete meetings – reports 沙特与伊朗重新建立关系。
+
+Riyadh 利雅得（阿拉伯半岛中部城市）Tehran 德黑兰
+自从16年断交后，两国重新建立关系。
+
+Baghdad 巴格达（伊拉克首都）
+agenda 议程 bilatrtal 双方的
+
+former US president Donald Trump 在他们中搅局
+
+美国支持阿富汗的喀布尔政府，但喀布尔垮台，塔利班上位后，美军撤退阿富汗。
+
+评论：中东应该团结起来，共同抵抗，以美国以色列英国为首的利益集团。伊朗资助中东的恐怖主义。emmm。噗，伊朗的国外，可能不是本地人，既不是穆斯林也不是伊朗人，而是在本土长大的英国特工。（这观点可以哦）
+
+观点：全球的种族主义还是很，，。评论堆谈到犹太复国主义。emmm。
+
+
 
 
 
