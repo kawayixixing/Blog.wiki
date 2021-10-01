@@ -190,6 +190,29 @@ use some tools to fix the bad photo
 
 ![screen2](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/straight.jpg?resize=449%2C298&ssl=1)
 
+### 1.10 [Getting your images straight - watch your lines](https://digital-photography-school.com/getting-your-images-straight-watch-your-lines/)
+
+除了地平线的水平线参考以外，还有其他的线需要参考。
+就像这张照片：
+
+![human](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/crooked-4.jpg?resize=450%2C295&ssl=1)
+
+crookedly 弯曲地。照片中窗户明显向左倾斜，但是现实是窗户是平的。
+
+有些人可能不会注意这个问题，但是有些人会（有意识或无意识地）且有点破坏形象。Some people viewing the photo will not notice this mistake but others will (either consciously or subconsciously) and it does spoil the image a little.
+
+principle 原理 同样的原理适用于其他类型的照片，比如建筑物。
+
+![gallery](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/crooked-3-1.jpg?resize=300%2C410&ssl=1)
+
+ look at how the bottom of the painting slopes towards the right in comparison to the bottom edge of the view finder. 画的底部明显向右倾斜。
+
+horizontal 水平线 vertical 垂直线 horizon 地平线 gauge 测量 标定
+
+既要参考地平线，也要水平线和垂直线。Don’t just consider the horizon but also look at other horizontal lines and the vertical lines.
+
+
+
 ## 2、Read news - [RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
@@ -311,7 +334,7 @@ The only reason for an embassy is to use "diplomatic immunity" to bring spys, mo
 观点：大使馆的观点，是各国间谍的汇聚地。认为实体大使馆是历史遗迹，应该通过网络安排。这样可以保证国家安全。
 有人引用柏拉图的话。美国所谓的民主政治是虚假的。etc。
 
-### 1.6 [Greman news](https://www.rt.com/news/535812-germany-general-election-projections/)
+### 2.6 [Greman news](https://www.rt.com/news/535812-germany-general-election-projections/)
 
 德国大选 - 保守派(CDU)拉舍尔和社会民主党(SPD)肖尔茨，in polls 民调中，。
 
@@ -327,7 +350,7 @@ SPD  Lars Klingbeil has predicted a victory for his party.
 
 观点：德国有很多奇奇怪怪的政党。不同党派之间既有合作也有竞争。不同党派可以选择联盟。新任总统需要引领德国经济复苏。
 
-### 1.7 [Canada news](https://www.rt.com/news/535979-canada-propaganda-military-rogue/)
+### 2.7 [Canada news](https://www.rt.com/news/535979-canada-propaganda-military-rogue/)
 
 Canadian military saw Covid-19 pandemic as ‘unique opportunity’ to deploy propaganda on own population – report
 加拿大认为Covid-19大流行是一次在本国进行宣传的好机会
@@ -347,7 +370,7 @@ personal data might affect Canada’s vaccine distribution, 个人数据影响�
 
 观点：军方的行动没有获得政府批准，但军方认为这不需要政府批准。军方通过借此机会了解国内心理行动细节。军方采用信息和心理战控制国内疫情，包括但不限于获取公民的个人信息。但未经政府批准，这让群众感觉不对劲。居然有人引用圣经词，然后对个别用词不对进行分析，比如应该使用Crime来代替transgression。犯罪不是错误，错误，无辜的错误，是可以被原谅的，但从来没有被免费原谅。犯错导致某人财产受损，应该对其进行赔偿。采用圣经故事来解释词语。啊这。
 
-### 1.8 [YouTube news](https://www.rt.com/news/536174-youtube-bans-anti-vax/)
+### 2.8 [YouTube news](https://www.rt.com/news/536174-youtube-bans-anti-vax/)
 
 YouTube bans ALL anti-vax videos, ramping up Covid-era censorship campaign
 YouTube 屏蔽了所有反疫苗的视频，加强有关新冠的审查。
@@ -386,7 +409,7 @@ If you think a politician, who makes millions on insider trading, is easy to buy
 
 观点：YouTube 有关哪些不该传播，那些受到禁封都会进行声明，但有时候也会乱杀。国外居然还有阻碍信息传播也会受到调查。哈利波特乱入？？？？，有人说，如果平台禁止我做什么事情，那就停止使用那个平台，但是还有人说，我们需要和平台好好玩玩。全球还是有一部分人对疫苗抱有抵抗态度。有趣，哈哈哈。
 
-### 1.9 [Iran news](https://www.rt.com/news/536186-iran-saudi-relations-talks/)
+### 2.9 [Iran news](https://www.rt.com/news/536186-iran-saudi-relations-talks/)
 
 Saudi Arabia & Iran may re-establish relations after series of discrete meetings – reports 沙特与伊朗重新建立关系。
 
@@ -404,6 +427,32 @@ former US president Donald Trump 在他们中搅局
 
 观点：全球的种族主义还是很，，。评论堆谈到犹太复国主义。emmm。
 
+### 2.10 [Serbia news](https://www.rt.com/news/536252-serbia-deal-kosovo-border-dispute/)
+
+Serbia inks deal with breakaway Kosovo region to end spat that featured jet flyovers and tanks at border
+
+塞尔维亚与分裂地区科索沃签署协议，以结束两国冲突。
+
+科索沃塞族人抗议政府禁止挂塞尔维亚牌照的车辆进入。hundreds of Kosovo Serbs protest against a government ban on entry of vehicles with Serbian registration plates in Jarinje,
+
+ after two days of “intense negotiations. ”经过两天的紧张谈判。
+
+a 10-year-old deal between the nations had expired 两国十年的协议到期
+
+Kosovo order its police to force any cars attempting to across the border to remove Serbian license plates 科索沃要求其警方强制摘掉过境的塞尔维亚车牌。
+
+Serbia had responded by sending military planes to fly near the border, while footage from the area showed tanks and military vehicles deployed to the area.塞尔维亚作为回应，派遣军用飞机到边境附近，坦克和军用车辆部署在该地区。
+
+negotiation 谈判  facilitate 促进 
+The European bloc has been trying to facilitate talks between Serbia and its breakaway region for the past decade, as Kosovo unilaterally proclaimed independence in 2008.
+随着科索沃在08年单方面宣布独立，欧盟近十年来一直努力促进塞尔维亚与分裂地区之间的谈判。
+
+Balkan nation 巴尔干半岛，欧盟18年前称会毫不含糊的支持巴尔干半岛，之前承诺会让巴尔干半岛国家加入欧盟。The countries had all previously been promised they would be ultimately admitted to the EU bloc, with officials promising 18 years ago to give their “unequivocal support for the European perspective of the Western Balkans.”
+
+评论：NATO is desperate for another war. 北约迫切需要一场战争。
+it was all political posturing.这是政治姿态。塞尔维亚处于被北约国家包围的地理位置，所以想要经济发展必须和周围国家正常化。The EU is close, but God is far away。Mark my FUCKING words.记住我的话。有人说美军通过飞机运毒品，到科索沃，证据是，阿富汗是主要的海洛因生产，然而，走私是在科索沃开始的，此同时，没人能解释为什么在伊朗、土耳其、保加利亚、希腊、马其顿没有逮捕走私海洛因的人，当你想从阿富汗运送东西到科索沃时，所有这些国家都需要经过。Everybody knows that most of the world heroin was produced in Afghanistan, all the police forces in Europe know that the trafficking routes start in Kosovo. At the same time nobody can explain why there were no arrests of trafficked heroin in Iran, Turkey, Bulgaria, Greece, Macedonia, all the countries you need to pass through to reach Kosovo when you want to move something from Afghanistan。四个民族说同一种语言。四个“民族”(塞尔维亚人、克罗地亚人、所谓的波斯尼亚人和黑山人)说同一种语言(塞尔维亚语)。南斯拉夫(塞尔维亚)是世界上最好的国家。
+
+观点：这也有喷子，哈哈哈。也有键盘手，哈哈哈。美军通过战争走私毒品，情报局通过毒品销售赚钱，情报局向国会隐瞒。（从来没听说过）。看评论学知识。哈哈哈。
 
 
 
