@@ -211,6 +211,51 @@ horizontal 水平线 vertical 垂直线 horizon 地平线 gauge 测量 标定
 
 既要参考地平线，也要水平线和垂直线。Don’t just consider the horizon but also look at other horizontal lines and the vertical lines.
 
+### 1.11 [Fill Your Frame](https://digital-photography-school.com/fill-your-frame/)
+
+填满镜框
+
+照片留白，虽然可以有令人惊叹的结果，但如果你的照片被一些有趣的点填充，别人也会你赞叹的照片。
+
+**People**
+拍关于人的照片时，如果距离过远会导致人物的面部表情消失。
+This technique is particularly important when taking pictures of people whose facial features tend to disappear when you move more than a few meters away from them.
+
+While it can be appropriate to take shots that put a person in context with the environment that they are in, if they get lost in the picture you might as well just take a shot of the scene and leave them out of it. 然而这也是一种拍摄的方法，可以将人放在他们所处的环境中， 但人物在照片中丢失，则你可能只是拍了一张场景，而将人物排除在外。
+
+![people1](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/tennis.jpg?resize=299%2C225&ssl=1)
+
+This was mainly due to the use of the DSLR and better quality lenses, but it was also a vast improvement due to the fact that I was able to fill my frame with the players. 使用了单反相机和更高质量的镜头，这可以让我将镜头填满。
+
+Shots came alive with rippling muscles, grimaces on faces and even sweat spraying off players as they hit balls. 照片记录下，击球时肌肉起伏，表情变化，甚至是挥汗如雨。
+
+![hit balls1](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/tennis%202-1.jpg?resize=305%2C450&ssl=1)
+![hit balls2](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/tennis%203.jpg?resize=305%2C450&ssl=1)
+
+**Still Life**
+
+静物-填满镜头不止适合与人也适合与物。作者的两张照片吐嘈
+While many of the shots were poorly framed, badly exposed and had little planning – they were the shots people ‘ooohed’ and ‘aaahed’ about. Here’s two of them. 虽然取景很差，曝光很差，但这些照片却让人啧啧称赞。
+
+![fish](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/fish.jpg?resize=300%2C225&ssl=1)
+![millet](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/grain.jpg?resize=300%2C225&ssl=1)
+
+So how do you fill your frame?
+
+- Use your Optical Zoom. 使用光学变焦
+- Use your legs. 用你的腿
+- Crop your Shots. 裁剪照片，是一个好选择，但会损失图像质量
+
+数码变焦会降低照片质量，所以建议关掉数码变焦，推荐1 and 2.
+
+### 1.12 [Low Light Sports Photography](https://digital-photography-school.com/low-light-sports-photography/)
+
+弱光运动摄影
+
+第1.3篇讲过，这篇文章是回复粉丝关于弱光运动摄影的技巧。就是大量实验，调整快门速度，ISO感光度，lenses镜头。
+
+
+
 
 
 ## 2、Read news - [RT news](https://www.rt.com/news/)
@@ -453,6 +498,71 @@ Balkan nation 巴尔干半岛，欧盟18年前称会毫不含糊的支持巴尔�
 it was all political posturing.这是政治姿态。塞尔维亚处于被北约国家包围的地理位置，所以想要经济发展必须和周围国家正常化。The EU is close, but God is far away。Mark my FUCKING words.记住我的话。有人说美军通过飞机运毒品，到科索沃，证据是，阿富汗是主要的海洛因生产，然而，走私是在科索沃开始的，此同时，没人能解释为什么在伊朗、土耳其、保加利亚、希腊、马其顿没有逮捕走私海洛因的人，当你想从阿富汗运送东西到科索沃时，所有这些国家都需要经过。Everybody knows that most of the world heroin was produced in Afghanistan, all the police forces in Europe know that the trafficking routes start in Kosovo. At the same time nobody can explain why there were no arrests of trafficked heroin in Iran, Turkey, Bulgaria, Greece, Macedonia, all the countries you need to pass through to reach Kosovo when you want to move something from Afghanistan。四个民族说同一种语言。四个“民族”(塞尔维亚人、克罗地亚人、所谓的波斯尼亚人和黑山人)说同一种语言(塞尔维亚语)。南斯拉夫(塞尔维亚)是世界上最好的国家。
 
 观点：这也有喷子，哈哈哈。也有键盘手，哈哈哈。美军通过战争走私毒品，情报局通过毒品销售赚钱，情报局向国会隐瞒。（从来没听说过）。看评论学知识。哈哈哈。
+
+### 2.11 [Afghanistan news](https://www.rt.com/news/536465-bagram-airfield-lights-photo/)
+
+US-abandoned Bagram base reportedly operational for first time in two months, as rumors swirl of Chinese military presence
+美国遗弃的巴格拉姆基地两个月来首次启用，有关中国军事存在的传言四起。
+
+巴格拉姆机场，曾经是美国领导的北约在阿富汗任务的关键。据说重新被启用，有传言说有境外势力参与，矛头指向中国，但中国否认窥视该基地。Bagram Airfield, once the linchpin of the US-led NATO mission in Afghanistan, is said to be powered and serving planes again. A foreign force is rumored to be involved, with fingers pointed at China, which denied eyeing the base.
+
+社交媒体上有人分享了一张机场强光灯开启的照片。机场重新为飞机提供服务。且期间有几架飞机在该机场起落。A photo shared on social media purportedly shows the base on Sunday night with its floodlights on. There are claims that several planes have landed at and taken off from the airfield in recent hours. If confirmed, it would be the first time Bagram had served aircraft in almost 50 days, marking a significant development.
+
+该机场于七月随着美军撤离阿富汗被弃用，本打算给阿富汗国民政府维持，但由于八月份政权崩溃，巴格拉姆被移交到塔利班手里。
+The base was abandoned by US troops in early July as the Pentagon prepared for the withdrawal of most of its troops from Afghanistan. It had been intended that the Afghan national government would maintain it, but the regime’s subsequent collapse in August put Bagram in the hands of the Taliban.
+
+毫不疑问，运用该机场需要专业的知识和技术，所以可以确定的是有境外势力参与。矛头直指中国是新的操纵者，尽管北京否认往阿富汗派兵。The base was abandoned by US troops in early July as the Pentagon prepared for the withdrawal of most of its troops from Afghanistan. It had been intended that the Afghan national government would maintain it, but the regime’s subsequent collapse in August put Bagram in the hands of the Taliban.
+
+九月印度一家报纸报道说，塔利班领导人与巴基斯坦和中国就阿富汗空军基地的未来问题进行了协商，将巴格拉姆机场交由中国运营。中国外交部发言人王文斌驳斥该报道为纯属假新闻。In early September, an Indian newspaper claimed Taliban leaders were in talks with Pakistan and China over the future of Afghanistan’s air bases, and that Bagram had been slated to be handed over to Chinese operators. Chinese Foreign Ministry spokesperson Wang Wenbin dismissed the report as “purely fake news.”
+
+
+On Sunday, the Taliban denied there was any Chinese military presence at Bagram. Some reports speculated that the base might have been lit overnight as a security precaution due to some fighting that was going on in the area. 周日，塔利班否认在巴格拉姆有中国军事存在。一些报道猜测，由于该地区正在发生战争，该基地通宵灯作为安全措施。
+
+The decision to abandon Bagram Airfield is a thorny issue for the Biden administration. Republican critics say the US military should have kept it and used it for the evacuation of troops and allies from Afghanistan, rather than relying on Kabul International Airport.
+对拜登政府来说,放弃巴格拉姆机场是一个棘手的问题 共和党批评人士表示,美国军方本应保留这座机场,并将其用于从阿富汗撤出军队和盟友,而不是依赖喀布尔国际机场
+
+Senior Pentagon officials rejected the reasoning, saying that securing Bagram and the 25-mile (40km) stretch of land separating it from the Afghan capital would have required significantly more troops than the limit of 650 it was aiming at. This would have violated the withdrawal agreement the US struck with the Taliban under President Donald Trump, making the soldiers ready targets for militant attacks.五角大楼高级官员回应到，为了维持距离阿富汗首都40km的安全距离，需要至少650人，这违反了美军撤离阿富汗的协定。
+
+A Chinese takeover of the base, which became a symbol of the two-decade US military occupation of Afghanistan, had been predicted by Nikki Haley, the Trump-era US ambassador to the UN. Speaking to Fox News, she claimed Beijing would “make a move for Bagram” as part of a wider strategy to “use Pakistan to get stronger to go against India.” 美驻联合国大使曾预测，中国将接管该基地，将为巴格拉姆采取行动，作为利用巴基斯坦变得强大来对抗印度。
+
+评论：痛批美国与穆斯林为敌，hate china，hate russia。感谢您提供的基础设施，美国感谢苏联建造的基础设施。除非见到真正的证据，不然我不信。
+
+观点：美国的军事布局，已经惹怒了很多人。但也不乏中国借助该基地对印度施压。
+
+### 2.12 [Israel news](https://www.rt.com/news/536459-israel-green-pass-crash/)
+
+Israel delays Covid Green Pass update after Health Ministry’s system crashes under massive traffic 以色列卫生部系统瘫痪，推迟新冠绿色通行证的更新
+
+Israel’s plan to reissue coronavirus Green Passes, making them available only to those with booster shots, 以色列计划只允许给注射过疫苗的人发放绿码。
+
+Under the new rules that came into force on Sunday, the Green Passes of all Israelis were to become void, with citizens being told to re-register on the system to maintain their access to public venues, including restaurants and gyms. 周日新规，所有人的绿码失效，需要重新注册，以确保进入公共场所的权限，包括餐厅和健身房。
+
+However, there was a catch: only those who had received their third, booster shot, or who’d had their second jab within the past six months, would have been eligible to renew, meaning between 1.5 and 1.7 million people would have lost their Green Pass privileges. 然而，有个问题：只有那些在过去6个月内接受了第三次、加强注射或第二次注射的人才有资格续签，这意味着150-170万人将失去绿码。
+
+In early August, Israel became one of the first countries in the world to launch a booster campaign, and has already inoculated more than three million of its citizens with the third shot. 8月初，以色列成为世界上最早号召接种疫苗的国家之一，并已为300多万公民注射了第三针疫苗。
+
+Many of those people rushed to the special website set up by the Health Ministry to get their new Green Passes, but they were met with a message saying the page was undergoing maintenance. The system worked for only a few hours early on Sunday morning before crashing due to the massive number of pass requests, local media reported. 许多人到卫生部网站上领取绿码，但受到的信息是，页面正在维护。据当地媒体报道，系统在周日早上仅运行了几个小时，就因大量的绿码申请而崩溃。
+
+After some time, the Health Ministry issued a statement saying the old Green Passes would remain valid “for the next few days.” It’s currently unclear when the system will be back online. 过了一段时间，卫生部发布了一份声明，称旧的绿码接下来几天仍有效，目前不清楚该系统何时重新上线。
+
+Even members of the Israeli government were affected, with Construction and Housing Minister Ze’ev Elkin blaming the Health Ministry for creating the “mess.” 甚至是以色列官员都受到了影响，住建部部长指责卫生部制造了混乱。
+
+Israel has so recorded more than 1.29 million infections and 7,778 deaths since the start of the Covid-19 pandemic. It experienced a spike in cases in the summer, due to the emergence of the more contagious Delta variant, but Health Ministry Director-General Nachman Ash insisted earlier this week, “The fourth wave [of the coronavirus] is coming to an end.” 疫情以来，以色列记录129万感染，7778例死亡。德尔塔变种出现，夏天该国的病例新增。但卫生部总干事本周早些时候称，第四波即将结束。
+
+评论：疫苗滞销，需要再打一次。emmm，新闻是心理战。
+Greed has no limits. 人心不足蛇吞象
+
+观点：重大事件的网络阻塞，造成了混乱，确实很意外。我想到了铁路12306太强了。
+
+
+
+
+
+
+
+
+
+
 
 
 
