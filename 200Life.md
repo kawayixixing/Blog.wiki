@@ -254,6 +254,35 @@ So how do you fill your frame?
 
 第1.3篇讲过，这篇文章是回复粉丝关于弱光运动摄影的技巧。就是大量实验，调整快门速度，ISO感光度，lenses镜头。
 
+### 1.13 [Give Your Subject Space to Look Into](https://digital-photography-school.com/give-your-subject-space-to-look-into/)
+
+给你的主题一些观察的空间
+
+![person](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/2021/04/give-your-subject-space-to-look-into-1.jpg?w=1500&ssl=1)
+
+‘When taking pictures of people which side is it best to put them on, the right or the left?’ 人物拍照时，最后把人放在左边还是右边？
+
+if their head is pointing in that direction it is best to place them on the opposite side of the frame. 如果他们的头指向那个方向，最好吧他们放在画面的另一边。
+
+![person1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/2021/04/give-your-subject-space-to-look-into-2.jpg?w=1500&ssl=1)
+
+朝其头指向的方向给予一些空间。 given them some space on the side that they are pointing/looking.
+
+The reason for this is that when a person views an image with a person looking in one direction or the other their eyes also are drawn in that direction. In a sense you’re giving the subject of your image some space to look into and in doing so create a natural way for the photos viewer to flow into the photo also. 这样做的原因是，当一个人朝一个方向看时，他们的眼睛会被吸引到那个方向上去。从某种意义上来说，您为图像的主题提供了一些空间来观察，这样做也为看照片的人提供了一直自然流动。
+
+![baby1](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2021/04/give-your-subject-space-to-look-into-3.jpg?w=1500&ssl=1)
+
+Even just a slight turn of the head can be effectively framed using this technique. 使用这种技术，即使总是轻微的转动头部也可以有效地构图。
+
+也可打破这种规则，会产生有趣的镜头，他们在某些层面看起来可能不太美观，可能会让看照片的人紧张，但这种对照片的反应也可能非常强大。Of course, breaking this rule produces interesting shots (in some cases more so). They might not be as aesthetically pleasing on some levels and could leave those viewing your images feeling a little on edge but this type of reaction to photos can be quite powerful also.
+
+
+
+
+
+
+
+
 
 
 
@@ -553,6 +582,48 @@ Israel has so recorded more than 1.29 million infections and 7,778 deaths since 
 Greed has no limits. 人心不足蛇吞象
 
 观点：重大事件的网络阻塞，造成了混乱，确实很意外。我想到了铁路12306太强了。
+
+### 1.13 [Taxes news](https://www.rt.com/news/536490-pandora-papers-offshore-tax-leaders/)
+
+‘Pandora papers’: New leaks reveal how world leaders use offshore companies to dodge millions of dollars in taxes
+潘多拉发文：新的泄密事件揭示了世界领导人使用离岸公司逃避数百万美元的税收
+
+Leaked papers appear to show how some of the world’s elites accumulate property empires while avoiding millions in taxes, with reports focusing on European, Middle Eastern and South American leaders, and world-famous celebrities.泄密文件显示世界精英在避数百万的税收的同时积累房地产帝国，报告重点关注欧洲，中东，南美领导人及世界知名名人。
+
+
+Obtained from 14 offshore banking institutions and analyzed by the International Consortium of Investigative Journalists (ICIJ), the ‘Pandora Papers’ reveal the financial chicanery of more than 100 billionaires, 35 current and former world leaders, and 300 public officials. The first round of information, handed to a select list of international outlets and studied by “600 journalists,” was published on Sunday.从14家离岸银行机构获取并由国际调查记者联盟分析，潘多拉报告，揭示了 100 多位亿万富翁、35 位现任和前任世界领导人以及 300 位公职人员的金融骗局。第一轮信息，交给精选的国际媒体，并由600名记者研究，于周日发布。
+
+According to the ICIJ, King Abdullah II of Jordan is a prolific user of shell corporations to manage his global property empire. The monarch reportedly used 36 of these companies from 1995 to 2017 to purchase 14 luxury properties in the US and UK worth more than $106 million. The king’s lawyers say he used these stand-in companies to maintain his privacy rather than to dodge any taxes.据ICIJ报道：约旦国王卜杜拉二世，经常使用空壳公司管理他的全球地产。据报道，从1995年至2017年国王利用其中36家公司购买14处在美和英价值超过1.06亿美元的豪宅。国王的律师说，他利用这些代理公司是为了维护自己的隐私，而不是去避税。
+
+Azerbaijan’s ruling Aliyev family has traded almost $500 million worth of British property in recent years, according to the leaks. One of these properties was sold by an Aliyev-owned front company to the Queen’s crown estate for a sizable $90 million. 据泄密事件报道，阿塞拜疆执政的阿耶夫家族近年来交易了价值5亿美元的英国财产。其中一处房产被阿耶夫旗下的一家前台公司，以9000万美元的价格卖给了女王皇冠庄园。
+
+Two EU leaders are named in the leaks: Czech Prime Minister Andrej Babiš, who used an offshore investment company to acquire a $22 million château in the South of France, and President Nicos Anastasiades of Cyprus, who founded a law firm accused of hiding a Russian billionaire’s wealth. 泄密时间中提到了两位欧盟领导人，捷克总理安德烈巴比什，他利用离岸投资公司收购了法国南部一座价值2200万美元的城堡，以及塞浦路斯总统Nicos Anastasiades 他创办了一家被指控隐藏俄罗斯亿万富翁财富的律师事务所。
+
+Former British prime minister Tony Blair and his wife Cherie are mentioned, with the pair allegedly having dodged $422,603 in property taxes when they purchased an $8.8 million London office partially owned by the family of a prominent Bahraini lawmaker. The Blairs were apparently able to circumvent these taxes by purchasing the foreign holding company that owned the office.前英国首相和他的妻子也被提到，这对夫妇通过购买价值880万美元的伦敦办公室，逃避了422603美元的财产税，该把公司归巴林一位著名议员的家族所有。布莱尔家族显然能够通过购买这些办公室的外国控股公司来规避税收。
+
+名单内包含的领导人很多：The list of leaders is extensive, and also includes Ukrainian President Volodymyr Zelensky, Kenyan President Uhuru Kenyatta, Lebanese Prime Minister Najib Mikati, and Sheikh Mohammed bin Rashid Al Maktoum, the prime minister of Dubai and vice president of the United Arab Emirates.
+
+Despite featuring an image of Vladimir Putin front and center on their introductory piece, and mentioning Putin nearly 50 times in a spin-off article about the “hidden riches of Putin’s inner circle,” The Guardian had to admit in its reporting that the Russian president “does not appear in the files by name.” Instead, the paper focused on Putin’s “friends,” including billionaire businessman Gennady Timchenko, and Putin’s rumored past “girlfriend.”俄罗斯总统普京没有被正面提及，但其朋友圈被一一点名。
+
+A number of celebrities are mentioned in the leaks, including pop star Shakira and former cricket superstar Sachin Tendulkar of India. Lawyers for both stress that their offshore holdings were legitimate and declared to the tax authorities.报告也提及很多名人。双方律师强调他们的境外持股是合法的，并向税务机关报税。
+
+Offshore banking is not illegal, and is often used by the wealthy to avoid taxes, while shell companies are frequently used to distance the rich from their holdings for political reasons or reasons of public image. However, such mechanisms make it easier to hide ill-gotten gains from the eyes of law enforcement or regulators.
+离岸银行并不违法，富人常用它来避税，但空壳公司不常在明面上，它和富人保持距离，这个机构容易在执法或监管机构眼中隐藏不义之财。
+
+“There’s never been anything on this scale and it shows the reality of what offshore companies can offer to help people hide dodgy cash or avoid tax,” Fergus Shiel of the ICIJ told the BBC. “They are using those offshore accounts, those offshore trusts, to buy hundreds of millions of dollars of property in other countries, and to enrich their own families at the expense of their citizens.” 这属于大规模事件。通过这些空壳公司，购买其他国家的地产，牺牲公民利益，来充实自己的腰包。
+
+However, the leaks reveal a status quo that few would find surprising, especially since the 2016 Panama Papers and 2017 Paradise Papers offered readers a look into the world of offshore banking. 然而这样的大规模事件，很少有人感到惊讶，16年的巴拿马文件和17年的天堂文件报道都揭露了离岸银行的业务世界。
+
+Despite the major names listed in the latest document trove, the journalists behind the leaks don’t expect anything to change. “When you have world leaders, when you have politicians, when you have public officials, all using the secrecy and all using this world, then I don’t think we’re going to see an end to it,” ICIJ Director Gerard Ryle told The Guardian. 即使揭露了也不一定能改变什么，当世界有领导人，有政治家，有公职人员，所有人都有秘密，所有人都在利用这个世界，我认为我们不会看到它的终结。
+
+评论：有人对美国绝望; YouTube让世界获取知识变得相对公平。
+Sometimes when people are miserable, they take out their misery on those around them，有时当人们感到痛苦时，他们会把痛苦发泄在周围人的身上。如何阻止难民涌入，那就别再偷他们的钱了。
+把穷人的背叛和随之而来的生活水平降低怪罪于穷人，而不是怪罪于罪魁祸首-那些偷钱的人。没有难民就不会有慈善。
+
+观点：奇事年年有，今年特别多。通过境外公司来合理避税，这是富人们人尽皆知的方法，空壳公司太多了。政府官员的贪污腐败，不可能解决的。世界上的领导人，如此，何况，我们呢。安稳度日，家庭平安，朋友和睦，就好了。
+
+
+
 
 
 
