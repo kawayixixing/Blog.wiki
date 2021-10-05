@@ -276,6 +276,105 @@ Even just a slight turn of the head can be effectively framed using this techniq
 
 也可打破这种规则，会产生有趣的镜头，他们在某些层面看起来可能不太美观，可能会让看照片的人紧张，但这种对照片的反应也可能非常强大。Of course, breaking this rule produces interesting shots (in some cases more so). They might not be as aesthetically pleasing on some levels and could leave those viewing your images feeling a little on edge but this type of reaction to photos can be quite powerful also.
 
+### 1.14 [The best travel photography lenses: our top 12 picks](https://digital-photography-school.com/travel-photography-which-lenses-to-take/)
+
+旅行时候所需要带的镜头
+
+要买就买买得起的最好的，镜头的提升比提升相机本身更能改善图像质量。
+
+考虑旅行镜头需要注意以下几点：
+
+- Weight 重量。少即是多。只需要包括基础的物品，三脚架、滤光片、外接闪光灯、备用电池、充电器。谨防被偷。
+
+- Versatility 多变的。As a result a lens that is as versatile as possible in terms of zoom size and speed can be well worth investing in.在变焦大小和速度方面尽可能的携带多用途的镜头。
+
+- Lens Speed 镜头速度。太阳下山，有时候照片质量也下降。旅行时的光线暗淡是很常见的。所以需要一个快速镜头。镜头的速度用镜头F后面的数字表示。数字越低，镜头能够击中图像传感器的光线越多，能够拍摄的快门速度也就越快。在低光拍摄时，快速镜头是一个优势。The speed of a lens is signified by the number that usually appears after the ‘f’ on the lens (it’s aperture). For example – the 18-55mm lens that is usually bundled with a Digital Rebel XT has an aperture of f/3.4-5.6. This means at the 18mm focal length the aperture is f/3.5 and at the 55mm focal length it has a maximum of f/5.6. The lower the number the more light the lens allows to hit your image sensor and the faster shutter speed you’ll be able to shoot at (ie the lower the number the faster the lens). When shooting in low light a fast lens is a real advantage.
+
+在这个领域，对镜头的投资越多，越能提升照片质量。Having said that - 话虽如此。但并不意味着，你没有好镜头就不能拍出好照片。
+
+建议：一个是宽范围的变焦镜头，一个是快速且轻巧的定焦镜头。
+
+**推荐镜头1:**
+
+Canon EF 24-105mm f/4L IS
+
+let me start by saying that 让我先说。这不便宜。但是推荐理由是:
+- it’s image quality is renowned as one of the best zoom lenses going around. This is an ‘L’ series lens which is a ‘luxury’ or Pro level. 公认的最好的变焦镜头之一。专业级水平。
+
+-  focal length is wide and will cover a variety of situations and needs 焦距覆盖范围广
+
+- while f/4 isn’t super fast it will do you fine in many lighting situations – especially anything shot in daylight. It’s f/4 across all focal lengths so it is faster than the 18-55mm at full extension. f/4并不算快，但也表现良好。
+
+- this lens has Image Stabilization (IS) which will allow you to handhold shots at up to 2 stops faster than normal (this means in low light you can slow your shutter speed a couple of stops without suffering camera shake). 图像稳定功能，可以放慢快门速度，手持拍摄，而图像不抖动。
+
+当然也有劣势
+
+- 尺寸和重量。Weight/Size – this is not the lightest lens going around and by the end of a day of it hanging around your neck you’ll know about it 挂在脖子一天，你就知道了。
+
+- Price，价格 no cheap
+
+-Speed f/4 还可，但不是最快的。
+
+Alternatives to the 24-105mm f/4L IS 可用以下几款作为替代。
+
+- Canon EF 24-70mm f/2.8L USM 同样的价格、重量和质量，没有图像稳定，变焦范围更短。适合低光拍摄。
+
+- Canon EF 28-135mm f/3.5-5.6 IS USM 这是一款更实惠的，但牺牲了图像质量。有宽范围的焦距，在28mm下想对于24-105mm的镜头有有更快的速度和图像稳定。这是一个通用的镜头，虽然图像质量不如L系列镜头。更轻更小巧。
+
+**推荐镜头2:**
+
+Canon EF 50mm f/1.8 II Camera Lens
+
+优势：
+
+- Speed f/1.8算是最快的镜头了，尤其是在室内不能使用闪光灯或暗光处，这是一个很棒的选择。
+
+- Weight/Size 很适合放在口袋。夜出拍照。
+
+- Price 价格，很亲民
+
+- Quality 质量，价格低所以质量一般，但是，是同价位质量最好的。
+
+- Focal length 焦距。尽管是定焦，但处理人像和街景方面很棒。
+
+劣势：on the downside of this lens:
+
+- Focal length, 定焦非变焦。在风景照中相当于80mm镜头。
+
+- Build quality，有种塑料感，且有噪点，并不能在弱光下最快聚焦。
+
+Alternatives to the 50mm f/1.8 该镜头的替代
+
+- Canon EF 50mm f/1.4 USM f/1.8的老大哥，同样体积小，光线好，照片清晰，价格贵，但也合理，在图像质量方面很好。
+
+- Canon EF 28mm f/1.8 USM 28mm的广角镜头也值得考虑，体积小，质量轻，速度快，不太贵，和f/1.4特性差不多。
+
+- Canon EF 20mm f/2.8 USM 更宽的镜头，仍然小巧。
+
+其他L系列镜头，你可能会考虑的
+
+- Canon EF 17-40mm f/4L USM or the Canon EF 16-35mm f/2.8L USM 景观和肖像方面出色。
+
+- Canon EF 70-200mm f/2.8L IS USM or the Canon EF 70-200mm f/4L USM，很适合光线暗淡。
+
+[Travel Photo Source](https://flickr.com/photos/nachosan/3870941/)
+
+![boat](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/travel-photography-lenses-1001.jpg?w=1500&ssl=1)
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -583,7 +682,7 @@ Greed has no limits. 人心不足蛇吞象
 
 观点：重大事件的网络阻塞，造成了混乱，确实很意外。我想到了铁路12306太强了。
 
-### 1.13 [Taxes news](https://www.rt.com/news/536490-pandora-papers-offshore-tax-leaders/)
+### 2.13 [Taxes news](https://www.rt.com/news/536490-pandora-papers-offshore-tax-leaders/)
 
 ‘Pandora papers’: New leaks reveal how world leaders use offshore companies to dodge millions of dollars in taxes
 潘多拉发文：新的泄密事件揭示了世界领导人使用离岸公司逃避数百万美元的税收
@@ -621,6 +720,25 @@ Sometimes when people are miserable, they take out their misery on those around 
 把穷人的背叛和随之而来的生活水平降低怪罪于穷人，而不是怪罪于罪魁祸首-那些偷钱的人。没有难民就不会有慈善。
 
 观点：奇事年年有，今年特别多。通过境外公司来合理避税，这是富人们人尽皆知的方法，空壳公司太多了。政府官员的贪污腐败，不可能解决的。世界上的领导人，如此，何况，我们呢。安稳度日，家庭平安，朋友和睦，就好了。
+
+### 2.14 [Facebook news](https://www.rt.com/news/536582-snowden-facebook-outage-twitter/)
+
+Golden age or collapse? Snowden teases future without Big Tech after trolling Facebook throughout disastrous six-hour-long outage
+斯诺登在脸书长达六个小时的宕机后调侃未来没有大型科技公司。
+
+数百万人因为FB、Whats app、INS宕机而痛苦。美国国安局泄密者斯诺登表示世界没有他们会更好。While millions were wailing and gnashing their teeth over the outage affecting Facebook, Whats App and Instagram, NSA whistleblower Edward Snowden was having a bit of fun – daring to suggest the world would be better without them.
+
+meme 表情包
+
+His earlier advice to switch from WhatsApp to Signal – an encrypted messaging app – even got a signal boost from Twitter CEO Jack Dorsey.早先，他建议从whats app 转向加密应用singal，且得到了twitter首席执行官杰克多尔西的大大力支持。
+
+He used that opportunity to recommend a Substack piece about apophenia, a phenomenon where one is “perceiving patterns that don't actually exist and referring them back to an unseen authority who must be pulling the strings,” that he argued is enabled and made worse by social media. 失眠症，人们感知并不存在的模式，并将他们反馈给一个肯定在幕后操纵的看不见的权威。他认为社交媒体助长了这种现象，并使其变得更糟糕。
+
+Snowden became a household name back in 2013, when he exposed the illegal mass surveillance by the NSA and US allies known as ‘Five Eyes.’ His passport was revoked as he flew out of Hong Kong, stranding him at the Moscow airport. He eventually received political asylum in Russia, where he now lives with his wife and child.
+斯诺登13年揭露了美国国安局及其盟友的非法大规模监控活动，自此成为了家喻户晓的人物。在他飞离香港时，护照被吊销，被困在莫斯科机场。最后获得了俄罗斯的政治庇护，现在和妻子孩子在那里生活。
+
+
+
 
 
 
