@@ -1,12 +1,12 @@
-# 1、[DPS](https://digital-photography-school.com)
-## 1.1 [Introduce some books for beginners](https://digital-photography-school.com/learn-digital-photography-resources/)
+# 101 [DPS](https://digital-photography-school.com)
+## 1、[Introduce some books for beginners](https://digital-photography-school.com/learn-digital-photography-resources/)
 **List of the books：**
 * [Understanding Exposure: How to Shoot Great Photographs with a Film or Digital Camera](https://www.amazon.com/o/ASIN/0817463003/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Mastering Digital SLR Photography](https://www.amazon.com/o/ASIN/1592006051/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Complete Digital Photography, Third Edition](https://www.amazon.com/o/ASIN/1584503564/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 *[Learning to See Creatively: Design, Color & Composition in Photography](https://www.amazon.com/o/ASIN/0817441816/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 
-## 1.2 [About fresh angles to shoot](https://digital-photography-school.com/finding-fresh-angles-to-shoot-from-digital-photography-composition-tip/)
+## 2、[About fresh angles to shoot](https://digital-photography-school.com/finding-fresh-angles-to-shoot-from-digital-photography-composition-tip/)
 
 ![composition-perspective](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective.jpg?resize=200%2C300&ssl=1)
 ![composition-perspective-1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective-1.jpg?resize=200%2C300&ssl=1)
@@ -22,7 +22,7 @@ Summary: compare two pictures that shoot with fresh anlges!
 * climbing above it
 * putting the camera on the ground and chancing it
 
-## 1.3 [Shooting Action Shots in Low Light Conditions](https://digital-photography-school.com/shooting-action-shots-in-low-light-conditions/)
+## 3、[Shooting Action Shots in Low Light Conditions](https://digital-photography-school.com/shooting-action-shots-in-low-light-conditions/)
 
 ![SanchezLorenjpgtm](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/SanchezLorenjpgtm.jpg?resize=200%2C300&ssl=1)
 
@@ -43,7 +43,7 @@ Well firstly, increase that shutter speed, but may increase digitla noise.
 so 先将快门速度设置为一定值，然后一秒一秒增加，并观察拍摄后的照片。对比那种场景适合那种快门速度。
 
 finally: 要么增加快门速度，要么增加光。
-## 1.4 [Planning your Photographic Composition-摄影构图](https://digital-photography-school.com/planning-your-photographic-composition/)
+## 4、[Planning your Photographic Composition-摄影构图](https://digital-photography-school.com/planning-your-photographic-composition/)
 
 ![tennis](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/composition.jpg?resize=200%2C300&ssl=1)
 
@@ -77,7 +77,7 @@ By no means are these the only questions to ask. 这绝不是唯一要问的问�
 通过问这些问题，会不会使得自己变成一个过度计划的人？
 It's up to you，花太多时间提前规划确实会影响创造力，但，即使在快速抓拍前，提前考虑一下所处的情况也是很方便的。
 
-## 1.5 [Photographing People From Different Angles](https://digital-photography-school.com/photographing-people-from-different-angles/)
+## 5、[Photographing People From Different Angles](https://digital-photography-school.com/photographing-people-from-different-angles/)
 
 summary:  
 getting down as low as you can or find a way to climb above them - 从各个角度试着去拍照，往下到地面，或者往上爬。
@@ -104,7 +104,7 @@ Keep in mind that not every angle works for every person. 并不是每个角度�
 
 The key is to mix it up, try new things.不断尝试。
 
-## 1.6 [Photographing Children – Composition](https://digital-photography-school.com/photographing-children-composition/) 
+## 6、[Photographing Children – Composition](https://digital-photography-school.com/photographing-children-composition/) 
 
 给孩子拍照-构图
 
@@ -134,7 +134,7 @@ they are so immobile. 婴儿们因为安静不动，所以很难拍照，so 把b
 
 A zoom lens 变焦镜头，DSLR 单反相机。
 
-## 1.7 [Photographing Babies – Zoom in](https://digital-photography-school.com/photographing-babies-zoom-in/)
+## 7、[Photographing Babies – Zoom in](https://digital-photography-school.com/photographing-babies-zoom-in/)
 
 如何放大婴儿照片。
 
@@ -153,7 +153,7 @@ Zooming in on part of the whole accentuates the smallness and detail of their li
 使用不同的clors调色，可以突出小手和小脚唤起的情绪和情感。
  play with the colors in these shots (black and white or sepia shots can accentuate the mood and emotion that little hands and feet evoke).
 
-## 1.8 [Photographing Birth Scenes](https://digital-photography-school.com/photographing-birth-scenes/)
+## 8、[Photographing Birth Scenes](https://digital-photography-school.com/photographing-birth-scenes/)
 
 ![baby1](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/birth-2jpg.jpg?resize=240%2C180&ssl=1)
 
@@ -166,7 +166,7 @@ like this
 
 使用黑白照可以将人们的一些注意力。
 
-## 1.9 [Getting Horizons Horizontal](https://digital-photography-school.com/getting-horizons-horizontal/)
+## 9、[Getting Horizons Horizontal](https://digital-photography-school.com/getting-horizons-horizontal/)
 
 让视野水平
 
@@ -190,7 +190,7 @@ use some tools to fix the bad photo
 
 ![screen2](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/straight.jpg?resize=449%2C298&ssl=1)
 
-## 1.10 [Getting your images straight - watch your lines](https://digital-photography-school.com/getting-your-images-straight-watch-your-lines/)
+## 10、[Getting your images straight - watch your lines](https://digital-photography-school.com/getting-your-images-straight-watch-your-lines/)
 
 除了地平线的水平线参考以外，还有其他的线需要参考。
 就像这张照片：
@@ -211,7 +211,7 @@ horizontal 水平线 vertical 垂直线 horizon 地平线 gauge 测量 标定
 
 既要参考地平线，也要水平线和垂直线。Don’t just consider the horizon but also look at other horizontal lines and the vertical lines.
 
-## 1.11 [Fill Your Frame](https://digital-photography-school.com/fill-your-frame/)
+## 11、[Fill Your Frame](https://digital-photography-school.com/fill-your-frame/)
 
 填满镜框
 
@@ -248,13 +248,13 @@ So how do you fill your frame?
 
 数码变焦会降低照片质量，所以建议关掉数码变焦，推荐1 and 2.
 
-## 1.12 [Low Light Sports Photography](https://digital-photography-school.com/low-light-sports-photography/)
+## 12、[Low Light Sports Photography](https://digital-photography-school.com/low-light-sports-photography/)
 
 弱光运动摄影
 
-第1.3篇讲过，这篇文章是回复粉丝关于弱光运动摄影的技巧。就是大量实验，调整快门速度，ISO感光度，lenses镜头。
+第3篇讲过，这篇文章是回复粉丝关于弱光运动摄影的技巧。就是大量实验，调整快门速度，ISO感光度，lenses镜头。
 
-## 1.13 [Give Your Subject Space to Look Into](https://digital-photography-school.com/give-your-subject-space-to-look-into/)
+## 13、[Give Your Subject Space to Look Into](https://digital-photography-school.com/give-your-subject-space-to-look-into/)
 
 给你的主题一些观察的空间
 
@@ -276,7 +276,7 @@ Even just a slight turn of the head can be effectively framed using this techniq
 
 也可打破这种规则，会产生有趣的镜头，他们在某些层面看起来可能不太美观，可能会让看照片的人紧张，但这种对照片的反应也可能非常强大。Of course, breaking this rule produces interesting shots (in some cases more so). They might not be as aesthetically pleasing on some levels and could leave those viewing your images feeling a little on edge but this type of reaction to photos can be quite powerful also.
 
-## 1.14 [The best travel photography lenses: our top 12 picks](https://digital-photography-school.com/travel-photography-which-lenses-to-take/)
+## 14、[The best travel photography lenses: our top 12 picks](https://digital-photography-school.com/travel-photography-which-lenses-to-take/)
 
 旅行时候所需要带的镜头
 
@@ -361,7 +361,7 @@ Alternatives to the 50mm f/1.8 该镜头的替代
 
 ![boat](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/travel-photography-lenses-1001.jpg?w=1500&ssl=1)
 
-## 1.15 [Taking Better Photos By Taking More Photos](https://digital-photography-school.com/taking-better-photos-by-taking-more-photos/)
+## 15、[Taking Better Photos By Taking More Photos](https://digital-photography-school.com/taking-better-photos-by-taking-more-photos/)
 
 通过学习技术来提高摄影技巧，但我另一个提高拍照技巧的方法是多拍照片。
 
