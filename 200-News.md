@@ -1,4 +1,4 @@
-## 2、Read news - [RT news](https://www.rt.com/news/)
+## 2、[RT news](https://www.rt.com/news/)
 ### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
 “被拘禁原因：进行未经授权的公开抗议游行，违反了Covid-19 directions”
