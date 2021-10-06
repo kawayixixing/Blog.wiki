@@ -1,0 +1,376 @@
+## 2、Read news - [RT news](https://www.rt.com/news/)
+### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
+Summary:
+“被拘禁原因：进行未经授权的公开抗议游行，违反了Covid-19 directions”
+
+“公开声明某个团体的某位人员被拘禁，可以给其团体的其他人警惕”--敲山镇虎。
+
+“申明导致群众不满，部分人将NSW Police比作Nazi Gestapo”--外国人重视人权，因为游行而被拘禁，在他们看来这是属于非法拘禁。
+
+“dystopian phrase”-反乌托邦短语--即把话反说？
+
+一石激千层浪，网友爆料了更多的关于Police非法拘禁的新闻。
+
+悉尼的疫情封锁持续到九月底，且实施宵禁。
+
+自202003开始疫情爆发，澳大利亚总计4万名左右患者，死亡只有119名。该国是全球新冠患病与死亡最低的国家。其疫苗接种率为22%，在经济合作与发展组织(OECD)的38个国家中排名第35位
+
+评论：向当局提出抗议-反对这这种独权？？It‘s stupid。
+
+观点：了解到澳大利亚的疫情情况，以及外国的天赋人权。so fun。
+
+### 2.2 [France news](https://www.rt.com/news/535554-france-us-ambassador-biden-macron-call/)
+美国拜登与法国马克龙会谈表示，美法没有签订重要的军事合同。
+
+最近因美国大学争端召回的法驻美大使将于下周返回Washington。
+
+美法澳，三国同盟，向澳大利亚提供核动力潜艇。
+法国外交部长让-伊夫·勒德里安表示这个举动违反了核武器条约以及失信与盟国。
+
+法国国防部长弗洛伦斯·帕利6日在法国参议院表示:“这是为了提醒美国，北约的目的是保卫大西洋两岸的安全，不是为了与大陆对抗。
+
+评论：希望法国早日离开北约;此举意在破坏法国与亚太地区的关系，还有可能会马克龙输掉选举。
+
+观点：Elysee Place-爱丽舍宫，法国政务中心-类似美国白宫。
+
+“Being allies does not mean being hostage to the interests of another,” Parly told the senators.
+-成为盟友并不意味着成为另一个国家利益的人质。
+
+法国来回反复横跳，美国一定给法国开出了很诱人的条件。
+
+### 2.3 [Italy news](https://www.rt.com/news/535682-carles-puigdemont-arrest-italy/)
+
+独立运动人普伊格德蒙特因被指控和支持其他独立政客煽动叛乱而通缉，但他将在2019年当选欧洲议会成员。今年3月，该机构剥夺了他和其他领导人的起诉豁免权，他们很容易被捕。
+
+西班牙最高法院于2017年发布逮捕令，但一家德国法院认为他不能因为叛乱被引渡回西班牙而撤回逮捕令。
+
+这并不是第一次被捕，18年在德国被拘留，但不能因为叛乱罪名引渡，而被保释。随后19年一名西班牙法官以叛乱和滥用公共资金修改发布了一份修订的逮捕令，周四他被捕。
+
+观点：不能因为叛乱罪名而引渡; 身背逮捕令还能当议会议员？法院之间是根据法律条文进行的。
+
+### 2.4 [Spain news](https://www.rt.com/news/535760-la-palma-towns-evacuated-volcano/)
+西班牙的拉帕尔马岛火山eruption
+
+three more towns they must flee紧急撤离三个或更多的城镇。
+
+authorities ordered a mandatory evacuation官方要求强制撤离。
+
+intensifying volcanic activity 不断加剧的火山活动
+
+high presence of ash 高浓度火山灰，emanating from the volcano
+
+started erupting five days ago after decades of inactivity.经过十年的沉寂，五天前开始喷发。
+
+lava 火山岩浆
+可能持续数周或数月
+
+Spanish President Pedro Sanchez has previously pledged government support to rebuild damaged areas of the island, with the council of ministers meeting next Tuesday to discuss the impact of the volcano.
+西班牙总统佩德罗 桑切斯此前承诺，政府支持重建该岛受损地区，部长议会于下周二召开，讨论火山的影响。
+
+评论:对全球升温的影响因素是二氧化碳引起持有怀疑态度。
+ Man just keeps learning what is not godlike every time he thinks he is god.（人们总认为自己是神的时候，都在不断学习什么不是神）
+为什么强制疏散，有人想留下来？
+这是关于火山爆发的，有人却在讨论温室气体。
+好像全球的火山有个别在同一时期爆发，火山学中的”地震风暴“
+
+Very true. Low solar activity since 2018 has weakened the earths magnetic field. When solar wind is not hitting Earth this allows radioactive cosmic rays to penetrate the Earths crust leading to Volcanoes, Earthquakes, and bizarre weather. The Gulf Stream has actually slowed and the North Pole has been shifting. The Sun may be slowly waking from its slumber this year. If it doesn't we could be heading towards a polar shift and full pole reversal. Its debatable if this is a fast or gradual process but either way I think nature will kick our ass in the next decade.
+非常真实的。自2018年以来，太阳活动低迷，削弱了地球磁场。当太阳风没有撞击地球时，放射性宇宙射线就会穿透地壳，导致火山、地震和奇异的天气。墨西哥湾流实际上已经减缓，北极也在移动。今年，太阳可能会慢慢从沉睡中醒来。如果没有，我们可能正走向极移和完全的极倒转。这是一个快速的或渐进的过程，这是有争议的，但无论如何，我认为大自然将在未来十年踢我们的屁股
+
+It was reported in the past that if La Palma split apart at a specific point in its land mass, their would be a tsunami that would wipe out the eastern shoreline of the US. ...Does anyone have more information?
+如果拉帕尔马岛在其陆地上的某个特定点分裂，将引发海啸
+
+观点：国外的评论还是很客观，并且有很多知识大佬，分析客观现象，客观多余主观，火山爆发的原因，以及一些传闻，有人想看到传闻发生，但是有人从全球人类的角度考虑，还是不要发生的好。火山学家其实也不能准确预测火山地震。
+
+### 2.5 [US news](https://www.rt.com/news/535841-lavrov-biden-democracy-summit/)
+Cold War-style crusade against dissenters
+持不同政见者对冷战的新形式进行讨论。
+
+democracy summit - 民主峰会，将世界分为我们和他们。
+
+Russia’s Foreign Minister has criticized the US' idea to convene a “Leader’s Summit for Democracy”, 俄罗斯外交部长批评美国召开民主领袖峰会的想法。
+
+Speaking during the fifth day of the 76th session of the UN General Assembly on Saturday，Lavrov ripped into current US foreign policy,accsusing Washington of trying to split the international community into Cold War-style blocks.
+周六的联合国大会第76届会议的第五天会议，拉夫罗夫对美当前的政策进行毁约,指责美国试图将国际社会分裂成冷战式的街区。
+
+In August， 美国总统提出召开峰会，在Lavrov 看来这是一个典型分裂政策的例子。is a glaring example of this divisive policy.
+
+参与者由Washington决定，称有权决定一个国家对民主标准的遵守程度。The participants, will be determined by Washington, that claims the right to determine a country's degree of compliane with democratic standards.
+
+quite in the spirit of the cold war and launches a new ideological crusade against all dissent. Lavrov 认为这一举措很符合冷战精神，并发起了一场所有异议的新意识形态运动。
+
+the US stated does not want to split the world, but such events prove it is indeed its goal. Lacrov suggested.
+
+take place on December 9 and 10 ， for the virtual conference.采取虚拟会议。
+The stated goals of the event have been extremely vague, 会议目的模糊。
+
+评论：
+Biden lost before 和 even started. us = good guys，them = bad guys。Hollywood mentality。好莱坞心理。
+
+西方世界以外的国家都很团结，然而西方世界却比以前更分裂。
+
+notice the singular "leader," not the plural "leaders
+
+Pointing at an invented foreign enemy and riling up so called nationalism is as old as time.
+
+ as Plato put, does not listen to the wisest, who are the ones who ought to rule but are often ignored or even despised.
+
+The only reason for an embassy is to use "diplomatic immunity" to bring spys, money, drugs and guns in to your country without it being checked.
+
+观点：大使馆的观点，是各国间谍的汇聚地。认为实体大使馆是历史遗迹，应该通过网络安排。这样可以保证国家安全。
+有人引用柏拉图的话。美国所谓的民主政治是虚假的。etc。
+
+### 2.6 [Greman news](https://www.rt.com/news/535812-germany-general-election-projections/)
+
+德国大选 - 保守派(CDU)拉舍尔和社会民主党(SPD)肖尔茨，in polls 民调中，。
+
+a neck-and-neck race，势均力敌
+
+Die Linke 左翼党，the right-wing Alternative 右翼党
+
+Despite varying poll results, 尽管民调结果各不相同。
+
+SPD  Lars Klingbeil has predicted a victory for his party.
+
+评论：并不是所有人都参加了投票; 德国没军队，谁当选都一样。
+
+观点：德国有很多奇奇怪怪的政党。不同党派之间既有合作也有竞争。不同党派可以选择联盟。新任总统需要引领德国经济复苏。
+
+### 2.7 [Canada news](https://www.rt.com/news/535979-canada-propaganda-military-rogue/)
+
+Canadian military saw Covid-19 pandemic as ‘unique opportunity’ to deploy propaganda on own population – report
+加拿大认为Covid-19大流行是一次在本国进行宣传的好机会
+
+加军方承认在政府未经授权的情况下给本国居民宣传，坚称Covid-19大流行既是前所未有的机遇，也是需要避免的危机。
+acknowledged, propaganda, pandemic, insisting unprecedented, a crisis to be averted.
+
+information operations and targeting policies and doctrines are aimed at adversaries and have a limited application in a domestic concept。信息行动和目标政策理论是针对对手的，在国内应用有限。
+
+检测和收集公共信息的机会，以提高对更好的指挥决策的认识。an opportunity to monitor and collect public information in order to enhance awareness for better command decision-making.”
+
+glean information from "public social media accounts“ 军方也从社交媒体上获取信息。Senior military officers claimed the data was required. 军方称获取这些数据是必要的。
+
+personal data might affect Canada’s vaccine distribution, 个人数据影响疫苗分发。
+
+评论：加军司令部制定的宣传技巧与美军在阿富汗战争期间使用的宣传技巧类似。加政府很难为自己的行为负责。
+
+观点：军方的行动没有获得政府批准，但军方认为这不需要政府批准。军方通过借此机会了解国内心理行动细节。军方采用信息和心理战控制国内疫情，包括但不限于获取公民的个人信息。但未经政府批准，这让群众感觉不对劲。居然有人引用圣经词，然后对个别用词不对进行分析，比如应该使用Crime来代替transgression。犯罪不是错误，错误，无辜的错误，是可以被原谅的，但从来没有被免费原谅。犯错导致某人财产受损，应该对其进行赔偿。采用圣经故事来解释词语。啊这。
+
+### 2.8 [YouTube news](https://www.rt.com/news/536174-youtube-bans-anti-vax/)
+
+YouTube bans ALL anti-vax videos, ramping up Covid-era censorship campaign
+YouTube 屏蔽了所有反疫苗的视频，加强有关新冠的审查。
+
+屏蔽所有有关疫苗无效或有害的视频。 ban all “harmful vaccine content” from its platform, including claims that vaccines are ineffective at reducing disease transmission.
+
+有关新冠疫苗的错误信息传播不断增长。
+
+The new rules prohibit content alleging that vaccines “cause chronic side effects,” that they “do not reduce transmission or contraction of disease,” and that they contain unlisted ingredients like fetal cells. The rules apply to all currently approved and administered vaccines, and not just Covid-19 shots.
+新规定禁止声称疫苗会引起慢性副作用，疫苗不会减少疾病传播或感染，等等。即屏蔽所有有关疫苗的负面消息。
+
+
+At first glance, the rules are open to interpretation. 乍一看，这些规则是可以理解的。
+
+Hepatitis A 甲型肝炎 Rubella 风疹 Chickenpox 水痘
+
+违反三次规定会被封号violating these new rules will receive a series of “strikes” from YouTube, with three strikes resulting in the termination of the offending channel.
+
+？？？ YouTube policy adds some videos claims masks do not play a role in preventing the contraction or transmission of Covid-19.
+YouTube的官方视频说，口罩没有在科学上达成共识，认为其可以防止病毒传播。建议使用伊维菌素和羟氯喹预防新冠。recommends use of Ivermectin or Hydroxychloroquine for the prevention of Covid-19.”
+
+人们对这两个话题有 contrversial, 争议。
+自去年以来 YouTube 已经删除了13万条视频，因为违反政策。Nevertheless, YouTube stated on Wednesday that over 130,000 videos have been removed since last year for violating this policy.
+ 
+RT’s German-language channels 被封，因为有四条视频是 alleged “medical misinformation” 未经证实的错误医学信息。
+
+在这些 misinformation 中有一个关于德国流行病学家的采访，其对德国政府应对疫情的措施持批评态度，但实际上 他赞成接种疫苗。
+
+阻碍信息传播，也会受到相关将监管部门的调查。
+
+Russian president Vladimir Putin 俄罗斯总统普京。
+
+评论：欣欣向荣的反乌托邦。Vaccines are magic. You can't question magic. 疫苗是魔法，你不能质疑魔法。pharmacy indusrty is part of the empire. 
+
+If you think a politician, who makes millions on insider trading, is easy to buy off, just imagine how easy it is to buy off a scientist that makes only six figures a year. 几百万收买一个政客，何况收买一个一年收入只有六位数的科学家。认为封号会导致用户流失。The vaccines are so amazing and work so well, YouTube has to ban anything negative posted about them. 反讽，哈哈哈，疫苗如此有效，导致YouTube禁止其所有的负面消息。with a coin stuck to his vaxxed arm, 因为拍 了一部片子，在打过疫苗的胳膊上粘了一枚硬币被封号。That's true. The more censorship, the more suspicious I become.等等。
+
+观点：YouTube 有关哪些不该传播，那些受到禁封都会进行声明，但有时候也会乱杀。国外居然还有阻碍信息传播也会受到调查。哈利波特乱入？？？？，有人说，如果平台禁止我做什么事情，那就停止使用那个平台，但是还有人说，我们需要和平台好好玩玩。全球还是有一部分人对疫苗抱有抵抗态度。有趣，哈哈哈。
+
+### 2.9 [Iran news](https://www.rt.com/news/536186-iran-saudi-relations-talks/)
+
+Saudi Arabia & Iran may re-establish relations after series of discrete meetings – reports 沙特与伊朗重新建立关系。
+
+Riyadh 利雅得（阿拉伯半岛中部城市）Tehran 德黑兰
+自从16年断交后，两国重新建立关系。
+
+Baghdad 巴格达（伊拉克首都）
+agenda 议程 bilatrtal 双方的
+
+former US president Donald Trump 在他们中搅局
+
+美国支持阿富汗的喀布尔政府，但喀布尔垮台，塔利班上位后，美军撤退阿富汗。
+
+评论：中东应该团结起来，共同抵抗，以美国以色列英国为首的利益集团。伊朗资助中东的恐怖主义。emmm。噗，伊朗的国外，可能不是本地人，既不是穆斯林也不是伊朗人，而是在本土长大的英国特工。（这观点可以哦）
+
+观点：全球的种族主义还是很，，。评论堆谈到犹太复国主义。emmm。
+
+### 2.10 [Serbia news](https://www.rt.com/news/536252-serbia-deal-kosovo-border-dispute/)
+
+Serbia inks deal with breakaway Kosovo region to end spat that featured jet flyovers and tanks at border
+
+塞尔维亚与分裂地区科索沃签署协议，以结束两国冲突。
+
+科索沃塞族人抗议政府禁止挂塞尔维亚牌照的车辆进入。hundreds of Kosovo Serbs protest against a government ban on entry of vehicles with Serbian registration plates in Jarinje,
+
+ after two days of “intense negotiations. ”经过两天的紧张谈判。
+
+a 10-year-old deal between the nations had expired 两国十年的协议到期
+
+Kosovo order its police to force any cars attempting to across the border to remove Serbian license plates 科索沃要求其警方强制摘掉过境的塞尔维亚车牌。
+
+Serbia had responded by sending military planes to fly near the border, while footage from the area showed tanks and military vehicles deployed to the area.塞尔维亚作为回应，派遣军用飞机到边境附近，坦克和军用车辆部署在该地区。
+
+negotiation 谈判  facilitate 促进 
+The European bloc has been trying to facilitate talks between Serbia and its breakaway region for the past decade, as Kosovo unilaterally proclaimed independence in 2008.
+随着科索沃在08年单方面宣布独立，欧盟近十年来一直努力促进塞尔维亚与分裂地区之间的谈判。
+
+Balkan nation 巴尔干半岛，欧盟18年前称会毫不含糊的支持巴尔干半岛，之前承诺会让巴尔干半岛国家加入欧盟。The countries had all previously been promised they would be ultimately admitted to the EU bloc, with officials promising 18 years ago to give their “unequivocal support for the European perspective of the Western Balkans.”
+
+评论：NATO is desperate for another war. 北约迫切需要一场战争。
+it was all political posturing.这是政治姿态。塞尔维亚处于被北约国家包围的地理位置，所以想要经济发展必须和周围国家正常化。The EU is close, but God is far away。Mark my FUCKING words.记住我的话。有人说美军通过飞机运毒品，到科索沃，证据是，阿富汗是主要的海洛因生产，然而，走私是在科索沃开始的，此同时，没人能解释为什么在伊朗、土耳其、保加利亚、希腊、马其顿没有逮捕走私海洛因的人，当你想从阿富汗运送东西到科索沃时，所有这些国家都需要经过。Everybody knows that most of the world heroin was produced in Afghanistan, all the police forces in Europe know that the trafficking routes start in Kosovo. At the same time nobody can explain why there were no arrests of trafficked heroin in Iran, Turkey, Bulgaria, Greece, Macedonia, all the countries you need to pass through to reach Kosovo when you want to move something from Afghanistan。四个民族说同一种语言。四个“民族”(塞尔维亚人、克罗地亚人、所谓的波斯尼亚人和黑山人)说同一种语言(塞尔维亚语)。南斯拉夫(塞尔维亚)是世界上最好的国家。
+
+观点：这也有喷子，哈哈哈。也有键盘手，哈哈哈。美军通过战争走私毒品，情报局通过毒品销售赚钱，情报局向国会隐瞒。（从来没听说过）。看评论学知识。哈哈哈。
+
+### 2.11 [Afghanistan news](https://www.rt.com/news/536465-bagram-airfield-lights-photo/)
+
+US-abandoned Bagram base reportedly operational for first time in two months, as rumors swirl of Chinese military presence
+美国遗弃的巴格拉姆基地两个月来首次启用，有关中国军事存在的传言四起。
+
+巴格拉姆机场，曾经是美国领导的北约在阿富汗任务的关键。据说重新被启用，有传言说有境外势力参与，矛头指向中国，但中国否认窥视该基地。Bagram Airfield, once the linchpin of the US-led NATO mission in Afghanistan, is said to be powered and serving planes again. A foreign force is rumored to be involved, with fingers pointed at China, which denied eyeing the base.
+
+社交媒体上有人分享了一张机场强光灯开启的照片。机场重新为飞机提供服务。且期间有几架飞机在该机场起落。A photo shared on social media purportedly shows the base on Sunday night with its floodlights on. There are claims that several planes have landed at and taken off from the airfield in recent hours. If confirmed, it would be the first time Bagram had served aircraft in almost 50 days, marking a significant development.
+
+该机场于七月随着美军撤离阿富汗被弃用，本打算给阿富汗国民政府维持，但由于八月份政权崩溃，巴格拉姆被移交到塔利班手里。
+The base was abandoned by US troops in early July as the Pentagon prepared for the withdrawal of most of its troops from Afghanistan. It had been intended that the Afghan national government would maintain it, but the regime’s subsequent collapse in August put Bagram in the hands of the Taliban.
+
+毫不疑问，运用该机场需要专业的知识和技术，所以可以确定的是有境外势力参与。矛头直指中国是新的操纵者，尽管北京否认往阿富汗派兵。The base was abandoned by US troops in early July as the Pentagon prepared for the withdrawal of most of its troops from Afghanistan. It had been intended that the Afghan national government would maintain it, but the regime’s subsequent collapse in August put Bagram in the hands of the Taliban.
+
+九月印度一家报纸报道说，塔利班领导人与巴基斯坦和中国就阿富汗空军基地的未来问题进行了协商，将巴格拉姆机场交由中国运营。中国外交部发言人王文斌驳斥该报道为纯属假新闻。In early September, an Indian newspaper claimed Taliban leaders were in talks with Pakistan and China over the future of Afghanistan’s air bases, and that Bagram had been slated to be handed over to Chinese operators. Chinese Foreign Ministry spokesperson Wang Wenbin dismissed the report as “purely fake news.”
+
+
+On Sunday, the Taliban denied there was any Chinese military presence at Bagram. Some reports speculated that the base might have been lit overnight as a security precaution due to some fighting that was going on in the area. 周日，塔利班否认在巴格拉姆有中国军事存在。一些报道猜测，由于该地区正在发生战争，该基地通宵灯作为安全措施。
+
+The decision to abandon Bagram Airfield is a thorny issue for the Biden administration. Republican critics say the US military should have kept it and used it for the evacuation of troops and allies from Afghanistan, rather than relying on Kabul International Airport.
+对拜登政府来说,放弃巴格拉姆机场是一个棘手的问题 共和党批评人士表示,美国军方本应保留这座机场,并将其用于从阿富汗撤出军队和盟友,而不是依赖喀布尔国际机场
+
+Senior Pentagon officials rejected the reasoning, saying that securing Bagram and the 25-mile (40km) stretch of land separating it from the Afghan capital would have required significantly more troops than the limit of 650 it was aiming at. This would have violated the withdrawal agreement the US struck with the Taliban under President Donald Trump, making the soldiers ready targets for militant attacks.五角大楼高级官员回应到，为了维持距离阿富汗首都40km的安全距离，需要至少650人，这违反了美军撤离阿富汗的协定。
+
+A Chinese takeover of the base, which became a symbol of the two-decade US military occupation of Afghanistan, had been predicted by Nikki Haley, the Trump-era US ambassador to the UN. Speaking to Fox News, she claimed Beijing would “make a move for Bagram” as part of a wider strategy to “use Pakistan to get stronger to go against India.” 美驻联合国大使曾预测，中国将接管该基地，将为巴格拉姆采取行动，作为利用巴基斯坦变得强大来对抗印度。
+
+评论：痛批美国与穆斯林为敌，hate china，hate russia。感谢您提供的基础设施，美国感谢苏联建造的基础设施。除非见到真正的证据，不然我不信。
+
+观点：美国的军事布局，已经惹怒了很多人。但也不乏中国借助该基地对印度施压。
+
+### 2.12 [Israel news](https://www.rt.com/news/536459-israel-green-pass-crash/)
+
+Israel delays Covid Green Pass update after Health Ministry’s system crashes under massive traffic 以色列卫生部系统瘫痪，推迟新冠绿色通行证的更新
+
+Israel’s plan to reissue coronavirus Green Passes, making them available only to those with booster shots, 以色列计划只允许给注射过疫苗的人发放绿码。
+
+Under the new rules that came into force on Sunday, the Green Passes of all Israelis were to become void, with citizens being told to re-register on the system to maintain their access to public venues, including restaurants and gyms. 周日新规，所有人的绿码失效，需要重新注册，以确保进入公共场所的权限，包括餐厅和健身房。
+
+However, there was a catch: only those who had received their third, booster shot, or who’d had their second jab within the past six months, would have been eligible to renew, meaning between 1.5 and 1.7 million people would have lost their Green Pass privileges. 然而，有个问题：只有那些在过去6个月内接受了第三次、加强注射或第二次注射的人才有资格续签，这意味着150-170万人将失去绿码。
+
+In early August, Israel became one of the first countries in the world to launch a booster campaign, and has already inoculated more than three million of its citizens with the third shot. 8月初，以色列成为世界上最早号召接种疫苗的国家之一，并已为300多万公民注射了第三针疫苗。
+
+Many of those people rushed to the special website set up by the Health Ministry to get their new Green Passes, but they were met with a message saying the page was undergoing maintenance. The system worked for only a few hours early on Sunday morning before crashing due to the massive number of pass requests, local media reported. 许多人到卫生部网站上领取绿码，但受到的信息是，页面正在维护。据当地媒体报道，系统在周日早上仅运行了几个小时，就因大量的绿码申请而崩溃。
+
+After some time, the Health Ministry issued a statement saying the old Green Passes would remain valid “for the next few days.” It’s currently unclear when the system will be back online. 过了一段时间，卫生部发布了一份声明，称旧的绿码接下来几天仍有效，目前不清楚该系统何时重新上线。
+
+Even members of the Israeli government were affected, with Construction and Housing Minister Ze’ev Elkin blaming the Health Ministry for creating the “mess.” 甚至是以色列官员都受到了影响，住建部部长指责卫生部制造了混乱。
+
+Israel has so recorded more than 1.29 million infections and 7,778 deaths since the start of the Covid-19 pandemic. It experienced a spike in cases in the summer, due to the emergence of the more contagious Delta variant, but Health Ministry Director-General Nachman Ash insisted earlier this week, “The fourth wave [of the coronavirus] is coming to an end.” 疫情以来，以色列记录129万感染，7778例死亡。德尔塔变种出现，夏天该国的病例新增。但卫生部总干事本周早些时候称，第四波即将结束。
+
+评论：疫苗滞销，需要再打一次。emmm，新闻是心理战。
+Greed has no limits. 人心不足蛇吞象
+
+观点：重大事件的网络阻塞，造成了混乱，确实很意外。我想到了铁路12306太强了。
+
+### 2.13 [Taxes news](https://www.rt.com/news/536490-pandora-papers-offshore-tax-leaders/)
+
+‘Pandora papers’: New leaks reveal how world leaders use offshore companies to dodge millions of dollars in taxes
+潘多拉发文：新的泄密事件揭示了世界领导人使用离岸公司逃避数百万美元的税收
+
+Leaked papers appear to show how some of the world’s elites accumulate property empires while avoiding millions in taxes, with reports focusing on European, Middle Eastern and South American leaders, and world-famous celebrities.泄密文件显示世界精英在避数百万的税收的同时积累房地产帝国，报告重点关注欧洲，中东，南美领导人及世界知名名人。
+
+
+Obtained from 14 offshore banking institutions and analyzed by the International Consortium of Investigative Journalists (ICIJ), the ‘Pandora Papers’ reveal the financial chicanery of more than 100 billionaires, 35 current and former world leaders, and 300 public officials. The first round of information, handed to a select list of international outlets and studied by “600 journalists,” was published on Sunday.从14家离岸银行机构获取并由国际调查记者联盟分析，潘多拉报告，揭示了 100 多位亿万富翁、35 位现任和前任世界领导人以及 300 位公职人员的金融骗局。第一轮信息，交给精选的国际媒体，并由600名记者研究，于周日发布。
+
+According to the ICIJ, King Abdullah II of Jordan is a prolific user of shell corporations to manage his global property empire. The monarch reportedly used 36 of these companies from 1995 to 2017 to purchase 14 luxury properties in the US and UK worth more than $106 million. The king’s lawyers say he used these stand-in companies to maintain his privacy rather than to dodge any taxes.据ICIJ报道：约旦国王卜杜拉二世，经常使用空壳公司管理他的全球地产。据报道，从1995年至2017年国王利用其中36家公司购买14处在美和英价值超过1.06亿美元的豪宅。国王的律师说，他利用这些代理公司是为了维护自己的隐私，而不是去避税。
+
+Azerbaijan’s ruling Aliyev family has traded almost $500 million worth of British property in recent years, according to the leaks. One of these properties was sold by an Aliyev-owned front company to the Queen’s crown estate for a sizable $90 million. 据泄密事件报道，阿塞拜疆执政的阿耶夫家族近年来交易了价值5亿美元的英国财产。其中一处房产被阿耶夫旗下的一家前台公司，以9000万美元的价格卖给了女王皇冠庄园。
+
+Two EU leaders are named in the leaks: Czech Prime Minister Andrej Babiš, who used an offshore investment company to acquire a $22 million château in the South of France, and President Nicos Anastasiades of Cyprus, who founded a law firm accused of hiding a Russian billionaire’s wealth. 泄密时间中提到了两位欧盟领导人，捷克总理安德烈巴比什，他利用离岸投资公司收购了法国南部一座价值2200万美元的城堡，以及塞浦路斯总统Nicos Anastasiades 他创办了一家被指控隐藏俄罗斯亿万富翁财富的律师事务所。
+
+Former British prime minister Tony Blair and his wife Cherie are mentioned, with the pair allegedly having dodged $422,603 in property taxes when they purchased an $8.8 million London office partially owned by the family of a prominent Bahraini lawmaker. The Blairs were apparently able to circumvent these taxes by purchasing the foreign holding company that owned the office.前英国首相和他的妻子也被提到，这对夫妇通过购买价值880万美元的伦敦办公室，逃避了422603美元的财产税，该把公司归巴林一位著名议员的家族所有。布莱尔家族显然能够通过购买这些办公室的外国控股公司来规避税收。
+
+名单内包含的领导人很多：The list of leaders is extensive, and also includes Ukrainian President Volodymyr Zelensky, Kenyan President Uhuru Kenyatta, Lebanese Prime Minister Najib Mikati, and Sheikh Mohammed bin Rashid Al Maktoum, the prime minister of Dubai and vice president of the United Arab Emirates.
+
+Despite featuring an image of Vladimir Putin front and center on their introductory piece, and mentioning Putin nearly 50 times in a spin-off article about the “hidden riches of Putin’s inner circle,” The Guardian had to admit in its reporting that the Russian president “does not appear in the files by name.” Instead, the paper focused on Putin’s “friends,” including billionaire businessman Gennady Timchenko, and Putin’s rumored past “girlfriend.”俄罗斯总统普京没有被正面提及，但其朋友圈被一一点名。
+
+A number of celebrities are mentioned in the leaks, including pop star Shakira and former cricket superstar Sachin Tendulkar of India. Lawyers for both stress that their offshore holdings were legitimate and declared to the tax authorities.报告也提及很多名人。双方律师强调他们的境外持股是合法的，并向税务机关报税。
+
+Offshore banking is not illegal, and is often used by the wealthy to avoid taxes, while shell companies are frequently used to distance the rich from their holdings for political reasons or reasons of public image. However, such mechanisms make it easier to hide ill-gotten gains from the eyes of law enforcement or regulators.
+离岸银行并不违法，富人常用它来避税，但空壳公司不常在明面上，它和富人保持距离，这个机构容易在执法或监管机构眼中隐藏不义之财。
+
+“There’s never been anything on this scale and it shows the reality of what offshore companies can offer to help people hide dodgy cash or avoid tax,” Fergus Shiel of the ICIJ told the BBC. “They are using those offshore accounts, those offshore trusts, to buy hundreds of millions of dollars of property in other countries, and to enrich their own families at the expense of their citizens.” 这属于大规模事件。通过这些空壳公司，购买其他国家的地产，牺牲公民利益，来充实自己的腰包。
+
+However, the leaks reveal a status quo that few would find surprising, especially since the 2016 Panama Papers and 2017 Paradise Papers offered readers a look into the world of offshore banking. 然而这样的大规模事件，很少有人感到惊讶，16年的巴拿马文件和17年的天堂文件报道都揭露了离岸银行的业务世界。
+
+Despite the major names listed in the latest document trove, the journalists behind the leaks don’t expect anything to change. “When you have world leaders, when you have politicians, when you have public officials, all using the secrecy and all using this world, then I don’t think we’re going to see an end to it,” ICIJ Director Gerard Ryle told The Guardian. 即使揭露了也不一定能改变什么，当世界有领导人，有政治家，有公职人员，所有人都有秘密，所有人都在利用这个世界，我认为我们不会看到它的终结。
+
+评论：有人对美国绝望; YouTube让世界获取知识变得相对公平。
+Sometimes when people are miserable, they take out their misery on those around them，有时当人们感到痛苦时，他们会把痛苦发泄在周围人的身上。如何阻止难民涌入，那就别再偷他们的钱了。
+把穷人的背叛和随之而来的生活水平降低怪罪于穷人，而不是怪罪于罪魁祸首-那些偷钱的人。没有难民就不会有慈善。
+
+观点：奇事年年有，今年特别多。通过境外公司来合理避税，这是富人们人尽皆知的方法，空壳公司太多了。政府官员的贪污腐败，不可能解决的。世界上的领导人，如此，何况，我们呢。安稳度日，家庭平安，朋友和睦，就好了。
+
+### 2.14 [Facebook news](https://www.rt.com/news/536582-snowden-facebook-outage-twitter/)
+
+Golden age or collapse? Snowden teases future without Big Tech after trolling Facebook throughout disastrous six-hour-long outage
+斯诺登在脸书长达六个小时的宕机后调侃未来没有大型科技公司。
+
+数百万人因为FB、Whats app、INS宕机而痛苦。美国国安局泄密者斯诺登表示世界没有他们会更好。While millions were wailing and gnashing their teeth over the outage affecting Facebook, Whats App and Instagram, NSA whistleblower Edward Snowden was having a bit of fun – daring to suggest the world would be better without them.
+
+meme 表情包
+
+His earlier advice to switch from WhatsApp to Signal – an encrypted messaging app – even got a signal boost from Twitter CEO Jack Dorsey.早先，他建议从whats app 转向加密应用singal，且得到了twitter首席执行官杰克多尔西的大大力支持。
+
+He used that opportunity to recommend a Substack piece about apophenia, a phenomenon where one is “perceiving patterns that don't actually exist and referring them back to an unseen authority who must be pulling the strings,” that he argued is enabled and made worse by social media. 失眠症，人们感知并不存在的模式，并将他们反馈给一个肯定在幕后操纵的看不见的权威。他认为社交媒体助长了这种现象，并使其变得更糟糕。
+
+Snowden became a household name back in 2013, when he exposed the illegal mass surveillance by the NSA and US allies known as ‘Five Eyes.’ His passport was revoked as he flew out of Hong Kong, stranding him at the Moscow airport. He eventually received political asylum in Russia, where he now lives with his wife and child.
+斯诺登13年揭露了美国国安局及其盟友的非法大规模监控活动，自此成为了家喻户晓的人物。在他飞离香港时，护照被吊销，被困在莫斯科机场。最后获得了俄罗斯的政治庇护，现在和妻子孩子在那里生活。
+
+### 2.15 [Japan news](https://www.rt.com/news/536676-new-virus-infectious-disease-japan/)
+
+New infectious disease caused by a virus discovered in Japan, researchers say. 研究人员称，由日本发现一种由病毒引起的新的传染病
+
+A previously unknown virus capable of infecting humans has been discovered by scientists in Japan. Called the Yezo virus, it is related to pathogens causing Crimean-Congo hemorrhagic fever and Nairobi sheep disease.日本科学家发现了一种以前未知的能感染人类的病毒。称为Yezo，与引起克里米亚-刚果出血热和内罗毕羊的病原体有关。
+
+The first reported case involving the new virus was recorded in Japan in 2019. At that time, a 41-year-old man was admitted to hospital with fever and leg pain after suffering a tick bite during a stroll through a forest on the Japanese island of Hokkaido.第一例报告病例是19年，一名41岁男子在北海道的森林里散步时被虱蝇叮，而后发热和腿疼住院。
+
+The man, who was successfully discharged from the hospital following two weeks of treatment, tested negative for all tick-borne viruses known at that time. Researchers from Hokkaido University, including Dr. Keita Matsuno, a virologist at the university’s International Institute for Zoonosis Control, subsequently analyzed the patient’s blood samples and discovered a new virus.两周后治愈出院，当时对已知的所有该类型病毒都呈阳性。北海道大学国际人畜共患控制研究所病毒学家松野圭太博士等研究人员随后分析了患者血液样本，发现了该新病毒。
+
+The team presented its research results in the journal ‘Nature Communications’ in late September. The new virus turned out to be a part of a family of 15 species called ‘nairoviruses’, four of which can cause disease in humans. 这种病毒被证明是由15种奈尔病毒组成的一个家族的一部分，其中四种可导致人类疾病。
+
+One of the nairoviruses is known to cause Crimean–Congo hemorrhagic fever, which manifests as muscle pains, diarrhea and bleeding into skin, potentially leading to liver failure and death. The novel virus appears to be most closely related to the Sulina virus and Tamdy virus, found in Romania and Uzbekistan, respectively. The Tamdy virus reportedly caused acute fever in China in recent years, according to research published in 2020. 其中一种病毒已知会导致克里米亚刚果出血热，症状为肌肉疼痛、腹泻和皮肤出血，可能导致肝功能衰竭死亡。这种新型病毒似乎与分别在罗马尼亚和乌兹别克斯坦发现的 Sulina 病毒和 Tamdy 病毒最密切相关。根据 2020 年发表的研究，据报道，Tamdy 病毒近年来在中国引起了急性发烧。”
+
+The new Yezo virus could cause high temperatures up to 39 degrees Celsius, as well as reduce the number of blood platelets and while blood cells – or leucocytes – responsible for protecting the human body from infectious agents like bacteria and viruses.
+“新的 Yezo 病毒可能导致高达 39 摄氏度的高温，并减少血小板的数量，而血细胞（或白细胞）负责保护人体免受细菌和病毒等传染源的侵害。”
+
+The researchers then analyzed the blood samples of some other patients with similar symptoms starting from 2014. “At least seven people have been infected with this new virus in Japan since 2014, but, so far, no deaths have been confirmed,” Matsuno said.
+14年至少有7人感染，但目前为止没有人死亡
+
+评论：很多人怀疑病毒来源。病毒是人为释放。自然母亲Mother nature is getting sick and tired of homosapiens arrogant, deviant, destructive behavior and is getting rid of the most troublesome first.
+共和党人：称为寿司病毒，但回复说，更有可能称为温和的北海道病毒。当局已经让人失望。对主流科学失望。有人批评RT这是故意引起恐慌。调侃：肛门取样。美国又开始政治迫害中国。
+
+观点：外媒也会报道一些引起恐慌的新闻，但观众还是需要有自己的思辨能力。美国的政治迫害由来已久，尤其是针对中国。很多人对美国当局持悲哀态度。
+
