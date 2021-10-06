@@ -1,13 +1,12 @@
-# 201 PC time08:00 09:00AM
-## 1、Filp blog - [DPS](https://digital-photography-school.com)
-### 1.1 [Introduce some books for beginners](https://digital-photography-school.com/learn-digital-photography-resources/)
+# 1、[DPS](https://digital-photography-school.com)
+## 1.1 [Introduce some books for beginners](https://digital-photography-school.com/learn-digital-photography-resources/)
 **List of the books：**
 * [Understanding Exposure: How to Shoot Great Photographs with a Film or Digital Camera](https://www.amazon.com/o/ASIN/0817463003/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Mastering Digital SLR Photography](https://www.amazon.com/o/ASIN/1592006051/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 * [Complete Digital Photography, Third Edition](https://www.amazon.com/o/ASIN/1584503564/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 *[Learning to See Creatively: Design, Color & Composition in Photography](https://www.amazon.com/o/ASIN/0817441816/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
 
-### 1.2 [About fresh angles to shoot](https://digital-photography-school.com/finding-fresh-angles-to-shoot-from-digital-photography-composition-tip/)
+## 1.2 [About fresh angles to shoot](https://digital-photography-school.com/finding-fresh-angles-to-shoot-from-digital-photography-composition-tip/)
 
 ![composition-perspective](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective.jpg?resize=200%2C300&ssl=1)
 ![composition-perspective-1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/composition-perspective-1.jpg?resize=200%2C300&ssl=1)
@@ -23,7 +22,7 @@ Summary: compare two pictures that shoot with fresh anlges!
 * climbing above it
 * putting the camera on the ground and chancing it
 
-### 1.3 [Shooting Action Shots in Low Light Conditions](https://digital-photography-school.com/shooting-action-shots-in-low-light-conditions/)
+## 1.3 [Shooting Action Shots in Low Light Conditions](https://digital-photography-school.com/shooting-action-shots-in-low-light-conditions/)
 
 ![SanchezLorenjpgtm](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/SanchezLorenjpgtm.jpg?resize=200%2C300&ssl=1)
 
