@@ -1,5 +1,5 @@
-## 2、[RT news](https://www.rt.com/news/)
-### 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
+# 2、[RT news](https://www.rt.com/news/)
+## 2.1 [Australia news](https://www.rt.com/news/532611-australian-man-sentenced-protest/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 Summary:
 “被拘禁原因：进行未经授权的公开抗议游行，违反了Covid-19 directions”
 
@@ -19,7 +19,7 @@ Summary:
 
 观点：了解到澳大利亚的疫情情况，以及外国的天赋人权。so fun。
 
-### 2.2 [France news](https://www.rt.com/news/535554-france-us-ambassador-biden-macron-call/)
+## 2.2 [France news](https://www.rt.com/news/535554-france-us-ambassador-biden-macron-call/)
 美国拜登与法国马克龙会谈表示，美法没有签订重要的军事合同。
 
 最近因美国大学争端召回的法驻美大使将于下周返回Washington。
@@ -38,7 +38,7 @@ Summary:
 
 法国来回反复横跳，美国一定给法国开出了很诱人的条件。
 
-### 2.3 [Italy news](https://www.rt.com/news/535682-carles-puigdemont-arrest-italy/)
+## 2.3 [Italy news](https://www.rt.com/news/535682-carles-puigdemont-arrest-italy/)
 
 独立运动人普伊格德蒙特因被指控和支持其他独立政客煽动叛乱而通缉，但他将在2019年当选欧洲议会成员。今年3月，该机构剥夺了他和其他领导人的起诉豁免权，他们很容易被捕。
 
@@ -48,7 +48,7 @@ Summary:
 
 观点：不能因为叛乱罪名而引渡; 身背逮捕令还能当议会议员？法院之间是根据法律条文进行的。
 
-### 2.4 [Spain news](https://www.rt.com/news/535760-la-palma-towns-evacuated-volcano/)
+## 2.4 [Spain news](https://www.rt.com/news/535760-la-palma-towns-evacuated-volcano/)
 西班牙的拉帕尔马岛火山eruption
 
 three more towns they must flee紧急撤离三个或更多的城镇。
@@ -81,7 +81,7 @@ It was reported in the past that if La Palma split apart at a specific point in 
 
 观点：国外的评论还是很客观，并且有很多知识大佬，分析客观现象，客观多余主观，火山爆发的原因，以及一些传闻，有人想看到传闻发生，但是有人从全球人类的角度考虑，还是不要发生的好。火山学家其实也不能准确预测火山地震。
 
-### 2.5 [US news](https://www.rt.com/news/535841-lavrov-biden-democracy-summit/)
+## 2.5 [US news](https://www.rt.com/news/535841-lavrov-biden-democracy-summit/)
 Cold War-style crusade against dissenters
 持不同政见者对冷战的新形式进行讨论。
 
@@ -119,7 +119,7 @@ The only reason for an embassy is to use "diplomatic immunity" to bring spys, mo
 观点：大使馆的观点，是各国间谍的汇聚地。认为实体大使馆是历史遗迹，应该通过网络安排。这样可以保证国家安全。
 有人引用柏拉图的话。美国所谓的民主政治是虚假的。etc。
 
-### 2.6 [Greman news](https://www.rt.com/news/535812-germany-general-election-projections/)
+## 2.6 [Greman news](https://www.rt.com/news/535812-germany-general-election-projections/)
 
 德国大选 - 保守派(CDU)拉舍尔和社会民主党(SPD)肖尔茨，in polls 民调中，。
 
@@ -135,7 +135,7 @@ SPD  Lars Klingbeil has predicted a victory for his party.
 
 观点：德国有很多奇奇怪怪的政党。不同党派之间既有合作也有竞争。不同党派可以选择联盟。新任总统需要引领德国经济复苏。
 
-### 2.7 [Canada news](https://www.rt.com/news/535979-canada-propaganda-military-rogue/)
+## 2.7 [Canada news](https://www.rt.com/news/535979-canada-propaganda-military-rogue/)
 
 Canadian military saw Covid-19 pandemic as ‘unique opportunity’ to deploy propaganda on own population – report
 加拿大认为Covid-19大流行是一次在本国进行宣传的好机会
@@ -155,7 +155,7 @@ personal data might affect Canada’s vaccine distribution, 个人数据影响�
 
 观点：军方的行动没有获得政府批准，但军方认为这不需要政府批准。军方通过借此机会了解国内心理行动细节。军方采用信息和心理战控制国内疫情，包括但不限于获取公民的个人信息。但未经政府批准，这让群众感觉不对劲。居然有人引用圣经词，然后对个别用词不对进行分析，比如应该使用Crime来代替transgression。犯罪不是错误，错误，无辜的错误，是可以被原谅的，但从来没有被免费原谅。犯错导致某人财产受损，应该对其进行赔偿。采用圣经故事来解释词语。啊这。
 
-### 2.8 [YouTube news](https://www.rt.com/news/536174-youtube-bans-anti-vax/)
+## 2.8 [YouTube news](https://www.rt.com/news/536174-youtube-bans-anti-vax/)
 
 YouTube bans ALL anti-vax videos, ramping up Covid-era censorship campaign
 YouTube 屏蔽了所有反疫苗的视频，加强有关新冠的审查。
@@ -194,7 +194,7 @@ If you think a politician, who makes millions on insider trading, is easy to buy
 
 观点：YouTube 有关哪些不该传播，那些受到禁封都会进行声明，但有时候也会乱杀。国外居然还有阻碍信息传播也会受到调查。哈利波特乱入？？？？，有人说，如果平台禁止我做什么事情，那就停止使用那个平台，但是还有人说，我们需要和平台好好玩玩。全球还是有一部分人对疫苗抱有抵抗态度。有趣，哈哈哈。
 
-### 2.9 [Iran news](https://www.rt.com/news/536186-iran-saudi-relations-talks/)
+## 2.9 [Iran news](https://www.rt.com/news/536186-iran-saudi-relations-talks/)
 
 Saudi Arabia & Iran may re-establish relations after series of discrete meetings – reports 沙特与伊朗重新建立关系。
 
@@ -212,7 +212,7 @@ former US president Donald Trump 在他们中搅局
 
 观点：全球的种族主义还是很，，。评论堆谈到犹太复国主义。emmm。
 
-### 2.10 [Serbia news](https://www.rt.com/news/536252-serbia-deal-kosovo-border-dispute/)
+## 2.10 [Serbia news](https://www.rt.com/news/536252-serbia-deal-kosovo-border-dispute/)
 
 Serbia inks deal with breakaway Kosovo region to end spat that featured jet flyovers and tanks at border
 
@@ -239,7 +239,7 @@ it was all political posturing.这是政治姿态。塞尔维亚处于被北约�
 
 观点：这也有喷子，哈哈哈。也有键盘手，哈哈哈。美军通过战争走私毒品，情报局通过毒品销售赚钱，情报局向国会隐瞒。（从来没听说过）。看评论学知识。哈哈哈。
 
-### 2.11 [Afghanistan news](https://www.rt.com/news/536465-bagram-airfield-lights-photo/)
+## 2.11 [Afghanistan news](https://www.rt.com/news/536465-bagram-airfield-lights-photo/)
 
 US-abandoned Bagram base reportedly operational for first time in two months, as rumors swirl of Chinese military presence
 美国遗弃的巴格拉姆基地两个月来首次启用，有关中国军事存在的传言四起。
@@ -269,7 +269,7 @@ A Chinese takeover of the base, which became a symbol of the two-decade US milit
 
 观点：美国的军事布局，已经惹怒了很多人。但也不乏中国借助该基地对印度施压。
 
-### 2.12 [Israel news](https://www.rt.com/news/536459-israel-green-pass-crash/)
+## 2.12 [Israel news](https://www.rt.com/news/536459-israel-green-pass-crash/)
 
 Israel delays Covid Green Pass update after Health Ministry’s system crashes under massive traffic 以色列卫生部系统瘫痪，推迟新冠绿色通行证的更新
 
@@ -294,7 +294,7 @@ Greed has no limits. 人心不足蛇吞象
 
 观点：重大事件的网络阻塞，造成了混乱，确实很意外。我想到了铁路12306太强了。
 
-### 2.13 [Taxes news](https://www.rt.com/news/536490-pandora-papers-offshore-tax-leaders/)
+## 2.13 [Taxes news](https://www.rt.com/news/536490-pandora-papers-offshore-tax-leaders/)
 
 ‘Pandora papers’: New leaks reveal how world leaders use offshore companies to dodge millions of dollars in taxes
 潘多拉发文：新的泄密事件揭示了世界领导人使用离岸公司逃避数百万美元的税收
@@ -333,7 +333,7 @@ Sometimes when people are miserable, they take out their misery on those around 
 
 观点：奇事年年有，今年特别多。通过境外公司来合理避税，这是富人们人尽皆知的方法，空壳公司太多了。政府官员的贪污腐败，不可能解决的。世界上的领导人，如此，何况，我们呢。安稳度日，家庭平安，朋友和睦，就好了。
 
-### 2.14 [Facebook news](https://www.rt.com/news/536582-snowden-facebook-outage-twitter/)
+## 2.14 [Facebook news](https://www.rt.com/news/536582-snowden-facebook-outage-twitter/)
 
 Golden age or collapse? Snowden teases future without Big Tech after trolling Facebook throughout disastrous six-hour-long outage
 斯诺登在脸书长达六个小时的宕机后调侃未来没有大型科技公司。
@@ -349,7 +349,7 @@ He used that opportunity to recommend a Substack piece about apophenia, a phenom
 Snowden became a household name back in 2013, when he exposed the illegal mass surveillance by the NSA and US allies known as ‘Five Eyes.’ His passport was revoked as he flew out of Hong Kong, stranding him at the Moscow airport. He eventually received political asylum in Russia, where he now lives with his wife and child.
 斯诺登13年揭露了美国国安局及其盟友的非法大规模监控活动，自此成为了家喻户晓的人物。在他飞离香港时，护照被吊销，被困在莫斯科机场。最后获得了俄罗斯的政治庇护，现在和妻子孩子在那里生活。
 
-### 2.15 [Japan news](https://www.rt.com/news/536676-new-virus-infectious-disease-japan/)
+## 2.15 [Japan news](https://www.rt.com/news/536676-new-virus-infectious-disease-japan/)
 
 New infectious disease caused by a virus discovered in Japan, researchers say. 研究人员称，由日本发现一种由病毒引起的新的传染病
 
