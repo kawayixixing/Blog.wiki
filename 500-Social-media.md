@@ -1,5 +1,5 @@
-# 5、Social Media Marketing World
-## 5.1 [How to Sell With Instagram Reels and Stories](https://www.socialmediaexaminer.com/how-to-sell-with-instagram-reels-and-stories/?omhide=true&utm_source=Newsletter&utm_medium=NewsletterIssue&utm_campaign=smenl21-nlweek39-nldaily-nlthu)
+# 501、Social Media Marketing World
+## 1、[How to Sell With Instagram Reels and Stories](https://www.socialmediaexaminer.com/how-to-sell-with-instagram-reels-and-stories/?omhide=true&utm_source=Newsletter&utm_medium=NewsletterIssue&utm_campaign=smenl21-nlweek39-nldaily-nlthu)
 
 ![image01](https://www.socialmediaexaminer.com/wp-content/uploads/2021/09/instagram-selling-reels-stories-chalene-johnson-1600.png)
 
