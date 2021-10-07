@@ -369,6 +369,82 @@ Alternatives to the 50mm f/1.8 该镜头的替代
 
 ![wedding](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/multiple-photos-1.png?resize=273%2C307&ssl=1)
 
+## 16、[Travel Photography Tips](https://digital-photography-school.com/travel-photography-tips-2/)
+
+![camel](https://digital-photography-school.com/wp-content/uploads/old/travel-2.jpg)
+
+旅行摄影技巧系列文章：
+- [Transcending Travel: a Gudie to Captivating Travel Photography](https://digital-photography-school.com/travel-inspiration-bali/)
+
+- [Which Lens yo Take When Traveling](https://digital-photography-school.com/travel-photography-which-lenses-to-take/)
+
+- [Mixing Up your Shots When Traveling](https://digital-photography-school.com/travel-photography-mix-up-your-shots/)
+
+- [Thinking about Context](https://digital-photography-school.com/travel-photography-tips/)
+
+- [Keeping Photography in Perspective When Traveling](https://digital-photography-school.com/keeping-photography-in-perspective-when-traveling/)
+
+- [Photographing People When Traveling](https://digital-photography-school.com/photographing-people-when-traveling/)
+
+- [8 Techniques for Photographing People when Traveling](https://digital-photography-school.com/techniques-photographing-people-when-traveling/)
+
+- [What to Pack in your Camera Bag when traveling](https://digital-photography-school.com/travel-photography-what-to-take-in-your-kit/)
+
+- [Photographing the Smaller Things When Traveling](https://digital-photography-school.com/photographing-the-smaller-things-in-life-when-you-travel/)
+
+## 17、[Travel Photography – Mix Up Your Shots](https://digital-photography-school.com/travel-photography-mix-up-your-shots/)
+
+混合你的照片，为照片添加多样性。
+
+朋友旅行照片，发现很多照片都是建筑，且建筑在框架构图上基本一样。
+
+旅行只拍建筑物很单一。虽然没有错。
+
+记得第一次出国旅行的时候，只有风景照，但没有一张自己的照片或者同游的人的照片。这次旅行没有拍过任何对我个人来说有意义的照片。
+
+最近，在旅行的时候，每天都会花时间回顾我拍过的照片。刻意分析当天拍了什么照片，以及这一天错过了什么。
+
+你可能喜欢旅行日记中包括以下照片：
+
+- Buildings
+- Landscapes
+- Local People ( at work and play )
+- Travel Companions (同伴)
+- Food and Drink
+- Hotels 
+- Transportation ( 交通工具 )
+- Market places/Shops
+- Street Scens
+- Local Writen Language / Street sings
+- Shots of yourself ( alone and with others )
+
+Really the sky is the limit. 等等，天空是无限的。
+
+用不同的方式角度，填满我的旅行相册。拍摄市场时放大食物，拍摄建筑时放大铭文。
+
+人们喜欢的就是这些特写镜头。
+
+[Photo source](https://flickr.com/photos/wildhiss/105768719/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
  
 
