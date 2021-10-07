@@ -374,3 +374,36 @@ The researchers then analyzed the blood samples of some other patients with simi
 
 观点：外媒也会报道一些引起恐慌的新闻，但观众还是需要有自己的思辨能力。美国的政治迫害由来已久，尤其是针对中国。很多人对美国当局持悲哀态度。
 
+## 16、[Africa news](https://www.rt.com/news/536793-who-first-malaria-vaccine-approve/)
+
+‘Historic moment’: WHO approves first ever Malaria vaccine, including for children
+历史性时刻：联合国批准首个疟疾疫苗，包括儿童疫苗。
+
+Amid the ongoing battle against Covid-19, the World Health Organization has approved the first ever vaccine against another deadly disease - Malaria. The WHO believes the jab could be used to save tens of thousands of lives.
+
+“The World Health Organization is recommending widespread use of the RTS,S/AS01 (RTS,S) malaria vaccine among children in sub-Saharan Africa,” the UN-backed health watchdog said in a press release on Wednesday.
+联合国卫生监督机构，周三的一部新闻稿中表示，建议在撒哈拉以南的非洲地区的儿童中广泛使用这个类型的疟疾疫苗。
+
+ long-awaited 期盼已久 Mosquito 蚊子
+
+通过疫苗以配合相关的药物治疗可以大幅度降低死亡率
+
+由英国制药公司研发
+
+ Over 800,000 children in African countries of Ghana, Kenya and Malawi were immunized with it as part of a pilot program that was launched in 2019.
+
+
+The vaccine demonstrated only limited efficacy during the four-year clinical trials in children since it prevented only 39 percent of malaria cases and protected another 29 percent of kids against severe cases of malaria, according to the Guardian.“该疫苗在为期四年的儿童临床试验中仅显示出有限的功效，因为它仅预防了 39% 的疟疾病例，并保护了另外 29% 的儿童免受严重疟疾病例的侵害，据卫报报道”
+
+Still, it is not just the first anti-malarial jab that showed some promising results but the first ever vaccine that turned out to be effective against a certain type of a parasite since malaria is caused by parasites and not bacteria or viruses. It particularly helps immune system to combat Plasmodium falciparum, the deadliest of five malaria parasitic pathogens, the New York Times reported.“尽管如此，它不仅是第一次显示出一些有希望的结果的抗疟疾疫苗，而且是有史以来第一个对某种寄生虫有效的疫苗，因为疟疾是由寄生虫引起的，而不是由细菌或病毒引起的。据《纽约时报》报道，它特别有助于免疫系统对抗恶性疟原虫，这是五种疟疾寄生病原体中最致命的一种。”
+
+According to the WHO data, more than 260,000 African children under the age of five still die from malaria every year.据世卫组织数据，每年仍有26万5岁以下的非洲儿童死于疟疾。
+
+评论：疫苗已经有几百年的历史，14世纪的中国，人们用浸泡在死牛血里削尖的竹子来接种牛痘。我们现在的健康是站在巨人肩膀上的。总的来说该疫苗能力有限，但也是一次很重大的进步。该疫苗需要四年的临床观察，但总比没有强，比如Covid-19。有人说这是伪科学，在儿童身上测试。有人对现代医疗体系通批，非常厌恶，认为那是为了盈利而存在的。有人说疫苗里加入了m-RNA技术，且流感疫苗也差不多，疫苗会致死。（哇，国外的问题人也不少嘛。）非洲大陆对疫苗还是抱有怀疑态度。有人居然说，给英国接种疫苗，来降低人口，让非洲人搬过去。本世纪末，非洲40亿人口。联合国是洛克菲勒家族创立的（这观点好新奇啊）。**疟疾主要影响非洲、亚洲和南美洲，因此开发一种疫苗仍需改进的疫苗需要10年时间。因为资源有限，而对那些受苦受难的人没有太多关注。当Covid-19出现时，影响到社会上每一个人时，突然有了数十亿美元可用于开发疫苗。**这个点让人深思。治愈病人就是失去顾客。
+
+观点：国外的阴谋论者还不少。疫苗，并不是治疗疾病的唯一方式。国外很多人对现代医疗真的抱有非常敌视的态度，认为现代医疗系统是为了利益，而从不考虑人。
+
+
+
+
+
