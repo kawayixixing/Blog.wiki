@@ -426,6 +426,20 @@ Really the sky is the limit. 等等，天空是无限的。
 
 [Photo source](https://flickr.com/photos/wildhiss/105768719/)
 
+## 18、[Travel Photography Tips - Thinking about Context](https://digital-photography-school.com/travel-photography-tips/)
+
+[Image by Sara Heinrichs](https://flickr.com/photos/awfulsara/6382505/)
+
+将拍摄对象放在背景下，不同国家的人生活不同，需要拍摄当地的要素。有很多方法说明你的主题，甚至只要通过思考构图框架。
+
+如果是在拍摄当地人，应该尝试拍一些日常事物。拍摄工作中的人们是一种可以比拍摄标准的地标照片更有趣，更有创意的方式。
+
+拍摄旅行伙伴，可以将他们放在饭菜的前景中，或者在背景中带有当地特色。而不是仅仅大头照。
+
+背景不需要俗气或强迫，有时俗气更有趣，稍微一点微小改变都可，增加旅行照的趣味。
+
+
+
 
 
 
