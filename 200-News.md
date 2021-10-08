@@ -403,6 +403,43 @@ According to the WHO data, more than 260,000 African children under the age of f
 
 观点：国外的阴谋论者还不少。疫苗，并不是治疗疾病的唯一方式。国外很多人对现代医疗真的抱有非常敌视的态度，认为现代医疗系统是为了利益，而从不考虑人。
 
+## 17、[Iceland news](https://www.rt.com/news/536849-assange-witness-arrested-iceland/)
+
+Key witness in FBI case against Assange held in custody to stop his ‘crime spree’ in Iceland – media
+联邦调查局指控阿桑奇案件的关键证人被拘留，以阻止他在冰岛的疯狂犯罪
+
+A man whose testimony the FBI uses to justify extraditing Julian Assange from Britain has reportedly been arrested in Iceland after police requested his detention to halt his ongoing crime spree, local media reports.  
+
+Sigurdur Thordarson, also known under the moniker ‘Siggi the Hacker’, was placed into custody in Iceland last month, the newspaper Stundin said, citing his lawyer. A judge agreed with the police that if Thordarson remained free, he would continue an ongoing spree of crimes in the European nation. He is now kept in the highest-security prison in the country, Litla-Hraun, the report said.这人也被称为 黑客西吉，如果让其自由他则会继续犯罪，现在他被关押在该国戒备森严的监狱中。
+
+There is a provision in Icelandic law that allows indefinite detention of a convicted felon if there is a reasonable suspicion that the individual has been reoffending and will continue to do so unless arrested. It has a high legal bar and is rarely used in practice, but was applied in Thordarson’s case, Stundin reported. It mentioned earlier confessions of dubious financial machinations made by Thordarson during an interview he gave the newspaper.
+冰岛有一项规定，允许对已定罪的重罪犯进行无限期的拘留，前提是有合理的怀疑该人已再次犯罪，除非被捕，否则一直这样。很少使用，但该案件使用了。
+
+Testimony of the Icelandic criminal, identified as “Teenager” from “NATO Country 1” in court papers, was cited by US prosecutors to prove a pattern of hacking activities by Assange. Thordarson earlier this year told Stundin that he made false confessions to the FBI after he contacted the US Embassy in Iceland and offered to help them build a case against Assange in exchange for immunity from prosecution and a monetary reward. 这名少年是黑客。
+
+The US wants to paint Assange as a serial instigator of computer crimes, most prominently by whistleblower Chelsie Manning. She sent WikiLeaks classified materials about US military operations in Iraq and Afghanistan, including the infamous video of a 2007 massacre in Baghdad, named “Collateral Murder” by the transparency website. Manning served a lengthy prison term for that, which ended with a commutation of her sentence by outgoing President Barack Obama. 美国想把阿桑奇描绘成一系列电脑犯罪的煽动者，最明显的是告密者切尔西·曼宁(chelsea Manning)。她向维基解密发送了有关美国在伊拉克和阿富汗军事行动的机密材料-包括2007年在巴格达的谋杀，通过透明网站，被称为间接谋杀。曼宁因此被判了很长时间，卸任的奥巴马为她减刑。
+
+Assange defenders insist he was never anything but a publisher and that WikiLeaks was doing what countless more traditional media outlets did without reprisal: revealing information that the public had the right to know. His treatment by the British and American justice systems is perceived by many as retaliation for embarrassing Washington and a dangerous crackdown on legitimate journalism.阿桑奇的辩护者坚称，阿桑奇只是一个出版人，维基解密只是在做无数传统媒体所做而没有报复的事情:披露公众有权知道的信息。许多人认为，英国和美国司法系统对他的处理是对令华盛顿难堪和对合法新闻进行危险打击的报复
+
+In January, a British judge denied the US extradition request, but the decision was justified by humanitarian concerns rather than any flaws in the legal argument against Assange. Judge Vanessa Baraitser ruled that if the Australian is handed over to American authorities, he may take his own life. Washington appealed the decision.英国法官拒绝了美国的引渡请求，是出于人道主义。认为这名澳大利亚人被移交给美国，他可能会自杀。美国决定上诉。
+
+
+评论：为什么这人还在监狱，应该说出真相，美国谎言就会瓦解。中情局是一个犯罪组织。
+
+观点：指控阿桑奇的证人自己本身有问题，为美国指控阿桑奇犯罪做了假证，而现在又出来揭露自己做了假证。外国人对FBI CIA真的是抱怨到了极点，好事不干，坏事都有关。人道主义保护，这一点还是可以的。国外法律有时候有些人性化（虽然是出于政治考虑）
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
