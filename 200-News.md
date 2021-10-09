@@ -428,6 +428,37 @@ In January, a British judge denied the US extradition request, but the decision 
 
 观点：指控阿桑奇的证人自己本身有问题，为美国指控阿桑奇犯罪做了假证，而现在又出来揭露自己做了假证。外国人对FBI CIA真的是抱怨到了极点，好事不干，坏事都有关。人道主义保护，这一点还是可以的。国外法律有时候有些人性化（虽然是出于政治考虑）
 
+## 18、[Africa news](https://www.rt.com/news/537008-mali-minister-france-training/)
+
+Mali has evidence French forces train militant groups on its territory, country’s prime minister says
+马里总统表示:法国军队在马里境内训练激进组织。
+
+Militant groups in northern Mali’s Kidal region have been trained by French officers, Prime Minister Choguel Kokalla Maiga claimed in an interview with RIA Novosti, saying two-thirds of his country is “occupied by terrorists.”
+马里总理麦考拉，马里北部基地的武装组织接受法国军队的训练，马里三分之二的领土被恐怖妃子占领。
+
+Mali has evidence that French forces present in its territory with a mission to counter terrorist groups have been instead “training” militants, the transitional government’s prime minister told Russia’s RIA news agency on Friday. According to the Malian official, France now controls an enclave in Kidal, with Mali having no access there.
+法军控制着马里的一片领地，马里政府无法进入那里。那里有法军训练的武装组织。
+
+**There is an expression in our language, saying that when you are looking for a needle in your room and someone, said to be helping you in the search, is standing on that needle, you will never find it.
+我们这有句古话，当你在房间找一根针时，有人站在针上说，帮你找，你将永言找不到。**
+
+The politician explained that terrorists now operating in Mali “came from Libya,” with France and its allies having destroyed the North African state in an ill-fated 2011 military intervention led by NATO
+目前在马里活动的恐怖分子来自利比亚，法国及其盟友在11年北约领导的一场注定失败的军事干预摧毁了这个北非国家。
+Initially, Bamako wanted to cooperate with Paris in fighting terrorists and asked for assistance with intelligence data and air support. “No one asked for its ground presence,” the prime minister said.最初巴马克希望与巴黎合作打击恐怖分子，并要求提供情报数据和空中支援。总理说，没人要求派遣地面部队。
+
+8年前恐怖分子只占领马里北部基达尔的区域，而现在2/3的区域被占领了。
+
+14年法国领导的巴哈恩行动，和当地政府合作打压恐怖组织。包括与基地组织有关的武装分子，并稳定萨赫勒五国(布基纳法索、马里、尼日尔、乍得和毛里塔尼亚)的局势。这些地方曾是法国殖民地。
+法国总统马克龙今年年初表示，将在2022年初之前完成妃子萨赫勒地区的军事力量重组，并关闭马里北部的军事基地。
+
+**Addressing the United Nations General Assembly in September,** Maiga said Paris blindsided and abandoned his country with the decision.麦加今年9月在联合国上发表讲话时表示，巴黎的决定让他措手不及，抛弃了自己的国家。
+
+**In the diplomatic row between Bamako and Paris,**巴马克与巴黎的外交纷争。马克龙对法国媒体宣布称，马里目前的临时政府就不是个政府。invvolveent 参与。没有法国的参与，马里这个国家早被恐怖组织占领。马里外交部长，召集法国大使，对马克龙的言论表示义愤和反对，于此同时，督促法国当局建立一个互相尊重的合作关系，以对抗恐怖分子为重点。
+
+评论：法国训练恐怖分子的动机？当国际货币基金组织向你们腐败的领导人提供资金时，你们的国家末日就快到了。可以看看希腊。提到了法国的外籍部队。Colonialism never died, it just got outsourced.
+殖民主义被外包了，从未消亡。法国给每一个反对法国殖民的非洲国家贴上恐怖分子的标签。犹太复国主义被多次提到。对很人的仇视也大有人在。法国货币想和黄金搞一起。
+
+观点：殖民主义，法国，北约，北非国家。非洲人，种族歧视，人类啊，真的是无趣。
 
 
 
