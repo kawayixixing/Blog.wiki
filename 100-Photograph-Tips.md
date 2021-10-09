@@ -438,6 +438,22 @@ Really the sky is the limit. 等等，天空是无限的。
 
 背景不需要俗气或强迫，有时俗气更有趣，稍微一点微小改变都可，增加旅行照的趣味。
 
+## 19、[Keeping Photography In Perspective When Traveling
+](https://digital-photography-school.com/keeping-photography-in-perspective-when-traveling/)
+
+旅行时，注意摄影。
+
+![take photo](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/tourist-cameras.jpg?resize=300%2C342&ssl=1)
+
+有时旅行团看起来更像新闻发布会。汽车将车开到景点，所有人下车对着景点拍拍拍。
+
+因为设备没电，不能拍到照片，感觉一整天都是浪费。我听到后很震惊。
+
+旅行不仅仅是拍照，应该去享受旅行。
+
+捕捉每一刻的冲动拍摄，会分散旅行的乐趣。
+
+[Photo Source](https://flickr.com/photos/striatic/24116601/)
 
 
 
