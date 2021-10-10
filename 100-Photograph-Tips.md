@@ -455,6 +455,55 @@ Really the sky is the limit. 等等，天空是无限的。
 
 [Photo Source](https://flickr.com/photos/striatic/24116601/)
 
+## 20 、[Photographing People When Traveling](https://digital-photography-school.com/photographing-people-when-traveling/)
+
+![people](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/travel-people.jpg?resize=250%2C376&ssl=1)
+
+People are not 'Sites' 
+人物不是景点。
+
+几年前的一次旅行后，我意识到，我在拍人物照片时后拍景点照片的方式差不多，几乎是作为战利品。
+
+我意识到我的方法是自大的，失礼的，甚至有点粗鲁。人不是景点，他们应该值得认真对待。
+
+一个更好的方法是以关系拍摄照片。这并不意味着在给他们拍照之前，你需要和他们聊上几个小时，交换秘密，但你可以与来自不同文化的人们友好互动，来进行拍照。
+
+学一些当地的语言，多微笑，告诉他们一些关于你自己的事情（家人照片）聊聊他们的工作，家庭，给他们看你为他们拍的照片，告诉他们看起来很棒，握手，且有礼貌和有温度，你会发现拍摄他们对所有人来说都是一种前所未有的体验。
+
+此外，了解一下当地文化，了解一下在着装上什么是合适的，什么是不合适的，了解一下不同性别之间的交流等等，都是非常有用的。
+
+这种方法的结果是，拍摄主题和摄影师之间经历了一些有价值的东西，照片的主题更放松，两者之间的联系更近。
+
+在拍照陌生人之前是否应该征得他们的同意？
+
+- If the person is the main subject of a photo that I’m taking I generally seek permission to take their photograph. 此人是我拍摄的主要对象，我通常会证得他们的许可。
+
+- If people end up in my photographs incidentally (for example if I’m taking a street scene which includes numerous people) I do not seek permission 如果我拍摄的是街景，有很多人，我通常不会去征求许可。
+
+- Similarly – if I’m at a show or watching someone perform I generally don’t ask permission unless there has been direct instruction not to photograph during the show. 同样，如果我在观看演出或别人表演时，我一般不会征得许可，除非有直接指示不要在演出期间拍照。
+
+- In reality ‘seeking permission’ usually means catching a person’s eye, smiling, pointing to my camera and raising an eyebrow in a questioning way. Gestures like this usually cross all language barriers and their response is generally just as obvious.通常征求许可，意味着吸引别人的目光，微笑，朝向相机，以提问的方式扬起眉毛。像这样的肢体语言通常可以跨越语言的障碍。
+
+- If I’m selling the picture I would always attempt to get written permission. My lawyer readers would be able to advise us a little more on this one. 如果我出售照片，通常，我会征得书面许可。
+
+- If I’m photographing children I always attempt to seek the permission of parents (this can be difficult as kids can be very persistent when there are people with cameras around如果给孩子们拍照，我总是试图征求父母的同意
+因为当周围的一群人带着相机时，孩子们执拗。
+
+- I generally do not ‘pay’ people for letting me take their photo. This is something that different photographers have different standards on but for me it doesn’t quite feel right. I do tend to travel with little gifts from home in Australia which I do sometimes give to people that I meet along the way – but I don’t really use these as ‘payments’. 我并不会付钱给被拍摄对象。我鱼很多摄影师的标准不同，但会带一些家乡的小礼物，有时我会给路上遇到的人送礼物，但不会把这些作为拍摄费。
+
+- If someone says no or seems quite uncomfortable with me photographing them (remember in some cultures it’s bad manners to refuse anything and some people will say yes when they really don’t want you to photograph them – so use your discernment) I always respect their wishes 如果有人说不，或者我拍照给他们造成了不舒服，在一些文化中，拒绝是不礼貌的，有些人真的不想让你给他们拍照，尊重被拍摄者的意愿。
+
+- Keep in mind what you’d feel like if a stranger walked up to you in your neighborhood and asked for a photograph and act in a way that you’d want to be treated in that kind of situation 请记住，如果一个陌生人在你的社区朝你走来，与你合影，并表现出你希望的对待，你会是什么感觉。
+
+不同国家法律对未经允许的拍照规定是不同的。美国，任何公共场所可见或肉眼可见的东西都可以合法拍照，包括人。
+
+我的上述方法来自我的经验。遵纪守法。
+
+
+
+
+
+
 
 
 
