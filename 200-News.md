@@ -460,7 +460,24 @@ Initially, Bamako wanted to cooperate with Paris in fighting terrorists and aske
 
 观点：殖民主义，法国，北约，北非国家。非洲人，种族歧视，人类啊，真的是无趣。
 
+## 19、[Austria news](https://www.rt.com/news/537078-austria-kurz-resigns-corruption-probe/)
 
+Austria’s Sebastian Kurz steps down as chancellor amid new corruption scandal
+奥地利总统深陷腐败丑闻而辞去总理职务。
+
+Austrian Chancellor Sebastian Kurz on Saturday said he’s resigning amid a corruption probe that threatened to unravel his ruling coalition. Kurz, who’s replaced by his FM, denies the allegations, vowing to fight to clear his name.6号宣布辞职，因执政联盟面临腐败调查威胁。库尔兹否定了这些指控，并发誓要为自己的清白而战。
+
+The move averts a “no-confidence” vote after Austria’s Greens Party, which had campaigned on a promise of “clean politics” before joining the ÖVP-led ruling coalition last year, called on Kurz to step down. Prosecutors said on Wednesday that they were targeting Kurz and nine others on suspicion of bribery and other corruption offenses.执政时曾许诺“廉洁政治”
+
+目前国家在疫情影响下，最重要的是稳定和责任。
+
+库尔兹被认定不在适合当领导人，此前，已经涉嫌在一起案件中作伪证而接受调查。环境党表示OVP需要一个新的领导人。
+
+库尔兹，曾公开批评欧盟的难民政策，在8月表示，奥地利不再接受阿富汗难民。35岁。17-19年担任总理，2020年再次当选。
+
+评论：驱逐保守派，维护自由派。被证明有罪前，不会被谴责，但这是因为一个人掌权太多的结果，这样很容易让人腐化。徒有其表，败絮其内。哪有当领导人不腐败的。
+
+观点：这35岁当总统好年轻，且人很帅啊。 也有人很理性。真正了解新闻后，才会知道国外人的水生火热。
 
 
 
