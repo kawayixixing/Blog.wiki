@@ -479,7 +479,25 @@ The move averts a “no-confidence” vote after Austria’s Greens Party, which
 
 观点：这35岁当总统好年轻，且人很帅啊。 也有人很理性。真正了解新闻后，才会知道国外人的水生火热。
 
+## 20、[Covid-19 news](https://www.rt.com/news/537116-merck-expensive-covid-pill-generic-drugs/)
 
+With Merck charging US government an ‘outrageous’ $700 for $17 Covid pills, MSF official tells RT that world needs cheap generics
+默克尔公司向美国政府收取高达700美元，（其成本 为17美元）的新冠药物费用，无国界医生组织告诉RT，世界需要廉价的仿制药。
+
+该药5天的治疗费用成本为$17.74，而制药公司给美国政府的价格为$712。
+美国政府向默克尔公司提供了$29 million 用于开发新药。该公司表示，这个药在临床试验中，降低了50%的住院和死亡风险。纳税人需要为此支付40倍的加价。
+
+制药公司应该克制从疫情中牟利。该药是默克尔公司的知识产权，因此不能被其他公司复制。普通药品价格$15-$20不等，但$700的价格是吓人的。
+辉瑞公司表示该药完全是自主知识产权，主要功能是蛋白酶抑制，组织冠状病毒在体内的在生产。另一种低成本的药品是通用的伊维菌素，也是同样的方式去治疗新冠。无国界医生组织支持印度和南非去年向世贸组织提出的TRIPS豁免。该提议称，在流行病期间，放弃对新冠的相关知识产权和专利的保护，来对抗新冠。该提议有超过100多个国家支持，包括EU，UK，Norway and Switzerland。虽然美国资助了默克尔和辉瑞公司，但它也支持豁免TRIPS。
+
+药物已经在印度进行仿制和测试，一次治疗花费$15-$20.然而这个仿制药有待证实，且这些便宜的药将不会被强知识产权的国家获得。为了疫情的知识产权法应该暂时废止。像俄罗斯和巴西，这样能生产药品的国家应该首先不顾产权障碍来生产这些药品。
+
+词汇：taxpayers 纳税人；bilked 欺骗；generic pill 仿制药；approximately 大约，近似；fortyfold 四十倍；make-up 加价；pandemic 流行的（疾病）；profiteering 谋取暴利，投机倒把；pharmaceutical 制药，制药公司股票；corporations 公司；refrain 克制，避免；outrageous 骇人的，极其夸张的；intellectual property 知识产权；Likewise 同样的；protease inhibitor 蛋白酶抑制剂； the World Trade Organization 世贸组织；proposal 提议，建议；
+reckons 估算，认为；disobeyed 违反，不服从；irrespective 不顾，不考虑；
+
+评论：无
+
+观点：制药公司靠疫情牟利，可恶。印度，南非这里的仿制药很强的，但是产药能力却一般。只有联合众人一起才能对抗疫情啊，牟利的公司，是人类共同的敌人。不知道这个TRIPS有没有China。
 
 
 
