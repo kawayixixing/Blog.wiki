@@ -499,6 +499,54 @@ People are not 'Sites'
 
 我的上述方法来自我的经验。遵纪守法。
 
+## 21、[How to Photograph People When Traveling](https://digital-photography-school.com/techniques-photographing-people-when-traveling/)
+
+如何在旅途中拍人像
+
+![person](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/travel-portrait.jpg?resize=285%2C213&ssl=1)
+
+mutually exclusive 相互排斥
+
+拍人像时，一定要尊重。以下技巧并不是在每张照片中使用，选择最合适的，因为有些技巧会互相排斥。
+
+- Chosse your Background 选背景
+
+理想情况下，你想要的背景会分散注意力，另一种方法是，在黑暗背景下找到一个明亮的位置。这可以帮助你拍摄人的面部，来吸引观众注意力。
+
+- Fill your Frame 填满镜头 
+
+用人脸填满镜头。
+
+- Go for natural（un-poseed shots）
+
+有时候摆拍会缺乏真实性，所以选择自然拍照，拍日常生活，工作，喂养孩子，或过马路。
+
+- Add another subject 加其他人
+
+大多数情况下，我拍的人物照片是单独拍摄的，是一种风格。但在镜头中增加第二个人，会使照片不再是一个关于他们和环境之间的关系，而是变成人人与之间的关系。
+
+- Photograph a variety people 拍摄各种人
+
+有时候，吸引摄影师的往往是穿着民族服饰的人，虽然这些照片很有效，但这是否真正代表一种文化。很多那是为了表演和景点而打扮的，而那个国家大多数人看起来不一样。将拍摄的男女老少，各种类型的照片组合在一起，就可更好的组合出一个国家的面孔。
+
+- Arrange an extended photo shoot 安排一个延长拍摄
+
+spontaneous 自发的，本能的；occasions 机会，场合；manner 举止，礼貌；通常旅行拍摄都是快和自发的，但有时选择一两次旅行与一个人促膝长谈
+，可以拍到很多精彩的照片，这使你的照片表现的自然。
+
+- Get Candid 抓拍
+
+自发的抓拍一些人物照片，在摆拍之余。他们与人交流时，真实的表情时。
+
+- Lens Choice 镜头选择
+
+portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距可以让你的拍摄对象更轻松一些。
+
+
+
+
+
+
 
 
 
