@@ -542,7 +542,36 @@ spontaneous 自发的，本能的；occasions 机会，场合；manner 举止，
 
 portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距可以让你的拍摄对象更轻松一些。
 
+## 22、[Photographing the Smaller things in Life when You Travel](https://digital-photography-school.com/photographing-the-smaller-things-in-life-when-you-travel/)
 
+![sculpture](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/statue.jpg?resize=299%2C181&ssl=1)
+
+在旅途中拍摄一些小的东西。
+
+旅游大巴到分景区后，人们总是拍全景、远景尽可能将眼前风景记录下来。
+他们的计划是拍摄到很棒的远景。
+
+旅行的另一面，我享受拍摄小物件。
+
+我享受捕捉宏伟建筑的结构，那些建筑非常吸引游客，但是我意识到那些漂亮的建筑通常美在细节。
+
+欧洲教堂，大小，敬畏和神秘，仔细观察，彩色玻璃中的细节，石鬼人的面孔，有趣的铭文，马赛克瓷砖图案，锻铁门和配件，雕像和十字架，和绘画中的细节。
+
+许多其他类型的建筑物的细节揭示了其他小细节，这些细节展示了你正在旅行的地区。
+
+这些小的特写镜头为旅行增加了一层新的深度和趣味。小图和大图相结合，会让人amazing。
+
+同样的原则，可以扩展到旅行摄影的各个方面，放大你的食物、你看到的标志，以及在商店里找到的食品，都会产生影响。
+
+可能需要一个好的长焦镜头，要么拉近实际距离，这种类型的摄影，尽可能多地填满你的相框。
+
+如果你不习惯这种类型的摄影，可能最难的部分是打破大图寻找细节。这可能需要思维转变，且非常有意识的对待它，如果你只是寻找它，你会发现照片是多么惊人的。
+
+一般你处于这种心思，你将永远不会再以同样的方式看世界。
+
+
+
+词汇：strategy 策略，计划；aspects 方面、方位；magnet 磁铁，有吸引力的人（或地方、事物）；cathedrals 教堂；revals 揭露，展示；inscriptions铭文，碑文；mosaics 马赛克，拼花图样；pattern 模式，图案；tiles 瓷砖，铺砖；wrought 锻造的，精细的；crucifixes 十字架，耶稣受难像；similarly 同样地，相似的；cleverly 巧妙；principle 原则；aspects 方面；frame of mind 想法，心思；
 
 
 
