@@ -499,7 +499,30 @@ reckons 估算，认为；disobeyed 违反，不服从；irrespective 不顾，�
 
 观点：制药公司靠疫情牟利，可恶。印度，南非这里的仿制药很强的，但是产药能力却一般。只有联合众人一起才能对抗疫情啊，牟利的公司，是人类共同的敌人。不知道这个TRIPS有没有China。
 
+## 20、[China news](https://www.rt.com/news/537190-china-landing-drills-taiwan/)
 
+Chinese army practices beach landing amid mounting tensions with Taiwan
+中国军队在台湾日益紧张的局势下练习海滩登陆。
+
+北京和台湾不断的升级的口水战上，解放军发布了一段在台湾海峡对岸的海滩登陆演戏的视频。
+
+[Video](https://t.me/rtintl/13288")
+
+The drills were carried out “in recent days,” according to the PLA, at a range in Fujian province, the closest portion of the Chinese mainland to Taiwan. It was clear the video was not from Monday, as it shows clear skies and calm seas, while the area is currently affected by wind and rain from the tropical storm Kompasu, passing south of the island.
+
+Fujian is just 180 kilometers across the sea from Taiwan, an island which China considers part of its sovereign territory, but which has been ruled by nationalists who retreated there after losing the civil war to the Communists in 1949.
+
+On Sunday, Taiwan held a military parade in celebration of National Day, showing off armored vehicles, combat jets and missiles. President Tsai Ing-wen also gave a speech, declaring that “Nobody can force Taiwan to take the path China has laid out for us.”
+
+“The more we achieve, the greater the pressure we face from China,” Tsai said, adding that the island “will not act rashly,” but that “there should be absolutely no illusions that the Taiwanese people will bow to pressure.”
+
+Her remarks came after Saturday’s speech by Chinese President Xi Jinping, who vowed that “the historical task of the complete reunification of the motherland must be fulfilled, and will definitely be fulfilled.” Xi also called Taiwanese “separatism” the “biggest obstacle to achieving the reunification of the motherland and the most serious hidden danger to national rejuvenation.”
+
+评论：支撑中国，反对英美干涉；美帝的三大错误，以色列，南韩，台湾，他在这些地方武装；星条旗下的小丑所做的一切都是错误的；谈到了黑鹰战机s-500和F22,F35；高超音速技术一直在进步；GPS定位设备会失效，所以留下机械定位设备；如果暴力收复，台湾有很多日本人，日本人不会不管，美国也不会不管，俄罗斯也不会不管，可能会导致WW3；**每件事情必须放在适当的背景下才有意义**
+
+观点：评论人怎么可能对武器装备这么了解啊；历史责任必须是当代人的使命。
+
+词汇：escalating 升级；war of words 口水战；beachheads 滩头阵地；drills演戏；combat jets 战斗飞机；missiles 导弹；illusions 错觉；假象；bow 弯腰，屈服；vowed 誓言、发誓；reunification 重新统一；fulfilled 实现，满足；definitely 肯定地，明确地；separatism 分离主义；
 
 
 
