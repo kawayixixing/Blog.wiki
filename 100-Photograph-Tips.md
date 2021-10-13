@@ -569,9 +569,32 @@ portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距
 
 一般你处于这种心思，你将永远不会再以同样的方式看世界。
 
-
-
 词汇：strategy 策略，计划；aspects 方面、方位；magnet 磁铁，有吸引力的人（或地方、事物）；cathedrals 教堂；revals 揭露，展示；inscriptions铭文，碑文；mosaics 马赛克，拼花图样；pattern 模式，图案；tiles 瓷砖，铺砖；wrought 锻造的，精细的；crucifixes 十字架，耶稣受难像；similarly 同样地，相似的；cleverly 巧妙；principle 原则；aspects 方面；frame of mind 想法，心思；
+
+## 23、[Using Fill Flash](https://digital-photography-school.com/using-fill-flash/)
+
+全自动模式很好用，为什么还要用其他模式呢？
+
+![wedding](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/fill%20flash-3.jpg?resize=300%2C200&ssl=1)
+
+我让他们给哦看一些照片，我快速看了一些，直到我看到这张。
+
+问题：窗户进来的光线太多了，以至于自动模式认为该场景的光线足够。
+窗户的曝光合理，但是相片的主题，新婚夫妇曝光不够，同样的，当天拍摄这对夫妇的其他照片也很糟糕。
+在使用快速快门的情况下，照片的拍摄主题光线并不够亮。
+
+解决办法：强制使用闪光灯拍摄，用于在没有自然光的地方进行补光。
+
+闪光灯除了帮助背光的对象增亮，闪光灯还能以更微妙的方式消除秒不特征，（眼睛、鼻子、帽子、下巴）下面的阴影。尤其是光线从上方照射下来时。但它也可能为拍摄对象的眼睛增加了特殊了火花。
+
+也可使用同样的方式，在拍自然和微距时候使用闪光灯。
+
+调整闪光灯强度，在1/2或1/3时收回闪光灯，在开始拍摄时，使用不同的曝光水平拍几张，然后看照片，找到最合适的曝光并接下来坚持使用。
+
+闪光灯曝光并不能做的太过，如果强加使用闪光灯曝光会过度曝光，准确使用闪光灯会让你的照片很棒。
+
+
+词汇：flick 快速翻阅，弹开；bride 新娘；groom 新郎；celebrant 神父；silhouettes 轮廓，影子；不；backlit 背光；subtle 微妙的，不易察觉的；eliminate 剔除，排除；sparkle 闪耀，活力；tailor 调整，订做；overdone 过于劳累，做的过度；
 
 
 
