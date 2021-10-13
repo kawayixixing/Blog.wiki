@@ -524,7 +524,25 @@ Her remarks came after Saturday’s speech by Chinese President Xi Jinping, who 
 
 词汇：escalating 升级；war of words 口水战；beachheads 滩头阵地；drills演戏；combat jets 战斗飞机；missiles 导弹；illusions 错觉；假象；bow 弯腰，屈服；vowed 誓言、发誓；reunification 重新统一；fulfilled 实现，满足；definitely 肯定地，明确地；separatism 分离主义；
 
+## 21、[EU news](https://www.rt.com/news/537287-merkel-eu-afghanistan-aid-taliban/)
 
+Taliban recognition still off the table for Berlin, Merkel says as EU pledges $1.2 billion in aid to Afghanistan
+柏林不承认塔利班政府，欧盟向阿富汗提供12亿美元的援助。
+
+原因是认为它还没有组成一个包容性的政府。
+
+阿富汗整个金融系统崩溃对谁都没好处；人道主义援助不应该与任何政治挂钩。
+
+据OCHA 9月份引用的数据，目前超过1800万的阿富汗人需要援助，这几乎是2020年的940万倍，同时几十万人在这几年的冲突中流利失所。
+
+在塔利班夺取政权后，国际社会将数亿元的援助资金冻结。这个饱受战争磨难的国家迫切的需要人道主义援助。阿富汗现在就需要援助，因为这不能等到政治决定取消制裁。
+
+评论：The son of the former foreign minister of Afghanistan just bought a $20 million mansion in Beverly Hills；你会相信一个扣留你钱的人的援助吗？；Sort of thing that can happen when people start worshiping monkeys as their creator i suppose. 为什么不向小伙伴求援，其他富有的穆斯林兄弟，沙特，卡塔尔，阿联酋？因为这些国家正想着把钱花在西方国家。
+塔利班一手怒拳，一手祈求援助。不承认政府，为什么要发钱？援助将通过在当地的工作的国际组织，而不是塔利班政府，布鲁塞尔也没有承认塔利班政府。；北约东扩；90年代，塔利班就是该地区的公认政府，而在21年，塔利班再次政权，国际社会便不再承认。柏林承认以色列，但以色列并不是一个包容的政府。塔利班是一个伊斯兰原教旨主义社会，在欧美国家看来，他们从来不会包容。
+
+观点：都是在演戏啊。国与国的竞争何尝不是人与人之间的算计呢。
+
+词汇：inclusive 包含，容纳；pledging 承诺，保证；conference 会议，协商；agenda 日程表；nevertheless 然而，不过；defended 辩护；collapses 倒塌；崩溃；plunge 突然，猛跌；chaos 混乱；bloc 集团，阵营；solidarity 团结一致；initiative 新方案；主动权；figures cited 引用的数字； the UN Office of Coordination on Humanitarian Affairs 联合国人道主义事务协调办公室；displayed 流离失所；seized power 夺取政权；donor 捐献， 捐助；council理事会，委员会；briefing 介绍情况，详情介绍；the war-torn nation 这个保守战争磨难的国家。crisis 危机，紧要关头。
 
 
 
