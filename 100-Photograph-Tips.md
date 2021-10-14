@@ -596,7 +596,17 @@ portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距
 
 词汇：flick 快速翻阅，弹开；bride 新娘；groom 新郎；celebrant 神父；silhouettes 轮廓，影子；不；backlit 背光；subtle 微妙的，不易察觉的；eliminate 剔除，排除；sparkle 闪耀，活力；tailor 调整，订做；overdone 过于劳累，做的过度；
 
+## 24、[How to Use Continuous Shooting Mode on a Digital Camera](https://digital-photography-school.com/how-to-use-continuos-shooting-mode-on-a-digital-camera/)
 
+![Girl](https://i2.wp.com/digital-photography-school.com/wp-content/images/continuous%20shooting.jpg?resize=612%2C230&ssl=1)
+
+设置相机的连拍模式
+
+以上的这组图是每秒2.5张。
+
+连拍模式对儿童、运动、动物、和肖像都很有用。尤其是肖像的连拍模式，因为我发现拍摄对象通常在第一张照片后开始放松下来，这时他们看起来最自然。使用连拍的好处时，即使你拍后面几张照片不如第一张好时，你也可以随便删除他们。
+
+词汇：activates 激活；illustrates 举例说明，给..插图；portrait 肖像，描绘；
 
 
 
