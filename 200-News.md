@@ -499,7 +499,7 @@ reckons 估算，认为；disobeyed 违反，不服从；irrespective 不顾，�
 
 观点：制药公司靠疫情牟利，可恶。印度，南非这里的仿制药很强的，但是产药能力却一般。只有联合众人一起才能对抗疫情啊，牟利的公司，是人类共同的敌人。不知道这个TRIPS有没有China。
 
-## 20、[China news](https://www.rt.com/news/537190-china-landing-drills-taiwan/)
+## 21、[China news](https://www.rt.com/news/537190-china-landing-drills-taiwan/)
 
 Chinese army practices beach landing amid mounting tensions with Taiwan
 中国军队在台湾日益紧张的局势下练习海滩登陆。
@@ -524,7 +524,7 @@ Her remarks came after Saturday’s speech by Chinese President Xi Jinping, who 
 
 词汇：escalating 升级；war of words 口水战；beachheads 滩头阵地；drills演戏；combat jets 战斗飞机；missiles 导弹；illusions 错觉；假象；bow 弯腰，屈服；vowed 誓言、发誓；reunification 重新统一；fulfilled 实现，满足；definitely 肯定地，明确地；separatism 分离主义；
 
-## 21、[EU news](https://www.rt.com/news/537287-merkel-eu-afghanistan-aid-taliban/)
+## 22、[EU news](https://www.rt.com/news/537287-merkel-eu-afghanistan-aid-taliban/)
 
 Taliban recognition still off the table for Berlin, Merkel says as EU pledges $1.2 billion in aid to Afghanistan
 柏林不承认塔利班政府，欧盟向阿富汗提供12亿美元的援助。
@@ -543,6 +543,20 @@ Taliban recognition still off the table for Berlin, Merkel says as EU pledges $1
 观点：都是在演戏啊。国与国的竞争何尝不是人与人之间的算计呢。
 
 词汇：inclusive 包含，容纳；pledging 承诺，保证；conference 会议，协商；agenda 日程表；nevertheless 然而，不过；defended 辩护；collapses 倒塌；崩溃；plunge 突然，猛跌；chaos 混乱；bloc 集团，阵营；solidarity 团结一致；initiative 新方案；主动权；figures cited 引用的数字； the UN Office of Coordination on Humanitarian Affairs 联合国人道主义事务协调办公室；displayed 流离失所；seized power 夺取政权；donor 捐献， 捐助；council理事会，委员会；briefing 介绍情况，详情介绍；the war-torn nation 这个保守战争磨难的国家。crisis 危机，紧要关头。
+
+## 23、[Norway news](https://www.rt.com/news/537397-norway-bow-and-arrow-attack-kongsberg/)
+
+Bow and arrow attack kills 5, injures 2 people in Norway, terrorism not ruled out (PHOTOS)
+挪威遭遇弓箭袭击，造成5人死亡，2人受伤，不排斥恐怖主义。
+
+其中一人是便衣警察，袭击者已经被拘留，其身份还未公布；怀疑有其他人。
+警方在该遭遇袭击的地区部署挪威精英警察和军队。
+
+评论：
+
+观点：用弓箭杀人，杀人与无形之中，但伤到了一名便衣警察，5人死亡，唉。嫌疑人和凶器被拘留，警方部署精英部队协助调查。
+
+词汇：evacuated 疏散；broadcaster 广播公司；plainclothes police 便衣警察；lone 单身的，独自的；custody 监护，拘留；identity 身份；suspicion 怀疑，嫌疑；cordon off 警戒区域；bow 弓；arrow 箭；investigators 研究者，调查者；ruling out 排除；press conference 记者招待会；sole suspect 唯一嫌疑人；crime scene 犯罪现场；forensic 司法的，法院的；regional 地区的，区域的；vicinity 周围区域，附近地区；helicopters 直升机；bomb squads 防爆部队；the Emergency Response Troop 应急部队；
 
 
 
