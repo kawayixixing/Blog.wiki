@@ -608,7 +608,7 @@ portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距
 
 词汇：activates 激活；illustrates 举例说明，给..插图；portrait 肖像，描绘；
 
-## 25[Shutter Release Technique](https://digital-photography-school.com/shutter-release/)
+## 25、[Shutter Release Technique](https://digital-photography-school.com/shutter-release/)
 
 ![finger](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/shutter.png?resize=175%2C271&ssl=1)
 
