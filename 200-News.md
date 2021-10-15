@@ -558,7 +558,20 @@ Bow and arrow attack kills 5, injures 2 people in Norway, terrorism not ruled ou
 
 词汇：evacuated 疏散；broadcaster 广播公司；plainclothes police 便衣警察；lone 单身的，独自的；custody 监护，拘留；identity 身份；suspicion 怀疑，嫌疑；cordon off 警戒区域；bow 弓；arrow 箭；investigators 研究者，调查者；ruling out 排除；press conference 记者招待会；sole suspect 唯一嫌疑人；crime scene 犯罪现场；forensic 司法的，法院的；regional 地区的，区域的；vicinity 周围区域，附近地区；helicopters 直升机；bomb squads 防爆部队；the Emergency Response Troop 应急部队；
 
+## 24、[WHO news](https://www.rt.com/news/537482-china-who-political-manipulation-probe-covid/)
 
+China will oppose ANY ‘political manipulation’ in new WHO probe into origins of Covid-19 – Foreign Ministry
+
+中国反对病毒起源的任何政治操作，世卫组织强调了调查的重要性，说，这是最佳的机会也可能是最后的机会，去了解新冠病毒的起源。世卫组织表示需要三组以上的研究所，共同参与，并且仍然需要在中国土地上进行任务，且需要北京合作；
+
+The WHO had initially concluded in its reports in March that the theory Covid-19 had leaked out of a lab in Wuhan was “extremely unlikely,” and it had instead probably spread from bats to humans. A few months later, however, the organization’s Secretary General Tedros Adhanom Ghebreyesus acknowledged that “lab accidents happen” and that there had been a “premature push” to rule out this origin.
+最初，世卫组织在3月份的报告称，Covid-19从武汉实验室泄露的及不可能，而是可能从蝙蝠传播到人类的，但几个月后，该组织的秘书长承认，实验室发生事故，过早的排除了这一结论。
+
+评论：
+
+观点：全球溯源，希望不要参加任何政治目的，而是为了全人类的未来进行合理的调查。
+
+词汇：manipulation 操纵，伪造；probe 调查，探查；stance 观点，态度；determine 决定，确定；inquiry 探究，调查；adhere 附着，遵守；perspective 视角，观点；perform 演出，执行，履行；manner 态度，举止；anti-epidemic 卫生防疫；unveiled 公开，裸露的；proposed 提议，建议的；initially 最初；
 
 
 
