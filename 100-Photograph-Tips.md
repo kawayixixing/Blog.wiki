@@ -608,7 +608,17 @@ portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距
 
 词汇：activates 激活；illustrates 举例说明，给..插图；portrait 肖像，描绘；
 
+## 25[Shutter Release Technique](https://digital-photography-school.com/shutter-release/)
 
+![finger](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/shutter.png?resize=175%2C271&ssl=1)
+
+使用连拍模式时，不能很好的控制拍照的数量，这需要大量的练习，来掌握次数。慢慢的调整按压快门的力量，而不是猛压。
+
+和使用枪一样，慢慢给扳机施压，拉向自己的胳膊，让枪稳定，而不是猛按扳机。
+
+使用这种技巧可以帮助你更好的掌握连拍模式，并且也可让相机保持稳定减少晃动；不要用指尖，用指面；
+
+词汇：heap 大量的；adage 格言；practice makes perfect 孰能生巧；trigger 扳机，引起，激发；squeeze 紧握，施压；shake 摇动，握手；震动；the very tip of your finger 你的指尖；the flat part of finger 指面；
 
 
 
