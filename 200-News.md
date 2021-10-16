@@ -573,7 +573,28 @@ The WHO had initially concluded in its reports in March that the theory Covid-19
 
 词汇：manipulation 操纵，伪造；probe 调查，探查；stance 观点，态度；determine 决定，确定；inquiry 探究，调查；adhere 附着，遵守；perspective 视角，观点；perform 演出，执行，履行；manner 态度，举止；anti-epidemic 卫生防疫；unveiled 公开，裸露的；proposed 提议，建议的；initially 最初；
 
+## 25、[Germany news](https://www.rt.com/news/537644-hesse-bans-unvaxxed-supermarkets/)
 
+German state allows ALL businesses to ban unvaxxed customers – even for groceries & other essentials
+德国政府让所有企业禁止未接种疫苗的顾客购买食杂品和其他必需品。
+
+黑森超市拒绝未接种疫苗者购买食品和其他必需品。在新政策下，商店可以决定是否实施所谓的2G政策，这意味着只允许德国接种疫苗和康复的人，或更宽松的3G政策，包括病毒检测呈阴性的人。
+
+希望这项新规不去广泛的使用，而是有选择地使用。
+
+最有效地保护还是接种疫苗，没有官僚主义，可自由获得，且不复杂。对反对2G政策的企业，应该保持带口罩和保持社交距离。对于贯彻2G政策的企业，应该允许取消带口罩和停止社交距离。
+
+除了2G政策外，仍未接种的医院工作人员必须每两周进行一次核酸测试，学生上课仍然需要带口罩。
+
+尽管意大利和法国等其他欧洲国家，实施了严格的疫苗接种，禁止未接种的人工作和咖啡馆吃饭，但大多数领导人并没有要求强制接种疫苗。
+
+然而，对疫苗通行证的担忧让数十万人走上街头抗议。尽管没过关开始重新开放只允许接种疫苗的旅行。
+
+评论：
+
+观点：不同国与不同民，对同一件事情采取不同政策方针，求同存异。
+
+词汇：wrestle 摔跤，斗争；protests 抗议，反对；mandate 命令，授权；implement 贯彻，执行；geimpft 接种过的；genesen 恢复的；respectively 分别地，依次地；encompassing 包含的，环绕的；lax 不严格的，放送的；somewhat 稍微，有点；baffling 令人困惑的，令人丧气的；assuming 假设，承担，采取；selectively 有选择地；forgo 放弃，停止；tradeoff 权衡，折中；burdensome 繁重的，恼人的；brothels 妓院；mandating jabs 强制接种疫苗；concerns 涉及，与...相关；
 
 
 
