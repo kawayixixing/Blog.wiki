@@ -620,6 +620,33 @@ portraits 肖像 ；50mm - 135mm是很好的范围。选择一个较长的焦距
 
 词汇：heap 大量的；adage 格言；practice makes perfect 孰能生巧；trigger 扳机，引起，激发；squeeze 紧握，施压；shake 摇动，握手；震动；the very tip of your finger 你的指尖；the flat part of finger 指面；
 
+## 26、[Working the Lines in your photography](https://digital-photography-school.com/working-the-lines-in-your-photography/)
+
+拍照片构图时，一个重要的参考元素便是让用户寻找线条。
+
+![Train_station](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/lines-in-photography-1001.jpg?w=1500&ssl=1)
+
+照片中的线条是一个强有力的元素，通过一点点练习，能够增加照片的动态影响于此同时也可以影响看照片人的情绪。
+
+学着如何使用线条不是偶然的，而是通过不断练习而来的。
+
+一个很好的方法便是，回看以前拍摄的照片，找其中有关线条的看起来好与不好的照片。
+
+下次外出拍照时候，在构图前，考虑一下如何加入线条元素而不是避免他。
+
+也问问自己，这些线条是否构成了有趣的图案，你可能会强调，为这些照片增加更多的有趣的点。
+
+Read the rest of this series so far at:
+
+- [Using Horizontal Lines in Photography](https://digital-photography-school.com/using-horizontal-lines-in-photography/)
+
+- [Using Vertical Lines in Photography](https://digital-photography-school.com/using-vertical-lines-in-photography/)
+
+- [Using Diagonal Lines in Photography](https://digital-photography-school.com/using-diagonal-lines-in-photography/)
+
+- [Using Converging Lines in Photography](https://digital-photography-school.com/converging-lines/)
+
+词汇：composition 作品，作曲；elements 要素，元素；dynamic 充满活力，动态的；in terms of mood 在情绪方面；diagonal 倾斜；converging 聚焦；
 
 
 
