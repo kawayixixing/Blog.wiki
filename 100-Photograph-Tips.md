@@ -648,6 +648,50 @@ Read the rest of this series so far at:
 
 词汇：composition 作品，作曲；elements 要素，元素；dynamic 充满活力，动态的；in terms of mood 在情绪方面；diagonal 倾斜；converging 聚焦；
 
+## 27、[Using Diagonal Lines in Photography](https://digital-photography-school.com/using-diagonal-lines-in-photography/)
+
+在摄影中使用斜线
+
+![zebra crossing](https://www.flickr.com/photos/aisforangie/111875558/)
+
+对角线可以很好的吸引观众的眼睛。当他们与其他线相交时，会创造出有趣的点，并通过暗示透视来赋予图像深度。
+
+[shadows and rails by David Pavlovic Dobrojevic on 500px](https://500px.com/photo/65831519/shadows-and-rails-by-david-pavlovic-dobrojevic)
+
+它们还可以为图像添加动作感，动态外观和感觉。
+
+![Girl](https://i0.wp.com/ppcdn.500px.org/77980079/563a3a228c0ede47276f1979b231b7ac75fa0fad/4.jpg?ssl=1)
+
+[Dada by Martin Zvonár on 500px](https://500px.com/photo/77980079/dada-by-martin-zvon%C3%A1r)
+
+考虑如何使用对角线将视角引导到主要的主题和兴趣点。
+
+![stairs](https://i2.wp.com/ppcdn.500px.org/90922299/3b9838256b9df7492ea3845ee2c56dee51b37031/4.jpg?ssl=1)
+
+[Downstairs by Carlo Cafferini on 500px](https://500px.com/photo/90922299/downstairs-by-carlo-cafferini)
+
+人们看这张照片自然会是从左往右，所以对角线从左下角往右上角是很自然的。
+
+![shadow](https://i0.wp.com/ppcdn.500px.org/35390452/e6903e296f537e8b168a9100052ac39987a4fd63/4.jpg?ssl=1)
+
+[Lonely Path by José António Fernandes Almeida on 500px](https://500px.com/photo/35390452/lonely-path-by-jos%C3%A9-ant%C3%B3nio-fernandes-almeida)
+
+不要刻意使用粗线条从一个角到另一个角，将图像分割成两半，而是寻找形状之间的组合，曲线等，这会很自然。与其对角，不如让他们偏离中心，从一边到另一边。
+
+![Tree](https://www.flickr.com/photos/feuilllu/4920772/)
+
+记住，大量的对角线指向不同的方向，并互相交叉，可以为图片添加动作感，但添加太多对角线可能会使它混乱。
+
+[Vertical – 114/365 by David Candlish on 500px](https://500px.com/photo/32051313/vertical-114-365-by-david-candlish)
+
+就像水平线和垂直线一样，在图像中重复使用对角线可以创造出非常有效的图案，这会成为照片的主题。
+
+犁过的天地和山丘上的山脊是一个很好的例子，尽管这些更多的是收敛线。
+
+[Lonely by John Purchase on 500px](https://500px.com/photo/72608795/lonely-by-john-purchase)
+
+
+
 
 
 
