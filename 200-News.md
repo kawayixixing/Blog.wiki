@@ -596,6 +596,30 @@ German state allows ALL businesses to ban unvaxxed customers – even for grocer
 
 词汇：wrestle 摔跤，斗争；protests 抗议，反对；mandate 命令，授权；implement 贯彻，执行；geimpft 接种过的；genesen 恢复的；respectively 分别地，依次地；encompassing 包含的，环绕的；lax 不严格的，放送的；somewhat 稍微，有点；baffling 令人困惑的，令人丧气的；assuming 假设，承担，采取；selectively 有选择地；forgo 放弃，停止；tradeoff 权衡，折中；burdensome 繁重的，恼人的；brothels 妓院；mandating jabs 强制接种疫苗；concerns 涉及，与...相关；
 
+## 26、[NASA news](https://www.rt.com/news/537682-asteroids-lucy-mission-launch/)
+
+NASA’s Lucy mission blasted into outer solar system to study Trojan asteroids & planetary evolution (VIDEO)
+美国NASA为研究特洛伊小行星及其演化，发射了Lucy
+
+露西号与第一具人类骨骼名称相同。
+与美国联合发射联盟的阿特拉斯5号火箭连接，在发射大约1小时后，与第二级火箭分离。
+
+为了给子系统和多摄像头供电，来捕获目标，露西成功展开巨大的太阳能阵列，每个阵列与24英尺宽（7.3米）。
+
+它的飞行速度约为67000英/小时，（108000公里/小时），但要到2025年4月才能抵达它的第一颗目标小行星。在为期12年的任务中，露西将飞越8个被认为是行星形成化石的小行星，并进行调查。
+
+需要等待几年才能到达第一个特洛伊小行星，这个等待有巨大的科学价值。它们就像天空中的钻石。
+
+特洛伊小行星可能是太阳系中最古老的天体之一，他们围绕太阳运行的轨道同木星。这些太空岩石就像太阳系诞生的时空胶囊，人们希望它们可提供太阳系早期和发展的知识。其上面有数十亿面前形成这颗行星的原材料。
+
+露西将深刻地改变我们对太阳系进化的理解。
+
+评论：
+
+观点：人类第一具骨骼叫露西，太阳系的演化，通过采集小行星的化石样本，进行分析。2025年才到特洛伊小行星。
+
+词汇：Jupiter 木星；skeleton 骨骼；ancestor 祖先；spacecraft 航天器；initially 开始，最初；blastoff 升空，发射；subsystems 子系统；targets 目标，投放范围；unfurl 展开，公开；massive 大块的，结实的；asteroid 小行星；roughly 粗略的，大约；investigate 调查，侦察；fossils 化石；immense 极大的，巨大的；principal investigator 首席研究员；orbit 轨道，势力范围；Saturn 土星；Uranus 天王星；Neptune 海王星；profoundly 深刻地，深深地；
+
 
 
 
