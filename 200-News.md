@@ -620,6 +620,25 @@ NASA’s Lucy mission blasted into outer solar system to study Trojan asteroids 
 
 词汇：Jupiter 木星；skeleton 骨骼；ancestor 祖先；spacecraft 航天器；initially 开始，最初；blastoff 升空，发射；subsystems 子系统；targets 目标，投放范围；unfurl 展开，公开；massive 大块的，结实的；asteroid 小行星；roughly 粗略的，大约；investigate 调查，侦察；fossils 化石；immense 极大的，巨大的；principal investigator 首席研究员；orbit 轨道，势力范围；Saturn 土星；Uranus 天王星；Neptune 海王星；profoundly 深刻地，深深地；
 
+## 27、[China news](https://www.rt.com/news/537732-china-hypersonic-missile-glider/)
 
+
+‘Blow to US strategic superiority’? Chinese media fuels suspense over ‘hypersonic missile that circled globe to hit target’
+
+中国试射高超音速导弹。
+
+早在8月份中国军方就进行了试射，报道引用5条匿名资源。这次报道着重强调，这次试射，通过滑翔器部署到近地轨道，发射，绕地球，最后击中目标，尽管偏离了24英里。但这也给美国情报机构带来了surprise。
+
+美官员表示，中国在高超音速武器方面取得的惊人进展，且先进度，让人惊讶。
+
+如果英国《金融时报》的报道可信，那就意味着，中国的核威慑体系体系有了一个重要成员，对美是一种战略性打击。中国正在缩小与美国在军事上一些关键的差距。中国不需要与美国进行军备竞赛，它有能力以自己的速度发展军事力量，削弱美国对中国的军事威胁。
+
+近年来，美一直担心北京和俄罗斯制造的高超音速导弹对美国的利益构成威胁。莫斯科于2018年推出一系列先进武器后，华盛顿努力开发高超音速技术。俄罗斯是世界上第一个将高超音速滑翔飞行器投入使用的国家。
+
+评论：
+
+观点：美国有监控全球导弹发射的能力。祖国日益强大，我等倍感自豪。高超音速武器：0.75马赫以下-跨音速，0.75-1.20马赫超音速，1.20-5.00高超音速，民用喷气飞机通常在0.78到0.9马赫。
+
+词汇：blow 刮，吹，炸毁；strategic 战略上的，策略上的；superiority 优势，优越；fuels 燃料，供给燃料；suspense 焦虑，悬念；hypersonic 极超音速；missile 导弹，飞弹；circled 包围，环绕；mentality 心态，思维方式；spies 间谍，密探；bombshell 炸弹，突发事件；citing 引用，引证；allegedly 据说，据称；glide 滑行，滑翔；emphasized 强调，着重；purportedly 据称；demonstrated 已证明，证实；astounding 令人震惊的，令人惊骇的；scoop 勺子，独家新闻；speculation 推测，投机；pundits 权威；intention 目的，意图；arms race 军备竞赛；deterrence 威慑，妨碍物；interests 利益；
 
 
