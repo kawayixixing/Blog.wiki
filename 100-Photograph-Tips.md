@@ -690,7 +690,22 @@ Read the rest of this series so far at:
 
 [Lonely by John Purchase on 500px](https://500px.com/photo/72608795/lonely-by-john-purchase)
 
+## 28、[Using Vertical Lines in Photography](https://digital-photography-school.com/using-vertical-lines-in-photography/)
+![Building](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2021/04/vertical-lines-photography-5.jpg?w=1001&ssl=1)
 
+垂直线能够传达出各种不同情绪，能量和力量（比如摩天大楼）还有生长（比如树木）。
+
+水平方向可以参考水平线，垂直线可以通过换拿相机的方式来更有效的拉伸垂直的主题，可以着重强调高度。
+
+另一种方式是打破常规，在水平方向上拍摄垂直的主题，这会让你的图像无法包含它，如果垂直主题非常强烈，这非常有效。
+
+再次强调，保持垂直线尽可能与图像侧面保持一致，这很重要。如果你是向上拍摄的，这会不大行，因为图像会逐渐向顶部倾斜，但最好试图让它的中心尽可能直。
+
+当你拍的照片有强烈的垂直时，记住三分法。在照片中寻找一条直线，有效地将你的图像切成两半。这会增加影响，会让你的图像看起来分割。
+
+注重图像中重复出现的垂直线条，因为他们可以产生很大的影响，特别是当他们与其他不同形状和不同方向的线条形成对比时。
+
+词汇：skyscrapers 摩天大楼；emphasize 强调，着重；segmented 分段的，分割；dramatic 巨大的，急剧的；
 
 
 
