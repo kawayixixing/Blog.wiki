@@ -707,7 +707,42 @@ Read the rest of this series so far at:
 
 词汇：skyscrapers 摩天大楼；emphasize 强调，着重；segmented 分段的，分割；dramatic 巨大的，急剧的；
 
+## 29、[Using Horizontal Lines in Photography (for Stunning Compositions)](https://digital-photography-school.com/using-horizontal-lines-in-photography/)
 
+在照片中使用水平线
+
+![Horizontal](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/horizontal-lines-photography-1.jpg?w=1500&ssl=1)
+
+图像中的水平线传达了稳定与静止的信息。地平线，倒下的树木，海洋，睡觉的人，所有这些东西要么是永恒要么是永久，要么是静止。
+
+地平线是照片中最常见的水平线，通常是照片中的一个分界点。
+
+![Ocean](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/horizontal-lines-photography-3.jpg?w=1500&ssl=1)
+
+如果你想要强调地平线的平静稳定，最好是水平取景；
+
+或者，如果你想再次强调水平线，那就垂直取景。
+
+![Ocean2](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/horizontal-lines-photography-2.jpg?w=1000&ssl=1)
+
+记住，不间断的水平线会让照片显的静止或沉闷。最好是在拍摄中使用其他形状来打破，并赋予一个兴趣点，比如山脉，树木，建筑等。
+
+视野通常不应该放在相框的中间，这会给图像留下构图上的不稳定。一个更好的技巧是，把水平线放在图像的上三分之一或下三分之一。
+
+![Ocean3](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/horizontal-lines-photography-4-1.jpg?w=1500&ssl=1)
+
+水平线的层次可以在图像中创造节奏和模式，从而成为图像本身的焦点。
+
+将水平线与物体分开或与垂直线相交也能创造出趣味性。
+
+![Ocen4](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/horizontal-lines-photography-5.jpg?w=1500&ssl=1)
+
+努力保持水平线水平，并与图相框边缘成正方形。没有什么比观看偏离中心的图片更令人沮丧的了。
+
+![Wall](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/2021/03/horizontal-lines-photography-6.jpg?w=1500&ssl=1)
+
+词汇：conveys 传达，运输；stability 稳定，坚定；rest 静止，停顿；permanency 永久，耐久性；timelessness 永恒；anchor 固定，锚；accentuate 强调，传达；alternatively 要不，或者；reemphasize 再度强调，重新强调；vertical 垂直的，直立的；unbroken 为破损的，完整的；
+dull 枯燥无味的，迟钝的；strategy 策略，对策；landscape 风景；unsettled 不稳定地，为处理的；compositionally 构图；rhythm 节奏，规则变化；patterns 模式；
 
 
 
