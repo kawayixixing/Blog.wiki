@@ -641,4 +641,22 @@ NASA’s Lucy mission blasted into outer solar system to study Trojan asteroids 
 
 词汇：blow 刮，吹，炸毁；strategic 战略上的，策略上的；superiority 优势，优越；fuels 燃料，供给燃料；suspense 焦虑，悬念；hypersonic 极超音速；missile 导弹，飞弹；circled 包围，环绕；mentality 心态，思维方式；spies 间谍，密探；bombshell 炸弹，突发事件；citing 引用，引证；allegedly 据说，据称；glide 滑行，滑翔；emphasized 强调，着重；purportedly 据称；demonstrated 已证明，证实；astounding 令人震惊的，令人惊骇的；scoop 勺子，独家新闻；speculation 推测，投机；pundits 权威；intention 目的，意图；arms race 军备竞赛；deterrence 威慑，妨碍物；interests 利益；
 
+## 28、[Italy news](https://www.rt.com/news/537790-trieste-italy-port-covid-pass-protest/)
 
+Italian riot police fire tear gas, water cannon at anti-Covid health pass protesters blocking Trieste port (VIDEOS)
+
+意大利防爆警察，在雅斯特港口部署催泪瓦斯和高压水枪，来驱散静坐抗议“绿色通行证”健康文件的反对者。
+
+意大利政府在9月颁布了一项法律，要求所有工人出示绿色通行证，该证证明他们的疫苗状态，阴性测试结果，或治疗恢复情况。这是最严厉的规定。
+
+四天后，游行在港口开始，警察在使用催泪瓦斯和高压水枪前，依法要求抗议者离开。聚集的抗议者合念，为了自由，我们不会放弃。
+
+自周五以来，静坐抗议一直持续。该港口有40%的工人没有接种疫苗，该市的一部分人反对疫苗计划。
+
+地方长官担心，警方的介入会导致港口的正常运营，该港口是意大利的一个重要的航运枢纽，另一个港口也发生类似的抗议活动，这可能导致意大利更严重的问题。
+
+评论：加拿大未接种疫苗的不能乘坐公共交通。加拿大更糟糕。有人抨击网购，亚马逊？？？？有人唱意大利国歌，来表示抗议之情。有人建议打疫苗。
+
+观点：········
+
+词汇：cannon 加农炮；protesters 反对者，拒绝者；riot 暴乱，骚乱；disperse 分散；demonstration 演示，游行；kick off 拉开帷幕；chanting 念咒，踏歌行；liberty 自由；estimate 估计；segment 部分；intervention 干预，介入；disruption 绕乱，中断；potentially 可能地，潜在地；
