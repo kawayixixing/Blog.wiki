@@ -744,6 +744,18 @@ Read the rest of this series so far at:
 词汇：conveys 传达，运输；stability 稳定，坚定；rest 静止，停顿；permanency 永久，耐久性；timelessness 永恒；anchor 固定，锚；accentuate 强调，传达；alternatively 要不，或者；reemphasize 再度强调，重新强调；vertical 垂直的，直立的；unbroken 为破损的，完整的；
 dull 枯燥无味的，迟钝的；strategy 策略，对策；landscape 风景；unsettled 不稳定地，为处理的；compositionally 构图；rhythm 节奏，规则变化；patterns 模式；
 
+## 30 、[Preparing for a Baby Photographically](https://digital-photography-school.com/preparing-for-a-baby-photographically/)
+
+博主有孩子了，想7X24小时给孩子拍照。
+
+给孩子准备了很多很多小玩意；
+
+![Stuff](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/baby-preparation-1.jpg?resize=635%2C434&ssl=1)
+
+这些照片使用数码相机，加Canon EF 100mm f/2.8 Macron USM Lens 和 Canon 430EX Speedlite Flash 拍摄。
+
+词汇：housemate 室友；24/7 hours 7x24小时；preparation 准备；Melbourne 墨尔本；
+
 
 
 
