@@ -660,3 +660,35 @@ Italian riot police fire tear gas, water cannon at anti-Covid health pass protes
 观点：········
 
 词汇：cannon 加农炮；protesters 反对者，拒绝者；riot 暴乱，骚乱；disperse 分散；demonstration 演示，游行；kick off 拉开帷幕；chanting 念咒，踏歌行；liberty 自由；estimate 估计；segment 部分；intervention 干预，介入；disruption 绕乱，中断；potentially 可能地，潜在地；
+
+## 29、[NATO news](https://www.rt.com/news/537863-poland-eu-sovereignty-polexit/)
+
+Sacrificing sovereignty is ‘the opposite’ of why Poland joined EU, but don’t expect ‘Polexit’ from it, veteran observer tells RT
+
+牺牲主权与为何加入欧盟是相悖的，但不要期望 Polexit 脱离它
+
+波兰加入欧盟是为了保护自主权，但它对欧盟的看法与最初的成员有冲突，尽管存在法律争议，但华沙退出欧盟的可能性不大。
+
+争论围绕最高法院国家法律的惩戒，这对欧盟来说，是非常困难的去解决。
+
+波兰并不是唯一一个加入欧盟的动机与原成员完全不同的国家，此类冲突会再次出现。
+
+波兰和其他一些在冷战后加入欧盟的国家，在加入时，有着完全不同的想法，为了寻求，保护安全、独立、民族身份而加入。
+
+通过牺牲一定的主权给欧盟，但这与波兰等国家加入欧盟的想法相悖。
+
+波兰不大可能离开欧盟，尽管其夸夸其谈。
+
+布鲁塞尔的问题想对于波兰的问题来说，对欧盟更严重。
+
+波兰一再坚持其备受争议的司法改革，并无视欧盟的削减资金和其他限制，但周二，波兰最终还是屈服。
+
+欧盟和北约的扩展对于俄罗斯来说是一种威胁。但对于西方国家来说扩展是好事。
+
+这和其他问题一样可能会导致真正地利益冲突，如果不真诚的讨论这些问题，莫斯科和西方之间很难达成新的理解。
+
+评论：波兰在二战中两线作战。波兰可以说是俄罗斯的唇，拿破仑和希特勒都是利用它来入侵俄罗斯的。但对于波兰来说，与俄罗斯打交道不容易。波兰的人口逐渐改变，逐渐转向俄罗斯统治，很难在欧盟下生存。文章反应了政客们的立场，但没有反应人民的立场。波兰过于依赖西方的就业机会。我在一个欧盟国家，感觉在坐牢。波兰位于德国与俄罗斯之间。波兰与欧洲有市场交易，如果不加入欧盟，会收取关税。波兰加入欧盟是为了保护俄罗斯？法院法官不能由政党任命，如果他们需要服从议会，那就是英国和美国的模式。朝鲜是一个主权国家，但不是一个民主国家。欧盟希望个别国家是真正的民主国家而不是主权国家。波兰每年都会受到欧盟的很大援助。欧盟还不能踢出波兰。欧盟看重的是波兰廉价的劳动力和长期的供应商。欧盟商品的巨大销售市场以及西方资本扼杀了波兰的工业。欧盟不希望有工业竞争。他们收购了许多波兰的公司并关闭了他们。
+
+词汇：欧盟这么差劲吗？民主国家和主权国家有区别。所有的欧盟成员必须是民主国家。**If you want to know what water is，don't ask a fish。欲知水，莫问鱼。** 欧盟给加入的国家提供资金支持，类似我们的金砖国家？
+
+词汇：Sacrificing 牺牲，祭祀；sovereignty 主权，独立自主；veteran 老兵，经验丰富的；bloc 集团，阵营；clashes 冲突；columnist 专栏作家；Warsaw 华沙（波兰首都）；correspondent 记者，通讯者；a foreign affairs columnist 外交事务专栏作家；revolving 旋转；disciplinary 有关纪律的，惩戒性的；chamber 房间，会议厅；洞穴；moreover 而且，此外；motives 动机，目的；conflicts 冲突，矛盾；fundamentally 根本地，基础地；flashpoint 一触即发，即将爆发；Brussels 布鲁塞尔（比利时首都）；bold 冒失的，明显的，黑体；rhetoric 花言巧语，浮夸之词；controversial 有争议的，引起争论的；judiciary 司法部，审判员；brushing off 脱离；implement 执行，贯彻；restrictions 限制，限制条件；ultimately 最终，最后；tensions 张力，紧张；obstacles 障碍，阻碍；genuine 真正的，非伪造的；NATO 北约；entities 实体，存在；indeed 确实，的确；
