@@ -692,3 +692,25 @@ Sacrificing sovereignty is ‘the opposite’ of why Poland joined EU, but don�
 词汇：欧盟这么差劲吗？民主国家和主权国家有区别。所有的欧盟成员必须是民主国家。**If you want to know what water is，don't ask a fish。欲知水，莫问鱼。** 欧盟给加入的国家提供资金支持，类似我们的金砖国家？
 
 词汇：Sacrificing 牺牲，祭祀；sovereignty 主权，独立自主；veteran 老兵，经验丰富的；bloc 集团，阵营；clashes 冲突；columnist 专栏作家；Warsaw 华沙（波兰首都）；correspondent 记者，通讯者；a foreign affairs columnist 外交事务专栏作家；revolving 旋转；disciplinary 有关纪律的，惩戒性的；chamber 房间，会议厅；洞穴；moreover 而且，此外；motives 动机，目的；conflicts 冲突，矛盾；fundamentally 根本地，基础地；flashpoint 一触即发，即将爆发；Brussels 布鲁塞尔（比利时首都）；bold 冒失的，明显的，黑体；rhetoric 花言巧语，浮夸之词；controversial 有争议的，引起争论的；judiciary 司法部，审判员；brushing off 脱离；implement 执行，贯彻；restrictions 限制，限制条件；ultimately 最终，最后；tensions 张力，紧张；obstacles 障碍，阻碍；genuine 真正的，非伪造的；NATO 北约；entities 实体，存在；indeed 确实，的确；
+
+## 30、[Syria news](https://www.rt.com/news/538013-drone-attack-al-tanf-base-syria/)
+
+‘Suicide drone attack’ targets US military base Al-Tanf in Syria’s Homs – reports
+无人机自杀式袭击，对美军基地，在叙利亚霍姆斯
+
+位于叙利亚南部的霍姆斯省的美军基地遭到导弹和无人机的攻击。暂无人员伤亡。美军司令指责，其背后是伊朗支持的民兵组织。
+
+初步怀疑是伊朗民兵组织，具体细节还在调查。
+
+其他报道称，多架无人机从伊拉克和叙利亚边境方向袭击了该基地。也有传言称，战机袭击了沙漠周围的目标，但这些似乎是美军为了报复编造的故事。
+
+该基地成立于2016年，用来训练反政府武装来对抗大马士革政府。大约200名美军部署在那里，以支持激进组织革命军。
+
+叙利亚指责美军在其领取驻扎部队是非法且是侵略行为。
+
+评论：美军的复仇者防空系统难道不能探测无人机？美军一次次在伊拉克，叙利亚进攻，但很少有伤亡；美军也会水土不服，哈哈哈。自杀式无人机是什么玩意，哈哈哈，人在机上？
+
+观点：美军在各国的军事基地在未征得其国家认可的前提下进行的任何军事行动都是违反国际法的。可能应该美军厉害，所以可以践踏法律？国与国的战争何尝不是人与人之间的斗争呢？美军在外的风评很差啊。
+
+词汇：suicide 自杀者，自杀；drone 无人机，混日子，嗡嗡声；casualties 伤亡人员，受害者；Arabia 阿拉伯半岛；missile strikes 导弹袭击；assessments 评估，评价；Initial 初步，最初；investigation 调查，审查；warplane 军用飞机；striking 惊人的，碰撞；retaliation 报复，反击；coalition 联合政府，联盟；impending 即将发生的，迫近；prompting 刺激，劝说；evacuation 疏散，撤离；refugee 难民；borders 比邻，边界；Jordan 约旦；condemned 已被定罪，被责难的；presence 出席在场，驻扎部队；aggression 侵略，侵犯；
+
