@@ -799,14 +799,16 @@ manipulate 操纵，摆布，正骨；Field blur 场景模糊；clutter 杂乱�
 
 方法如下：
 
-- 修剪构图错误。有时候拍摄的照片离边缘太近，或照片感觉别切掉了一半。修剪照片时给主题留有一定的空间。
+**修剪构图错误**
+
+有时候拍摄的照片离边缘太近，或照片感觉别切掉了一半。修剪照片时给主题留有一定的空间。
 
 如下图，是一个糟糕的构图，大的灰色的地板并不需要，通过裁剪，摆脱地板。
 
 ![Chair](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2218_2.jpg?resize=225%2C300&ssl=1)
 ![Chair2](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2218.jpg?resize=225%2C225&ssl=1)
 
-- 找到平衡
+**找到平衡**
 
 通过修剪图片来解决图像的不平衡，试图将主题放在镜头中心，但稍微偏离了。或者使用三分法则，但镜头忘记了原则。
 
@@ -817,11 +819,11 @@ manipulate 操纵，摆布，正骨；Field blur 场景模糊；clutter 杂乱�
 
 并且加入了一些调色，让颜色更加平衡。
 
-- 编辑干扰
+**编辑干扰**
 
 拍照时没有注意到背景中的某个地方分散了注意力。通过裁剪可以解决该问题，例如上图。但是如果靠近照片中心，那可能需要其他技术。
 
-- 寻找新的构图
+**寻找新的构图**
 
 有时，问题在于你选择的拍摄格式，是错的，水平拍摄或垂直拍摄。
 
@@ -836,7 +838,7 @@ manipulate 操纵，摆布，正骨；Field blur 场景模糊；clutter 杂乱�
 ![Beach3](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2657_3-1.jpg?resize=200%2C295&ssl=1)
 ![Beach4](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2657_2.jpg?resize=200%2C200&ssl=1)
 
-- 抽象化
+**抽象化**
 
 通常，裁剪是修剪图片边缘，但也可大胆地紧密修剪图像让其聚焦在图像中的不同元素，让其产生有趣，抽象的结果。
 
