@@ -791,7 +791,76 @@ dull 枯燥无味的，迟钝的；strategy 策略，对策；landscape 风景�
 词汇：overwwhelm 淹没，压倒；focal point 焦点；reiterate 重申，反复做；overall 所有，全面；poles 极点，杆子；distracting 分心的，分散注意力的；
 manipulate 操纵，摆布，正骨；Field blur 场景模糊；clutter 杂乱，混乱；sepia 乌贼，深褐色；
 
+## 31、[How to Crop Images](https://digital-photography-school.com/cropping-for-impact/)
 
+![Flower](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/cropped.jpg?resize=300%2C238&ssl=1)
+
+修剪图片
+
+方法如下：
+
+- 修剪构图错误。有时候拍摄的照片离边缘太近，或照片感觉别切掉了一半。修剪照片时给主题留有一定的空间。
+
+如下图，是一个糟糕的构图，大的灰色的地板并不需要，通过裁剪，摆脱地板。
+
+![Chair](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2218_2.jpg?resize=225%2C300&ssl=1)
+![Chair2](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2218.jpg?resize=225%2C225&ssl=1)
+
+- 找到平衡
+
+通过修剪图片来解决图像的不平衡，试图将主题放在镜头中心，但稍微偏离了。或者使用三分法则，但镜头忘记了原则。
+
+下图的蜜蜂照片来说明这一点。第一张照片还行，但想更靠近一些，让蜜蜂的眼睛处于图像的最佳位置（三分法则），去掉背景中的第二个薰衣草茎。
+
+![Bee](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2229.jpg?resize=300%2C200&ssl=1)
+![Bee2](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2229_1_2_2.jpg?resize=299%2C200&ssl=1)
+
+并且加入了一些调色，让颜色更加平衡。
+
+- 编辑干扰
+
+拍照时没有注意到背景中的某个地方分散了注意力。通过裁剪可以解决该问题，例如上图。但是如果靠近照片中心，那可能需要其他技术。
+
+- 寻找新的构图
+
+有时，问题在于你选择的拍摄格式，是错的，水平拍摄或垂直拍摄。
+
+通过裁剪保留图像形状，或将水平变为垂直。也可以垂直变水平。
+
+通过一些非标准的形状调整图像。例如，将其裁剪成正方形增加冲击力，水平镜头顶部和底部裁剪成全景，可很有用。多尝试，找到最好的效果。
+
+下图通过裁剪成不同的形状来获得不同的效果。
+
+![Beach1](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2657.jpg?resize=300%2C200&ssl=1)
+![Beach2](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2657_4.jpg?resize=300%2C127&ssl=1)
+![Beach3](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2657_3-1.jpg?resize=200%2C295&ssl=1)
+![Beach4](https://i2.wp.com/digital-photography-school.com/wp-content/uploads/old/IMG_2657_2.jpg?resize=200%2C200&ssl=1)
+
+- 抽象化
+
+通常，裁剪是修剪图片边缘，但也可大胆地紧密修剪图像让其聚焦在图像中的不同元素，让其产生有趣，抽象的结果。
+
+将一张大图，分成很无数多的部分。可能性是无限的：
+- 给朋友们拍张合影，然后将照片裁剪成一两个人。
+- 餐桌拍张照片，把焦点放在一个菜或桌子上的一个元素。
+- 给花园拍张照片，将焦点放在植物或花朵上。
+- 拍摄一个街景，把焦点集中放在一个标志上。
+
+**裁剪照片时需要考虑的.**
+
+- 复制照片首先。保留原始照片作为后续参考对比。
+
+-  多花点时间，值得尝试每一种裁剪方案。
+
+- 照片的样式非同寻常，注意在照相馆打印照片时，防止打印成标准照片。
+
+- 当开始一张相当大的图像时，裁剪效果最好。大照片裁剪像素变大，小照片裁剪，像素会模糊。
+
+- 使用裁剪来进行微调，有了经验后，后期裁剪的制作的次数会越来越少。
+
+
+
+词汇：occasions 场合，机会，引起；elements 元素，要素；temptation 引诱，诱惑；format 安排，形式；chopped off 砍掉；cramped 狭窄，难懂，约束；uneven 不均匀的，不平坦的；portrait 肖像，照片；clip 夹子，修剪；illustration 插图，图解；panoramic 全景的，远景的；abstract 抽象的，概念的；trimming 整理，修剪，装饰；duplicate 复制，重复；fairly 相当地，完全；
 
 
 
