@@ -1,4 +1,4 @@
-# 101 [DPS](https://digital-photography-school.com)
+# 201 [DPS](https://digital-photography-school.com)
 ## 1、[Introduce some books for beginners](https://digital-photography-school.com/learn-digital-photography-resources/)
 **List of the books：**
 * [Understanding Exposure: How to Shoot Great Photographs with a Film or Digital Camera](https://www.amazon.com/o/ASIN/0817463003/147-1741383-0431433?SubscriptionId=02ZH6J1W0649DTNS6002)
