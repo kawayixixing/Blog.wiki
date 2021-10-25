@@ -791,7 +791,7 @@ dull 枯燥无味的，迟钝的；strategy 策略，对策；landscape 风景�
 词汇：overwwhelm 淹没，压倒；focal point 焦点；reiterate 重申，反复做；overall 所有，全面；poles 极点，杆子；distracting 分心的，分散注意力的；
 manipulate 操纵，摆布，正骨；Field blur 场景模糊；clutter 杂乱，混乱；sepia 乌贼，深褐色；
 
-## 31、[How to Crop Images](https://digital-photography-school.com/cropping-for-impact/)
+## 32、[How to Crop Images](https://digital-photography-school.com/cropping-for-impact/)
 
 ![Flower](https://i0.wp.com/digital-photography-school.com/wp-content/uploads/old/cropped.jpg?resize=300%2C238&ssl=1)
 
@@ -860,10 +860,42 @@ manipulate 操纵，摆布，正骨；Field blur 场景模糊；clutter 杂乱�
 
 - 使用裁剪来进行微调，有了经验后，后期裁剪的制作的次数会越来越少。
 
-
-
 词汇：occasions 场合，机会，引起；elements 元素，要素；temptation 引诱，诱惑；format 安排，形式；chopped off 砍掉；cramped 狭窄，难懂，约束；uneven 不均匀的，不平坦的；portrait 肖像，照片；clip 夹子，修剪；illustration 插图，图解；panoramic 全景的，远景的；abstract 抽象的，概念的；trimming 整理，修剪，装饰；duplicate 复制，重复；fairly 相当地，完全；
 
+## 33、[Using Colour in Photography](https://digital-photography-school.com/using-colour-in-photography/)
+
+![Bottle](https://flickr.com/photos/sophie-/sets/72157594145225217/)
+
+![leaves](https://flickr.com/photos/sophie-/sets/72157594145225217/)
+
+![cell](https://i1.wp.com/digital-photography-school.com/wp-content/uploads/old/green-2.jpg?resize=250%2C162&ssl=1)
+
+尝试拍同一种颜色给星球上的每一个物品。
+
+词汇：addiction 上瘾，入迷；obsessed 着迷的，困扰；hunt down 穷追直至抓获；lizards 蜥蜴；odd 奇怪的，临时的；minimalistic 极简的；scattered 分散的，散乱的；bizarre 奇异的；genres 流派，载体；architectural 建筑学的，建筑上的；portraits 肖像，画像；accumulation 堆积，积累；exhibition 展览，展示；
+
+## 34、[Patience and Photography](https://digital-photography-school.com/patience-and-photography/)
+
+**“Good things come to those who wait”**
+
+优秀的摄影师总是可以自发的捕获美丽的照片，因为他们可以等待，直到场景达到最佳的时间点，来让照片完美。
+
+耐心对摄影师很重要。
+
+风景照中，光线很重要，摄影师总是等待最佳的光线进入视野。
+
+运动中需要等待捕捉最佳的动作，通过拍摄运动的照片，来磨练取景和曝光。
+
+肖像照片，可以等待抓拍摆拍照片和非正式的照片。
+
+野生动物，想比于人来说，有更多的不可预测性，可以在野外等待在最佳角度，曝光，取景是拍摄他们。
+
+微距镜头，特别是拍摄昆虫，或者是光线变化的环境下。
+
+优秀的摄影师通常会留出时间来磨练自己的手艺。
+
+
+词汇：proverb 谚语，格言；spontaneity 自发性，自然；considerable 相当大的，相当重要的；aspects 方面，方位；scope 视野，审视；predictable 可预测的，墨守成规的；unpredictable 不可预知的，不定的；insects 昆虫；craft 工艺，诡计；
 
 
 
